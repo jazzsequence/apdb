@@ -431,11 +431,29 @@ jobs:
           🤖 Generated with [Claude Code](https://claude.com/claude-code)
           BODY
 
-          OPEN=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          BASE="${{ github.event.repository.default_branch || 'main' }}"
+          by_hand() {
+            echo "The branch '$BRANCH' IS pushed — this run's work is not lost, only the PR."
+            echo "  ${{ github.server_url }}/${{ github.repository }}/compare/$BRANCH?expand=1"
+          }
+
+          # --head matches the branch name alone, so a fork's branch of the same
+          # name is listed too. Only this repository's own PR may be rewritten.
+          if ! OPEN=$(gh pr list --head "$BRANCH" --base "$BASE" --state open \
+            --json number,isCrossRepository \
+            --jq '[.[] | select(.isCrossRepository | not)][0].number // empty'); then
+            echo "::error::Could not look for an open pull request."
+            by_hand
+            exit 1
+          fi
           if [ -n "$OPEN" ]; then
             # The REST API, because `gh pr edit` fails on this repository.
-            gh api -X PATCH "repos/${{ github.repository }}/pulls/$OPEN" \
-              -f title="$TITLE" -F body=@out/pr-body.md --silent
+            if ! gh api -X PATCH "repos/${{ github.repository }}/pulls/$OPEN" \
+              -f title="$TITLE" -F body=@out/pr-body.md --silent; then
+              echo "::error::PR #$OPEN has the new data but still shows the old title and description."
+              by_hand
+              exit 1
+            fi
             echo "PR #$OPEN already open for $BRANCH — pushed, and its title and description updated."
             exit 0
           fi
@@ -446,19 +464,16 @@ jobs:
           # setting, and leave a link that opens the PR by hand.
           if ! gh pr create \
             --head "$BRANCH" \
-            --base "${{ github.event.repository.default_branch || 'main' }}" \
+            --base "$BASE" \
             --title "$TITLE" \
             --body-file out/pr-body.md; then
             echo "::error::Could not open the pull request."
-            echo "The branch '$BRANCH' IS pushed — this run's work is not lost, only the PR."
+            by_hand
             echo ""
             echo "Most likely cause: Settings > Actions > General > Workflow permissions"
             echo "  > 'Allow GitHub Actions to create and approve pull requests' is off."
             echo "  gh api -X PUT repos/${{ github.repository }}/actions/permissions/workflow \\"
             echo "    -f default_workflow_permissions=read -F can_approve_pull_request_reviews=true"
-            echo ""
-            echo "Or open it by hand:"
-            echo "  ${{ github.server_url }}/${{ github.repository }}/compare/$BRANCH?expand=1"
             exit 1
           fi
 
