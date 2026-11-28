@@ -187,6 +187,13 @@ function isBareParticipation(incoming: Partial<Credit>, existing: Partial<Credit
 }
 
 /**
+ * Shows where a series-level credit must not be folded into a season: with more
+ * than one, nothing says which season its sources are about.
+ */
+export const multiSeason = (shows: Array<{ id: string; seasons?: unknown[] }>): Set<string> =>
+  new Set(shows.filter((s) => (s.seasons?.length ?? 0) > 1).map((s) => s.id));
+
+/**
  * Merge a credit into a person's existing credits.
  *
  * Where the fact is already recorded, the new source is appended rather than
@@ -197,8 +204,12 @@ function isBareParticipation(incoming: Partial<Credit>, existing: Partial<Credit
 export function upsertCredit(
   existing: Credit[],
   incoming: Credit,
-  /** `explicitRole`: the source states the role, so "player" means player. */
-  options: { explicitRole?: boolean } = {},
+  options: {
+    /** The source states the role, so "player" means player. */
+    explicitRole?: boolean;
+    /** Leave a credit that names no season where it is, rather than file its sources on one. */
+    keepSeriesLevel?: boolean;
+  } = {},
 ): UpsertResult {
   // A catalogue saying "they were in this" does not contradict a source saying
   // what they did. It corroborates it.
@@ -220,7 +231,12 @@ export function upsertCredit(
   // `season`: a credit that names a season but no episode is still the vaguer
   // of the pair when an episode-level record for that season exists, and
   // gating on `season` meant subsumedBy was never consulted for it.
-  if (incoming.episode === undefined) {
+  // A series-level record already held is where another series-level source
+  // belongs: it says nothing about any one season.
+  const stays =
+    incoming.season === undefined &&
+    (options.keepSeriesLevel || existing.some((c) => c.season === undefined && sameFact(c, incoming)));
+  if (incoming.episode === undefined && !stays) {
     const covered = existing.filter((c) => subsumedBy(incoming, c));
     if (covered.length > 0) {
       let credits = existing;

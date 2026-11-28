@@ -8,6 +8,9 @@
  * several appearances and each stays single-source. Folded, the person's page
  * is correct and the sources corroborate one another.
  *
+ * Except a series-level record on a show with several seasons: its sources do
+ * not say which season, so it stays.
+ *
  *   npm run dedupe -- --dry-run
  *   npm run dedupe -- --check     # exit 1 if anything would fold
  *
@@ -21,11 +24,13 @@ import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parse, stringify } from 'yaml';
 import { DATA_ROOT } from '../src/lib/load.js';
-import { upsertCredit } from '../src/lib/credits.js';
+import { multiSeason, upsertCredit } from '../src/lib/credits.js';
+import { readShows } from '../src/lib/show-records.js';
 
 const CHECK = process.argv.includes('--check');
 const DRY = process.argv.includes('--dry-run') || CHECK;
 let before = 0, after = 0, files = 0;
+const several = multiSeason(await readShows());
 
 for (const f of (await readdir(join(DATA_ROOT, 'people'))).filter((x) => x.endsWith('.yml'))) {
   const path = join(DATA_ROOT, 'people', f);
@@ -41,7 +46,7 @@ for (const f of (await readdir(join(DATA_ROOT, 'people'))).filter((x) => x.endsW
     return rank(a) - rank(b);
   });
   let acc: any[] = [];
-  for (const c of ordered) acc = upsertCredit(acc, c).credits;
+  for (const c of ordered) acc = upsertCredit(acc, c, { keepSeriesLevel: several.has(c.show) }).credits;
 
   after += acc.length;
   if (acc.length !== original.length) {
