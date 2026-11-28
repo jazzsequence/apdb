@@ -1,7 +1,9 @@
 id: nick-lowe
 canonical_name: Nick Lowe
 sort_name: Lowe, Nick
-wikidata_qid: Q12061388
+# No portrait or Wikidata ID: the entries found for this name are other people.
+# The Glass Cannon wiki gives no link to the comics editor of the same name.
+no_auto_image: true
 links: {}
 aliases:
   - id: default
