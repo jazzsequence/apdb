@@ -1,7 +1,9 @@
 id: nick-lowe
 canonical_name: Nick Lowe
 sort_name: Lowe, Nick
-wikidata_qid: Q12061388
+# No portrait or Wikidata ID: the entries found for this name are other people.
+# The Glass Cannon wiki gives no link to the comics editor of the same name.
+no_auto_image: true
 links: {}
 aliases:
   - id: default
@@ -71,8 +73,3 @@ credits:
         url: https://the-glass-cannon-network.fandom.com/wiki/Legacy_of_the_Ancients
         note: Legacy of the Ancients cast, via the the-glass-cannon-network.fandom.com
           infobox. CC-BY-SA.
-image:
-  url: https://upload.wikimedia.org/wikipedia/commons/8/8b/4.14.11NickLoweByLuigiNovi1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-  licence: CC-BY-3.0
-  attribution: Nightscream
-  source: https://commons.wikimedia.org/wiki/File:4.14.11NickLoweByLuigiNovi1.jpg
