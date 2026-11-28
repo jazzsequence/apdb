@@ -1,6 +1,7 @@
 /**
  * Choosing which of a channel's playlists are series worth cataloguing.
  */
+import { mentionsDnd, readDnd, type Game } from './dnd-edition.js';
 import { creditsFromDescription, type YouTubeVideo } from './sources/youtube.js';
 
 /** "All Episodes" gathers other series; it is not one. */
@@ -30,6 +31,53 @@ export function tableSize(videos: YouTubeVideo[]): number {
 
 /** The cast import reads this many episodes, so the gate may count no more. */
 export const CAST_EPISODES = 50;
+
+export type NamedBy = 'series title' | 'channel name';
+
+/**
+ * The system a playlist states, from its own title or failing that the
+ * channel's name. A title naming D&D is settled by the title: an edition held
+ * there is not replaced by whatever the channel names.
+ */
+export function playlistSystem(
+  title: string,
+  channel: string,
+  /** Systems other than Dungeons & Dragons. */
+  other: (text: string) => Game | undefined,
+): { game: Game; named: boolean; by: NamedBy } | undefined {
+  const titled = other(title);
+  if (titled) return { game: titled, named: true, by: 'series title' };
+  const own = readDnd(title);
+  if (own?.game) return { game: own.game, named: own.named, by: 'series title' };
+  if (own && mentionsDnd(title)) return undefined;
+
+  const channels = other(channel);
+  if (channels) return { game: channels, named: true, by: 'channel name' };
+  if (!own) {
+    const theirs = readDnd(channel);
+    return theirs?.game && { game: theirs.game, named: theirs.named, by: 'channel name' };
+  }
+  // The title words an edition and the channel names the game. Only fifth is
+  // taken this way: "4th Edition" alone is as likely to be another game's.
+  const both = readDnd(title, channel)?.game;
+  return both && both.id !== 'dnd-4e' ? { game: both, named: true, by: 'series title' } : undefined;
+}
+
+/**
+ * The system line a swept show carries. It must keep ending "(per the …)." —
+ * that is how a show still awaiting its cast is recognised. "System per source"
+ * is only for an edition the source states: the audit takes it as sourced.
+ */
+export function systemDescription({ game, named, by }: { game: Game; named: boolean; by: NamedBy }): string {
+  return named
+    ? `System per source: ${game.name} ${game.edition} (per the ${by}).`
+    : `System: ${game.name} (per the ${by}).`;
+}
+
+/** A YAML comment for a system line that rests on an assumption. */
+export function systemComment({ game, named, by }: { game: Game; named: boolean; by: NamedBy }): string {
+  return named ? '' : `# Filed as ${game.name} ${game.edition}: the ${by} names no edition.\n`;
+}
 
 export interface ReadPlaylist {
   videos: YouTubeVideo[];

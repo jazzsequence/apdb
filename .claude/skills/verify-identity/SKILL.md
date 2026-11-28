@@ -44,6 +44,10 @@ handle, website, profession named by a cited source, or the show itself.
 Check the same-name list before concluding there is no right entry. A shared
 profession is not enough on its own, and neither is nationality.
 
+A replacement needs a tying fact too. A comics editor was once swapped in for a
+singer on a podcast composer's record because the field seemed closer; nothing
+tied either one to the person.
+
 A wrong ID also feeds `discover:person`, so check whether any credit cites the
 namesake's Wikipedia article.
 

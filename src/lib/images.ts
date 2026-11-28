@@ -18,6 +18,7 @@ import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parse, stringify } from 'yaml';
 import { DATA_ROOT } from './load.js';
+import { withImage } from './show-image.js';
 import { wikidataImage } from './sources/wikidata.js';
 
 /** Portraits for every person that has none. Safe to re-run. */
@@ -33,13 +34,20 @@ export async function fetchPortraits(quiet = false): Promise<number> {
     if (!person.wikidata_qid) continue;
 
     try {
-      const image = await wikidataImage(person.wikidata_qid);
-      if (!image) continue;
+      const found = await wikidataImage(person.wikidata_qid);
+      if (!found) continue;
+      const { description, ...image } = found;
 
       person.image = image;
       await writeFile(path, stringify(person), 'utf8');
       added += 1;
-      if (!quiet) console.log(`     portrait: ${person.canonical_name} (${image.licence})`);
+      // The description is what shows a reviewer the ID is somebody else's.
+      if (!quiet) {
+        console.log(
+          `     portrait: ${person.canonical_name} (${image.licence}) — Wikidata ` +
+            `${person.wikidata_qid}: ${description ?? 'no description'}`,
+        );
+      }
     } catch {
       // a missing entity is not worth stopping for
     }
@@ -98,7 +106,7 @@ export async function fetchSeriesArt(): Promise<number> {
           'credits. Non-commercial, does not substitute for the original, and links back ' +
           'to the source. Removed on request by the rights holder \u2014 see POLICY.md.',
       };
-      await writeFile(b.path, stringify(b.show), 'utf8');
+      await writeFile(b.path, withImage(await readFile(b.path, 'utf8'), b.show.image), 'utf8');
       added += 1;
     }
   }
@@ -163,7 +171,7 @@ export async function fetchOtherSeriesArt(): Promise<number> {
         'Non-commercial, does not substitute for the original, and links back to the source. ' +
         'Removed on request by the rights holder \u2014 see POLICY.md.',
     };
-    await writeFile(path, stringify(show), 'utf8');
+    await writeFile(path, withImage(await readFile(path, 'utf8'), show.image), 'utf8');
     added += 1;
     await new Promise((r) => setTimeout(r, 120));
   }
@@ -241,7 +249,7 @@ export async function fetchArchiveArt(only?: Set<string>): Promise<number> {
               'for the original, links back to the source, removed on request — see POLICY.md.',
           }),
     };
-    await writeFile(path, stringify(show), 'utf8');
+    await writeFile(path, withImage(await readFile(path, 'utf8'), show.image), 'utf8');
     added += 1;
     await new Promise((r) => setTimeout(r, 130));
   }

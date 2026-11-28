@@ -12,6 +12,44 @@ import { titleKey } from './sources/imdb.js';
 const GENERIC_TITLE =
   /^((season|campaign|series|chapter|arc|part|book|volume) (\d+|[ivx]+|one|two|three|four|five|six|seven|eight|nine|ten)|one shots?)$/;
 
+const words = (s: string) =>
+  s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean).join(' ');
+
+/** Show titles that name a game, setting or adventure with no game record to say so. */
+const ALSO_A_GAME = new Set([
+  'candela obscura', 'dark sun', 'delta green', 'tainted grail', 'eat the reich', 'phoenix dawn command',
+  'teenagers from outer space',
+  // Published adventures, which any number of tables play.
+  'crypt of the everflame', 'ghosts of saltmarsh', 'seasons of ghosts', 'strange aeons',
+]);
+
+/**
+ * The catalogued show a name or tag refers to, if any.
+ *
+ * Another uploader or a second channel carries the same production under its
+ * own name, with different items and playlists, so identifiers miss it. A
+ * one-word title, or one that is also a game's name, says too little.
+ */
+export function showMatcher(dataset: {
+  shows: Array<{ title: string }>;
+  games: Array<{ name: string; edition?: string }>;
+}) {
+  // "Cyberpunk" with the edition "Red" is what people call "Cyberpunk Red".
+  const games = new Set(dataset.games.flatMap((g) => [words(g.name), words(`${g.name} ${g.edition ?? ''}`)]));
+  const titles = dataset.shows
+    .map((s) => ({ title: s.title, key: words(s.title) }))
+    .filter((t) => t.key.includes(' ') && !games.has(t.key) && !ALSO_A_GAME.has(t.key) && !GENERIC_TITLE.test(t.key));
+  return {
+    /** A show whose whole title appears in this channel name. */
+    within: (name: string) => titles.find((t) => ` ${words(name)} `.includes(` ${t.key} `))?.title,
+    /** A show a tag names exactly. */
+    tagged: (tags: string[]) => {
+      const keys = new Set(tags.map(words));
+      return titles.find((t) => keys.has(t.key))?.title;
+    },
+  };
+}
+
 /**
  * Only single-season shows carrying the sweep's own description: the follow-up
  * import files a cast under season 1, which is wrong for anything else.
@@ -23,7 +61,7 @@ export function showsAwaitingCast(dataset: {
   const credited = new Set(dataset.people.flatMap((p) => p.credits.map((c) => c.show)));
   return dataset.shows.flatMap((s) => {
     const playlist = s.links?.website?.match(/youtube\.com\/playlist\?list=([\w-]+)/)?.[1];
-    const swept = s.description?.endsWith('(per the series title).');
+    const swept = /\(per the (series title|channel name)\)\.$/.test(s.description ?? '');
     return playlist && swept && s.seasons.length === 1 && !credited.has(s.id) ? [{ show: s.id, playlist }] : [];
   });
 }
@@ -46,6 +84,7 @@ export async function knownCatalogue() {
       return dates;
     },
     playlists: capture(/[?&]list=([\w-]+)/g),
+    shows: showMatcher(dataset),
     /** Shows the YouTube sweep wrote that still have nobody credited. */
     awaitingCast: () => showsAwaitingCast(dataset),
     titles: new Set(

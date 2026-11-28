@@ -217,12 +217,16 @@ export async function commonsImage(filename: string): Promise<FreeImage | undefi
 }
 
 /** The Commons filename Wikidata records for a person (P18), if any. */
-export async function wikidataImage(qid: string): Promise<FreeImage | undefined> {
+export async function wikidataImage(
+  qid: string,
+): Promise<(FreeImage & { description?: string }) | undefined> {
   const data = await getJson(`${ENTITY_DATA}/${encodeURIComponent(qid)}.json`);
   const claims = data.entities?.[qid]?.claims;
   const filename = claims?.P18?.[0]?.mainsnak?.datavalue?.value;
   if (typeof filename !== 'string') return undefined;
-  return commonsImage(filename);
+  const image = await commonsImage(filename);
+  const description = data.entities?.[qid]?.descriptions?.en?.value;
+  return image && { ...image, description };
 }
 
 // ---------------------------------------------------------------------------

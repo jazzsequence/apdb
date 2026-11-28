@@ -18,6 +18,7 @@
 import { appendFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { dirname } from 'node:path';
+import { clipLog } from '../src/lib/clip-log.js';
 
 const args = process.argv.slice(2);
 const flag = (n: string) => {
@@ -191,7 +192,7 @@ for (const spec of flags('log')) {
     '<details><summary>Raw output, including what each pass held back for a person to decide</summary>',
     '',
     '```',
-    body.slice(-20000),
+    clipLog(body),
     '```',
     '',
     '</details>',
