@@ -210,6 +210,10 @@ function holdRowsUnderGm(description: string, held: Set<string>): YouTubeCredit[
 const SOCIAL_LINE =
   /^(twitch|twitter|x|fb|facebook|ig|insta(gram)?|youtube|yt|bluesky|bsky|tiktok|patreon|discord|website|web|email|mastodon|threads)\s*[:@]/i;
 
+/** "Pre-order the book: https://…" is advertising, not a cast row. */
+const PROMO_LINK =
+  /^(pre-?order|order|buy|shop|get|discover|learn|find|check out|follow|subscribe|support|join|watch|listen|claim|grab|visit|keep up)\b[^:]*:\s*https?:\/\/\S+$/i;
+
 /**
  * A `Cast` / `Gamemaster` heading followed by entries.
  *
@@ -240,7 +244,7 @@ function headedBlock(description: string, held: Set<string>): YouTubeCredit[] {
     for (let j = i + 1; j < lines.length && misses < 6; j++) {
       const line = lines[j]!;
       if (!line) continue;                                   // blank between entries
-      if (SOCIAL_LINE.test(line) || /^https?:\/\//i.test(line)) continue;
+      if (SOCIAL_LINE.test(line) || PROMO_LINK.test(line) || /^https?:\/\//i.test(line)) continue;
       if (CAST_HEAD.test(line) || GM_HEAD.test(line)) break;  // next section
       if (line.length > 140) { misses++; continue; }
 

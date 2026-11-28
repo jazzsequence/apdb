@@ -20,7 +20,8 @@ import { dirname, join } from 'node:path';
 import { stringify } from 'yaml';
 import { DATA_ROOT } from '../src/lib/load.js';
 import { playlistVideos, type YouTubeVideo } from '../src/lib/sources/youtube.js';
-import { AGGREGATE_TITLE, selectSeries } from '../src/lib/youtube-series.js';
+import { AGGREGATE_TITLE, selectSeries, systemDescription } from '../src/lib/youtube-series.js';
+import { excerpt } from '../src/lib/credits.js';
 import { fetchSeriesArt } from '../src/lib/images.js';
 import { knownCatalogue } from '../src/lib/known.js';
 import { failed } from '../src/lib/failures.js';
@@ -174,6 +175,8 @@ const SYSTEM_HINTS: [RegExp, { id: string; name: string; edition: string; publis
   [/paranoia/i, { id: 'paranoia', name: 'Paranoia', edition: 'Red Clearance', publisher: 'Mongoose Publishing' }],
   [/marvel multiverse/i, { id: 'marvel-multiverse', name: 'Marvel Multiverse Role-Playing Game', edition: '1st Edition', publisher: 'Marvel' }],
   [/pirate borg/i, { id: 'pirate-borg', name: 'PIRATE BORG', edition: '1st Edition', publisher: 'Limithron' }],
+  [/\b5\.5 ?e\b|(d&d|dungeons\s*&?\s*dragons) 2024/i, { id: 'dnd-5e-2024', name: 'Dungeons & Dragons', edition: '5th Edition (2024)', publisher: 'Wizards of the Coast' }],
+  [/(d&d|dungeons\s*&?\s*dragons) (4e\b|4th ed)/i, { id: 'dnd-4e', name: 'Dungeons & Dragons', edition: '4th Edition', publisher: 'Wizards of the Coast' }],
   [/d&d|dungeons\s*&?\s*dragons|5e\b/i, { id: 'dnd-5e', name: 'Dungeons & Dragons', edition: '5th Edition (2014)', publisher: 'Wizards of the Coast' }],
 ];
 
@@ -322,13 +325,19 @@ async function main() {
         // A playlist with a taken title is still read: one that gathers it up
         // must be recognised as repeating it.
         const taken = existingShows.has(id) || known.titles.has(titleKey(c.title.replace(/\s*\|.*$/, '')));
+        // The channel's name only: playlist titles name games, and shows are
+        // titled after games.
+        const named = known.shows.within(ch.title);
+        const blocked = taken
+          ? 'a show or season already has this title'
+          : named && `names the catalogued show "${named}"`;
         try {
           // The whole list. Comparing only the first page misses a gathering of
           // long campaigns.
           const videos = await playlistVideos(c.id, MAX_VIDEOS);
           read.push({
             ...c, show: id, label, videos,
-            ...(taken ? { blocked: 'a show or season already has this title' } : {}),
+            ...(blocked ? { blocked } : {}),
           });
         } catch (e) {
           // A private playlist, or an exhausted quota: not the same as no cast.
@@ -370,7 +379,7 @@ async function main() {
               id: channelId,
               name: ch.title,
               type: ch.subs > 200_000 ? 'network' : 'indie studio',
-              ...(ch.desc ? { description: ch.desc.slice(0, 280) } : {}),
+              ...(ch.desc.trim() ? { description: excerpt(ch.desc.trim(), 280) } : {}),
               links: { youtube: `https://www.youtube.com/channel/${ch.id}` },
             }),
             'utf8',
@@ -387,7 +396,7 @@ async function main() {
             channels: [channelId],
             format: 'video',
             status: 'unknown',
-            description: `System per source: ${game.name} ${game.edition} (per the series title).`,
+            description: systemDescription(game, c.title),
             links: { website: `https://www.youtube.com/playlist?list=${c.id}` },
             seasons: [{ ordinal: 1, game: game.id, episode_count: c.count }],
           }),

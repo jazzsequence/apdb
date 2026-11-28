@@ -31,6 +31,17 @@ export function tableSize(videos: YouTubeVideo[]): number {
 /** The cast import reads this many episodes, so the gate may count no more. */
 export const CAST_EPISODES = 50;
 
+/**
+ * The system line a swept show carries. It must keep ending "(per the series
+ * title)." — that is how a show still awaiting its cast is recognised.
+ */
+export function systemDescription(game: { id: string; name: string; edition: string }, title: string): string {
+  if (game.id === 'dnd-5e' && !/\b5e\b|\b5th[ -]?ed/i.test(title)) {
+    return `System: ${game.name}, filed as 5th Edition although the title names no edition (per the series title).`;
+  }
+  return `System per source: ${game.name} ${game.edition} (per the series title).`;
+}
+
 export interface ReadPlaylist {
   videos: YouTubeVideo[];
   /** Why this one cannot become a show whatever it contains. */

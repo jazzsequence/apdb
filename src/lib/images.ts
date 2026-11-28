@@ -33,13 +33,20 @@ export async function fetchPortraits(quiet = false): Promise<number> {
     if (!person.wikidata_qid) continue;
 
     try {
-      const image = await wikidataImage(person.wikidata_qid);
-      if (!image) continue;
+      const found = await wikidataImage(person.wikidata_qid);
+      if (!found) continue;
+      const { description, ...image } = found;
 
       person.image = image;
       await writeFile(path, stringify(person), 'utf8');
       added += 1;
-      if (!quiet) console.log(`     portrait: ${person.canonical_name} (${image.licence})`);
+      // The description is what shows a reviewer the ID is somebody else's.
+      if (!quiet) {
+        console.log(
+          `     portrait: ${person.canonical_name} (${image.licence}) — Wikidata ` +
+            `${person.wikidata_qid}: ${description ?? 'no description'}`,
+        );
+      }
     } catch {
       // a missing entity is not worth stopping for
     }

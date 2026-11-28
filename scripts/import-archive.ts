@@ -17,7 +17,8 @@ import { knownCatalogue } from '../src/lib/known.js';
 import { newUploads } from '../src/lib/archive-uploads.js';
 import { failed } from '../src/lib/failures.js';
 import { DATA_ROOT } from '../src/lib/load.js';
-import { groupIntoSeries, searchActualPlay, type ArchiveSeries } from '../src/lib/sources/archive.js';
+import { systemFor } from '../src/lib/sources/archive-systems.js';
+import { groupIntoSeries, searchActualPlay } from '../src/lib/sources/archive.js';
 
 const args = process.argv.slice(2);
 const flag = (n: string) => {
@@ -25,23 +26,6 @@ const flag = (n: string) => {
   return i >= 0 ? args[i + 1] : undefined;
 };
 const has = (n: string) => args.includes(`--${n}`);
-
-/** Subject tags map to systems — the uploader's own tagging, not a guess. */
-const SYSTEMS: [RegExp, { id: string; name: string; edition: string; publisher: string }][] = [
-  [/red markets/i, { id: 'red-markets', name: 'Red Markets', edition: '1st Edition', publisher: 'Hebanon Games' }],
-  [/13th age/i, { id: '13th-age', name: '13th Age', edition: '1st Edition', publisher: 'Pelgrane Press' }],
-  [/shadowrun/i, { id: 'shadowrun', name: 'Shadowrun', edition: '5th Edition', publisher: 'Catalyst Game Labs' }],
-  [/call of cthulhu/i, { id: 'call-of-cthulhu', name: 'Call of Cthulhu', edition: '7th Edition', publisher: 'Chaosium' }],
-  [/pathfinder/i, { id: 'pathfinder-1e', name: 'Pathfinder', edition: '1st Edition', publisher: 'Paizo' }],
-  [/savage worlds/i, { id: 'savage-worlds-deluxe', name: 'Savage Worlds', edition: 'Deluxe Edition', publisher: 'Pinnacle Entertainment Group' }],
-  [/\bfate\b/i, { id: 'fate-core', name: 'Fate', edition: 'Core', publisher: 'Evil Hat Productions' }],
-  [/gurps/i, { id: 'gurps', name: 'GURPS', edition: '4th Edition', publisher: 'Steve Jackson Games' }],
-  [/vampire|masquerade/i, { id: 'vampire-the-masquerade-v5', name: 'Vampire: The Masquerade', edition: '5th Edition', publisher: 'Renegade Game Studios' }],
-  [/traveller/i, { id: 'traveller', name: 'Traveller', edition: 'Mongoose 2nd Edition', publisher: 'Mongoose Publishing' }],
-  [/apocalypse world|pbta/i, { id: 'powered-by-the-apocalypse', name: 'Powered by the Apocalypse', edition: 'N/A', publisher: 'Various' }],
-  [/dungeon world/i, { id: 'dungeon-world', name: 'Dungeon World', edition: '1st Edition', publisher: 'Sage Kobold Productions' }],
-  [/d&d|dungeons and dragons|5e|pathfinder/i, { id: 'dnd-5e', name: 'Dungeons & Dragons', edition: '5th Edition (2014)', publisher: 'Wizards of the Coast' }],
-];
 
 function slugify(s: string): string {
   return s
@@ -52,12 +36,6 @@ function slugify(s: string): string {
     .replace(/^-+|-+$/g, '')
     .slice(0, 55)
     .replace(/-+$/, '');
-}
-
-function systemFor(series: ArchiveSeries) {
-  const haystack = [...series.subjects, series.title].join(' ');
-  for (const [re, game] of SYSTEMS) if (re.test(haystack)) return game;
-  return undefined;
 }
 
 async function main() {
@@ -115,6 +93,11 @@ async function main() {
         if (fresh > 0) held.push(`${label} — ${fresh} upload(s) newer than what is catalogued`);
         continue;
       }
+      const tagged = known.shows.tagged(s.subjects);
+      if (tagged) {
+        held.push(`${label} — tagged "${tagged}", a catalogued show`);
+        continue;
+      }
       if (existingShows.has(showId)) {
         held.push(`${label} — a show with the id "${showId}" already exists`);
         continue;
@@ -125,7 +108,7 @@ async function main() {
         held.push(`${label} — channel "${channelId}" already has a show`);
         continue;
       }
-      if (!s.items.every((i) => systemFor({ ...s, title: i.title, subjects: i.subjects })?.id === game.id)) {
+      if (!s.items.every((i) => systemFor({ title: i.title, subjects: i.subjects, items: [i] })?.id === game.id)) {
         held.push(`${label} — episodes do not all name ${game.name}; may be several series`);
         continue;
       }
@@ -202,7 +185,7 @@ async function main() {
   }
 
   if (noSystem.length) {
-    console.log(`\n${noSystem.length} series skipped — tags name no system, so none was assumed:`);
+    console.log(`\n${noSystem.length} series skipped — tags name no system or edition, so none was assumed:`);
     for (const n of noSystem.slice(0, 10)) console.log(`   ${n}`);
   }
   console.log('');

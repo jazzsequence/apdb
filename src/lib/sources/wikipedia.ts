@@ -201,6 +201,9 @@ function rowCells(row: string): string[] {
   return cells;
 }
 
+/** "Matthew Mercer filmography" is a list of works, not one of them. */
+const isFilmography = (name: string) => /\bfilmography$/i.test(name.replace(/_/g, ' ').trim());
+
 function parseTables(section: Section): WikiWork[] {
   const works: WikiWork[] = [];
   const tables = section.body.match(/\{\|[\s\S]*?\n\|\}/g) ?? [];
@@ -228,10 +231,12 @@ function parseTables(section: Section): WikiWork[] {
         return shifted >= 0 ? cells[shifted] : undefined;
       };
 
-      const { title, link } = readLink(at('title') ?? '');
-      if (!title || /^(title|show|series)$/i.test(title)) continue;
+      // "{{TableTBA}}" marks a cell nobody has filled in yet.
+      const filled = (cell: string) => cell.replace(/\{\{\s*(?:table)?tba\b[^{}]*\}\}/gi, '');
+      const { title, link } = readLink(filled(at('title') ?? ''));
+      if (!title || /^(title|show|series)$/i.test(title) || isFilmography(link ?? title)) continue;
 
-      const role = stripMarkup(at('role') ?? '') || undefined;
+      const role = stripMarkup(filled(at('role') ?? '')) || undefined;
       works.push({
         title,
         link,
@@ -456,7 +461,7 @@ export function parseWorks(wikitext: string): WikiWork[] {
   for (const section of splitSections(wikitext)) {
     works.push(...parseTables(section), ...parseProse(section));
   }
-  return dedupe(works);
+  return dedupe(works.filter((w) => !isFilmography(w.link ?? w.title)));
 }
 
 /**

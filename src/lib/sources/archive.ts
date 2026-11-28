@@ -26,6 +26,8 @@ export interface ArchiveItem {
   description?: string;
   subjects: string[];
   date?: string;
+  /** When it was uploaded, for items that state no date of their own. */
+  published?: string;
   licenseUrl?: string;
 }
 
@@ -54,7 +56,7 @@ export async function searchActualPlay(rows = 200, page = 1): Promise<ArchiveIte
     page: String(page),
     output: 'json',
   });
-  for (const f of ['identifier', 'title', 'creator', 'description', 'subject', 'date', 'licenseurl']) {
+  for (const f of ['identifier', 'title', 'creator', 'description', 'subject', 'date', 'publicdate', 'licenseurl']) {
     params.append('fl[]', f);
   }
 
@@ -68,6 +70,7 @@ export async function searchActualPlay(rows = 200, page = 1): Promise<ArchiveIte
       String(s).toLowerCase(),
     ),
     date: d.date,
+    published: d.publicdate,
     licenseUrl: d.licenseurl,
   }));
 }
