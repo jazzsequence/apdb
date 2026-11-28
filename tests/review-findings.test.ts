@@ -40,21 +40,29 @@ test('a D&D edition is read from tags, and not assumed before fifth edition', ()
   assert.equal(systemFor(series(['comedy'], '2020-01-01')), undefined);
 });
 
-test('older, conflicting and ambiguous editions are held', () => {
-  for (const tags of [
-    ['d&d', '3.5e'], ['d&d 3.5e'], ['d&d 3.5'], ['d&d', '3e'], ['ad&d', '2e'], ['d&d', '2nd edition'],
-    ['d&d 2024'], ['d&d', '3.5e', '5e'], ['d&d', '4e', '5e'],
-  ]) {
-    assert.equal(systemFor(series(tags, '2020-01-01')), undefined, tags.join());
-  }
-  for (const [tags, id] of [
-    [['dnd5e'], 'dnd-5e'], [['dnd 4e'], 'dnd-4e'], [['d&d', '5.5e'], 'dnd-5e-2024'],
-    [['d&d 5e 2024'], 'dnd-5e-2024'], [['d&d', '2024 rules'], 'dnd-5e-2024'], [['d&d', '5th edition'], 'dnd-5e'],
+test('only a plainly written edition is filed', () => {
+  const read = (tags: string[]) => systemFor(series(tags, '2020-01-01'))?.id;
+  for (const [id, cases] of [
+    ['dnd-4e', [['d&d', '4e'], ['d&d', '4th ed.'], ['d&d 4th edition'], ['d&d', 'fourth edition'], ['dnd 4e']]],
+    ['dnd-5e', [['d&d 5e'], ['dnd5e'], ['d&d', '5th edition'], ['d&d', 'fifth edition'], ['d&d', '5e', '2024'],
+      ['d&d'], ['dungeons and dragons', 'season 2'], ['d&d 5e: the 3rd eden'], ['arc 3.5 of our d&d game'],
+      ['d&d 1-shot'], ['d&d', 'comedy', '2024'],
+      ['d&d 5e - 12 sessions'], ['curse of strahd live play d&d (2021)'], ['d&d 2019 campaign'], ['5th edition d&d'], ['dungeons & dragons (5e)']]],
+    ['dnd-5e-2024', [['d&d', '5.5e'], ['d&d 5.5'], ['d&d', '2024 rules'], ['d&d 2024 edition']]],
   ] as const) {
-    assert.equal(systemFor(series([...tags], '2020-01-01'))?.id, id, tags.join());
+    for (const tags of cases) assert.equal(read([...tags]), id, tags.join());
   }
-  // Without a mention of D&D, an edition number identifies no game.
-  assert.equal(systemFor(series(['dnd', '2020'], '2020-01-01')), undefined);
+  for (const tags of [
+    ['d&d', '3.5e'], ['d&d 3.5'], ['d&d', 'comedy', '3.5'], ['d&d', '3.0'], ['d&d 3.0'], ['d&d', '3e'], ['ad&d', '2e'],
+    ['advanced dungeons and dragons'], ['d&d', '2nd edition'], ['d&d', 'third edition'], ['d&d', 'second ed'],
+    ['d&d 4'], ['d&d 4th campaign'], ['d&d 4.0'], ['dnd 4 campaign'], ['dungeons & dragons: 3.5 campaign'],
+    ['d&d v3.5'], ['d&d edition 3.5'], ['d&d (3.5)'], ['d&d 2024'], ['d&d 5e (2024)'], ['d&d 5th edition 2024'],
+    ['d&d', '3.5e', '5e'], ['d&d', '4e', '5e'], ['d&d', 'level up advanced 5th edition'], ['d&d a5e'],
+    // Not D&D at all.
+    ['dnd'], ['dnd', '1 shot'], ['dnd', '2020'], ['comedy', '4th edition'],
+  ]) {
+    assert.equal(read(tags), undefined, tags.join());
+  }
 });
 
 const other = (text: string) =>
@@ -65,7 +73,7 @@ test('a playlist gets the edition stated, and none it does not', () => {
   assert.equal(pick('D&D 3.5e Campaign'), undefined);
   assert.equal(pick('3.5e Campaign', 'D&D Heroes'), undefined);
   assert.equal(pick('Dungeons & Dragons 2024 Campaign'), undefined);
-  assert.equal(pick('A5E Dragonlance Campaign'), undefined);
+  assert.equal(pick('A5E Dragonlance Campaign', 'D&D Heroes'), undefined);
   assert.equal(pick('Arc 3.5 of our D&D Campaign')?.game.id, 'dnd-5e');
   assert.equal(pick('D&D 5.5 Campaign')?.game.id, 'dnd-5e-2024');
   assert.equal(pick('Pathfinder 2e Campaign', 'D&D Heroes')?.game.id, 'pathfinder-2e');
@@ -74,6 +82,16 @@ test('a playlist gets the edition stated, and none it does not', () => {
   assert.equal(pick('Legend of the Five Rings 4th Edition'), undefined);
   assert.equal(pick('Our 2nd Edition Campaign', 'Pathfinder Pals')?.game.id, 'pathfinder-2e');
   assert.equal(pick('5.5e Campaign')?.game.id, 'dnd-5e-2024');
+  // A title that names D&D is settled by the title.
+  assert.equal(pick('D&D 3.5e Campaign', 'Pathfinder Pals'), undefined);
+  assert.equal(pick('D&D Fourth Campaign 4', 'Pathfinder Pals')?.game.id, 'dnd-5e');
+  assert.equal(pick('D&D 4 Campaign', 'Pathfinder Pals'), undefined);
+  // A fifth edition in the title and D&D in the channel name go together.
+  assert.equal(pick('Strahd 5th Edition', 'D&D Heroes')?.game.id, 'dnd-5e');
+  assert.equal(pick('Strahd 2024 Rules', 'D&D Heroes')?.game.id, 'dnd-5e-2024');
+  assert.equal(pick('Legend of the Five Rings 4th Edition', 'D&D Heroes'), undefined);
+  assert.equal(pick('Strahd 3rd Edition', 'D&D Heroes'), undefined);
+  assert.equal(pick('Strahd 5th Edition', 'D&D 3.5e Heroes'), undefined);
 
   for (const [title, channel, pattern] of [
     ['DnD5e Campaign', 'x', /^System per source: .*5th Edition \(2014\) \(per the series title\)/],
