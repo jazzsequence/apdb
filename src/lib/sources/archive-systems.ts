@@ -1,7 +1,7 @@
 /**
  * Which game an Internet Archive series says it plays.
  */
-import { readDnd, type Game } from '../dnd-edition.js';
+import { readDnd, readEpisode, type Game } from '../dnd-edition.js';
 import type { ArchiveItem } from './archive.js';
 
 /** Subject tags map to systems — the uploader's own tagging, not a guess. */
@@ -27,11 +27,15 @@ export function systemFor(series: {
   title: string;
   subjects: string[];
   items: Array<Pick<ArchiveItem, 'date' | 'published'>>;
+  /** The title is one episode's, not the series'. */
+  episode?: boolean;
 }): Game | undefined {
   const text = [...series.subjects, series.title].join(' ');
   for (const [re, game] of SYSTEMS) if (re.test(text)) return game;
   // Each tag on its own: joined, "5e" and a year tag read as one phrase.
-  const dnd = readDnd(...series.subjects, series.title);
+  const dnd = series.episode
+    ? readEpisode(series.title, series.subjects)
+    : readDnd(...series.subjects, series.title);
   if (!dnd || dnd.named) return dnd?.game;
   // A bare "D&D" from before fifth edition existed is some other edition.
   const first = series.items.map((i) => i.date ?? i.published).filter((d): d is string => Boolean(d)).sort()[0];

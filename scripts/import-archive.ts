@@ -108,7 +108,7 @@ async function main() {
         held.push(`${label} — channel "${channelId}" already has a show`);
         continue;
       }
-      if (!s.items.every((i) => systemFor({ title: i.title, subjects: i.subjects, items: [i] })?.id === game.id)) {
+      if (!s.items.every((i) => systemFor({ title: i.title, subjects: i.subjects, items: [i], episode: true })?.id === game.id)) {
         held.push(`${label} — episodes do not all name ${game.name}; may be several series`);
         continue;
       }

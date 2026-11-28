@@ -5,7 +5,8 @@ import { showMatcher, showsAwaitingCast } from '../src/lib/known.js';
 import { systemFor } from '../src/lib/sources/archive-systems.js';
 import { parseWorks } from '../src/lib/sources/wikipedia.js';
 import { creditsFromDescription, parseCast } from '../src/lib/sources/youtube.js';
-import { playlistSystem, systemDescription } from '../src/lib/youtube-series.js';
+import { withImage } from '../src/lib/show-image.js';
+import { playlistSystem, systemComment, systemDescription } from '../src/lib/youtube-series.js';
 
 const matcher = showMatcher({
   shows: ['Dungeon Masters', 'Shattered Sea', 'Dimension', 'Delta Green', 'Honey Heist', 'One Shots', 'Cyberpunk Red', 'Strange Aeons']
@@ -93,18 +94,45 @@ test('a playlist gets the edition stated, and none it does not', () => {
   assert.equal(pick('Strahd 3rd Edition', 'D&D Heroes'), undefined);
   assert.equal(pick('Strahd 5th Edition', 'D&D 3.5e Heroes'), undefined);
 
-  for (const [title, channel, pattern] of [
-    ['DnD5e Campaign', 'x', /^System per source: .*5th Edition \(2014\) \(per the series title\)/],
-    ['Our Campaign', '5e Heroes', /^System per source: .*\(per the channel name\)/],
-    ['Ravenloft D&D Campaign', 'x', /the series title names no edition/],
-    ['Our Campaign', 'D&D Heroes', /the channel name names no edition/],
+  for (const [title, channel, description, comment] of [
+    ['DnD5e Campaign', 'x', 'System per source: Dungeons & Dragons 5th Edition (2014) (per the series title).', ''],
+    ['Our Campaign', '5e Heroes', 'System per source: Dungeons & Dragons 5th Edition (2014) (per the channel name).', ''],
+    ['Ravenloft D&D Campaign', 'x', 'System: Dungeons & Dragons (per the series title).',
+      '# Filed as Dungeons & Dragons 5th Edition (2014): the series title names no edition.\n'],
+    ['Our Campaign', 'D&D Heroes', 'System: Dungeons & Dragons (per the channel name).',
+      '# Filed as Dungeons & Dragons 5th Edition (2014): the channel name names no edition.\n'],
   ] as const) {
-    const description = systemDescription(pick(title, channel)!);
-    assert.match(description, pattern, title);
+    const system = pick(title, channel)!;
+    assert.equal(systemDescription(system), description, title);
+    assert.equal(systemComment(system), comment, title);
     // The sweep finds shows still awaiting a cast by this ending.
     const shows = [{ id: 's', description, links: { website: 'https://www.youtube.com/playlist?list=PL1' }, seasons: [1] }];
     assert.equal(showsAwaitingCast({ shows, people: [] }).length, 1, description);
   }
+});
+
+test('adding show art keeps the comments on the record', () => {
+  const source = '# Filed as 5th Edition.\nid: s\ntitle: S\nseasons:\n  # Why.\n  - ordinal: 1\n';
+  const written = withImage(source, { url: 'https://example.com/a.jpg', licence: 'fair use' });
+  assert.ok(written.startsWith(source), written);
+  assert.match(written, /image:\n  url: https:\/\/example\.com\/a\.jpg\n  licence: fair use\n$/);
+});
+
+test('episode numbers and dates in a title are not read as editions', () => {
+  const episode = (title: string, tags = ['d&d']) =>
+    systemFor({ title, subjects: tags, items: [{ date: '2020-01-01' }], episode: true })?.id;
+  for (const title of [
+    'D&D - 3 The Cave', 'Dungeons and Dragons 01', 'D&D (2024-03-01)', 'D&D 2024', 'D&D #12', 'D&D 4: The Return',
+    'D&D 5e 2024-03-01',
+  ]) {
+    assert.equal(episode(title), 'dnd-5e', title);
+  }
+  assert.equal(episode('Session 4', ['d&d', '4th ed']), 'dnd-4e');
+  for (const title of ['D&D 3.5 Session', 'D&D 2nd Edition: Part 1', 'AD&D Night', 'Our 3e Game', 'D&D 4e Session']) {
+    assert.notEqual(episode(title), 'dnd-5e', title);
+  }
+  // Tags are still read in full.
+  assert.equal(episode('The Cave', ['d&d 4']), undefined);
 });
 
 test('store links are not held as cast rows, and performers with links still are', () => {

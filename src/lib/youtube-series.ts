@@ -65,12 +65,18 @@ export function playlistSystem(
 
 /**
  * The system line a swept show carries. It must keep ending "(per the …)." —
- * that is how a show still awaiting its cast is recognised.
+ * that is how a show still awaiting its cast is recognised. "System per source"
+ * is only for an edition the source states: the audit takes it as sourced.
  */
 export function systemDescription({ game, named, by }: { game: Game; named: boolean; by: NamedBy }): string {
   return named
     ? `System per source: ${game.name} ${game.edition} (per the ${by}).`
-    : `System: ${game.name}, filed as 5th Edition although the ${by} names no edition (per the ${by}).`;
+    : `System: ${game.name} (per the ${by}).`;
+}
+
+/** A YAML comment for a system line that rests on an assumption. */
+export function systemComment({ game, named, by }: { game: Game; named: boolean; by: NamedBy }): string {
+  return named ? '' : `# Filed as ${game.name} ${game.edition}: the ${by} names no edition.\n`;
 }
 
 export interface ReadPlaylist {

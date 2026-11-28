@@ -20,7 +20,7 @@ import { dirname, join } from 'node:path';
 import { stringify } from 'yaml';
 import { DATA_ROOT } from '../src/lib/load.js';
 import { playlistVideos, type YouTubeVideo } from '../src/lib/sources/youtube.js';
-import { AGGREGATE_TITLE, playlistSystem, selectSeries, systemDescription } from '../src/lib/youtube-series.js';
+import { AGGREGATE_TITLE, playlistSystem, selectSeries, systemComment, systemDescription } from '../src/lib/youtube-series.js';
 import { excerpt } from '../src/lib/credits.js';
 import { fetchSeriesArt } from '../src/lib/images.js';
 import { knownCatalogue } from '../src/lib/known.js';
@@ -388,7 +388,7 @@ async function main() {
 
         await writeFile(
           join(DATA_ROOT, 'shows', `${id}.yml`),
-          stringify({
+          systemComment(system) + stringify({
             id,
             title: c.title.replace(/\s*\|.*$/, '').trim().slice(0, 80),
             channels: [channelId],

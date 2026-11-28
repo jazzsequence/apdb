@@ -33,22 +33,31 @@ const PLAIN: Array<[Edition, RegExp]> = [
 
 const ORDINAL = '(?:\\d+(?:st|nd|rd|th)|first|second|third|fourth|fifth|sixth)';
 
+/** Edition wording that is not one of the plain forms, wherever it appears. */
+const WORDED = [
+  // "2e", "3.5e".
+  '(?<![\\w.])\\d(?:\\.\\d)? ?e\\b',
+  `\\b${ORDINAL}[ -](?:edition\\b|ed(?![a-z]))`,
+  '(?:d&d|dnd|dragons) 3\\.5(?![\\d])',
+  '\\bo?ad&d\\b',
+  '\\badvanced dungeons',
+];
+
 /** What is left that still reads as an edition once the plain forms are gone. */
 const OTHER_WORDING = new RegExp(
   [
+    ...WORDED,
     // A short number, or 2024, straight after the game: "D&D 4", "D&D v3.5",
     // "D&D (2024)". Any other year is only a date.
     '(?:d&d|dnd|dragons)[\\s:,()\\[\\]–-]*(?:v|ver\\.? |edition )?(?:2024(?!\\d)|\\d{1,2}(?!\\d|[ -]?shot))',
-    // "2e", "3.5e".
-    '(?<![\\w.])\\d(?:\\.\\d)? ?e\\b',
-    `\\b${ORDINAL}[ -](?:edition\\b|ed(?![a-z]))`,
     '\\bedition \\d',
     // A tag or phrase that is only a version number.
     '^3\\.[05]$',
-    '\\bo?ad&d\\b',
-    '\\badvanced dungeons',
   ].join('|'),
 );
+
+/** In an episode title a number after the game is usually the episode or date. */
+const EPISODE_WORDING = new RegExp(WORDED.join('|'));
 
 /** Level Up: Advanced 5th Edition is another publisher's game. */
 const NOT_DND = /\ba5e\b|\badvanced (?:5e\b|5th\b|fifth\b)/;
@@ -67,12 +76,20 @@ export const mentionsDnd = (text: string) => DND.test(spaced(text));
  * edition or mentions D&D. An edition with no mention of D&D may be any game's,
  * so it never yields one.
  */
-export function readDnd(...texts: string[]): Reading | undefined {
+export const readDnd = (...texts: string[]): Reading | undefined => read(texts);
+
+/** The same for one episode: its title is read only for worded editions. */
+export const readEpisode = (title: string, tags: string[]): Reading | undefined => read(tags, title);
+
+function read(texts: string[], episode?: string): Reading | undefined {
   const editions = new Set<Edition>();
   let other = false;
   let dnd = false;
 
-  for (const text of texts.map(spaced)) {
+  const all = texts.map((text) => ({ text: spaced(text), wording: OTHER_WORDING }));
+  if (episode !== undefined) all.push({ text: spaced(episode), wording: EPISODE_WORDING });
+
+  for (const { text, wording } of all) {
     dnd ||= DND.test(text);
     let rest = text;
     for (const [edition, pattern] of PLAIN) {
@@ -80,10 +97,10 @@ export function readDnd(...texts: string[]): Reading | undefined {
       const without = rest.replace(pattern, ' § ');
       if (without !== rest) editions.add(edition);
       // "5e (2024)" may mean either set of rules.
-      if (without !== rest && edition === '5e' && /\b2024\b/.test(rest)) other = true;
+      if (without !== rest && edition === '5e' && /\b2024\b(?![-./]\d)/.test(rest)) other = true;
       rest = without;
     }
-    other ||= OTHER_WORDING.test(rest) || NOT_DND.test(text);
+    other ||= wording.test(rest) || NOT_DND.test(text);
   }
 
   if (other || editions.size > 1) return { named: true };
