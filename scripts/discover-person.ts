@@ -434,7 +434,10 @@ if (!has('apply')) {
           continue;
         }
 
-        const result = upsertCredit(credits, incoming, { explicitRole: true });
+        const result = upsertCredit(credits, incoming, {
+          explicitRole: true,
+          keepSeriesLevel: seasonCount > 1,
+        });
         credits = result.credits;
         filed.push({ candidate, outcome: result.outcome });
       }

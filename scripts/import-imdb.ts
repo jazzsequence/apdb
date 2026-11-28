@@ -263,7 +263,7 @@ for (const [showId, cands] of [...candsForShow].slice(0, limit)) {
     // A credit we already hold is not a duplicate to drop — it is IMDb
     // independently confirming what a wiki told us, which is the single most
     // valuable thing a second source can do.
-    const result = upsertCredit(person.credits, credit);
+    const result = upsertCredit(person.credits, credit, { keepSeriesLevel: local.seasons > 1 });
     if (result.outcome === 'already-cited') continue;
     person.credits = result.credits;
     await writeFile(path, stringify(person), 'utf8');

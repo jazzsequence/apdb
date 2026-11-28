@@ -207,9 +207,13 @@ export function upsertCredit(
   options: {
     /** The source states the role, so "player" means player. */
     explicitRole?: boolean;
-    /** Leave a credit that names no season where it is, rather than file its sources on one. */
-    keepSeriesLevel?: boolean;
-  } = {},
+    /**
+     * Leave a credit that names no season where it is, rather than file its
+     * sources on one. True for a show with several seasons; required so that no
+     * importer can forget to say.
+     */
+    keepSeriesLevel: boolean;
+  },
 ): UpsertResult {
   // A catalogue saying "they were in this" does not contradict a source saying
   // what they did. It corroborates it.
@@ -236,6 +240,15 @@ export function upsertCredit(
   const stays =
     incoming.season === undefined &&
     (options.keepSeriesLevel || existing.some((c) => c.season === undefined && sameFact(c, incoming)));
+  // Staying apart is for new evidence. Pages a season credit already cites add
+  // none, and would only list the appearance twice.
+  if (stays && incoming.episode === undefined) {
+    const seasons = existing.filter((c) => subsumedBy(incoming, c));
+    if (seasons.length && incoming.sources.every((s) => seasons.some((c) => alreadyCited(c, s)))) {
+      return { outcome: 'already-cited', credits: existing };
+    }
+  }
+
   if (incoming.episode === undefined && !stays) {
     const covered = existing.filter((c) => subsumedBy(incoming, c));
     if (covered.length > 0) {

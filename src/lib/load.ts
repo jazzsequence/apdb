@@ -29,7 +29,7 @@ export interface Dataset {
 
 const EXTENSIONS = new Set(['.yml', '.yaml']);
 
-async function listDataFiles(dir: string): Promise<string[]> {
+export async function listDataFiles(dir: string): Promise<string[]> {
   let entries: string[];
   try {
     entries = await readdir(dir);

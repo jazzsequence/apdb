@@ -272,7 +272,7 @@ for (const [series, eps] of groups) {
     if (c.character) credit.character = c.character;
     if (person.aliases?.length === 1) credit.alias = person.aliases[0].id;
 
-    const r = upsertCredit(person.credits ??= [], credit);
+    const r = upsertCredit(person.credits ??= [], credit, { keepSeriesLevel: showRec.seasons > 1 });
     if (r.outcome === 'already-cited') continue;
     person.credits = r.credits;
     await writeFile(path, stringify(person), 'utf8');

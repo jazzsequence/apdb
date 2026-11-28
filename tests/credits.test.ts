@@ -15,7 +15,7 @@ for (const explicitRole of [true, false]) {
       const { credits } = upsertCredit(
         [credit(held, 'https://a.test')],
         credit(claimed, 'https://b.test', { note: GUEST_NOTE }),
-        { explicitRole },
+        { explicitRole, keepSeriesLevel: false },
       );
       assert.equal(credits.length, 1);
       assert.equal(credits[0]!.note, undefined);
@@ -28,21 +28,22 @@ test('a guest credit still gains the guest note, and other notes still carry', (
   const guest = upsertCredit(
     [credit('guest player', 'https://a.test')],
     credit('guest player', 'https://b.test', { note: GUEST_NOTE }),
+    { keepSeriesLevel: false },
   );
   assert.equal(guest.credits[0]!.note, GUEST_NOTE);
 
-  const other = upsertCredit([credit('player', 'https://a.test')], credit('player', 'https://b.test', { note: 'Played twice.' }));
+  const other = upsertCredit([credit('player', 'https://a.test')], credit('player', 'https://b.test', { note: 'Played twice.' }), { keepSeriesLevel: false });
   assert.equal(other.credits[0]!.note, 'Played twice.');
 });
 
 test('only a catalogue "player" folds into a GM credit', () => {
   const gm = [credit('GM/DM', 'https://a.test')];
-  assert.equal(upsertCredit(gm, credit('player', catalogue)).credits.length, 1);
-  assert.equal(upsertCredit(gm, credit('player', wiki)).credits.length, 2);
-  assert.equal(upsertCredit(gm, credit('player', catalogue), { explicitRole: true }).credits.length, 2);
+  assert.equal(upsertCredit(gm, credit('player', catalogue), { keepSeriesLevel: false }).credits.length, 1);
+  assert.equal(upsertCredit(gm, credit('player', wiki), { keepSeriesLevel: false }).credits.length, 2);
+  assert.equal(upsertCredit(gm, credit('player', catalogue), { explicitRole: true, keepSeriesLevel: false }).credits.length, 2);
   const mixed = credit('player', catalogue);
   mixed.sources.push({ tier: 'community', url: wiki });
-  assert.equal(upsertCredit(gm, mixed).credits.length, 2);
+  assert.equal(upsertCredit(gm, mixed, { keepSeriesLevel: false }).credits.length, 2);
 });
 
 test('only stated roles and usable years are written', () => {

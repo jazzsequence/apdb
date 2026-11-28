@@ -1,11 +1,10 @@
-import { readdir, readFile } from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parse } from 'yaml';
-import { DATA_ROOT } from './load.js';
+import { DATA_ROOT, listDataFiles } from './load.js';
 
-/** Every show file, parsed but not validated. */
+/** Every show file the loader would read, parsed but not validated. */
 export async function readShows(): Promise<Array<{ id: string; seasons?: unknown[] }>> {
-  const dir = join(DATA_ROOT, 'shows');
-  const files = (await readdir(dir)).filter((f) => f.endsWith('.yml'));
-  return Promise.all(files.map(async (f) => parse(await readFile(join(dir, f), 'utf8'))));
+  const files = await listDataFiles(join(DATA_ROOT, 'shows'));
+  return Promise.all(files.map(async (f) => parse(await readFile(f, 'utf8'))));
 }
