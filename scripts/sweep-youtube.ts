@@ -20,7 +20,7 @@ import { dirname, join } from 'node:path';
 import { stringify } from 'yaml';
 import { DATA_ROOT } from '../src/lib/load.js';
 import { playlistVideos, type YouTubeVideo } from '../src/lib/sources/youtube.js';
-import { AGGREGATE_TITLE, selectSeries, systemDescription } from '../src/lib/youtube-series.js';
+import { AGGREGATE_TITLE, playlistSystem, selectSeries, systemDescription } from '../src/lib/youtube-series.js';
 import { excerpt } from '../src/lib/credits.js';
 import { fetchSeriesArt } from '../src/lib/images.js';
 import { knownCatalogue } from '../src/lib/known.js';
@@ -175,9 +175,6 @@ const SYSTEM_HINTS: [RegExp, { id: string; name: string; edition: string; publis
   [/paranoia/i, { id: 'paranoia', name: 'Paranoia', edition: 'Red Clearance', publisher: 'Mongoose Publishing' }],
   [/marvel multiverse/i, { id: 'marvel-multiverse', name: 'Marvel Multiverse Role-Playing Game', edition: '1st Edition', publisher: 'Marvel' }],
   [/pirate borg/i, { id: 'pirate-borg', name: 'PIRATE BORG', edition: '1st Edition', publisher: 'Limithron' }],
-  [/\b5\.5 ?e\b|(d&d|dungeons\s*&?\s*dragons) 2024/i, { id: 'dnd-5e-2024', name: 'Dungeons & Dragons', edition: '5th Edition (2024)', publisher: 'Wizards of the Coast' }],
-  [/(d&d|dungeons\s*&?\s*dragons) (4e\b|4th ed)/i, { id: 'dnd-4e', name: 'Dungeons & Dragons', edition: '4th Edition', publisher: 'Wizards of the Coast' }],
-  [/d&d|dungeons\s*&?\s*dragons|5e\b/i, { id: 'dnd-5e', name: 'Dungeons & Dragons', edition: '5th Edition (2014)', publisher: 'Wizards of the Coast' }],
 ];
 
 function systemFor(title: string) {
@@ -365,8 +362,9 @@ async function main() {
         }
 
         // Only catalogue a show whose system the title actually states.
-        const game = systemFor(c.title) ?? systemFor(ch.title);
-        if (!game) { unknownSystem.push(`${ch.title}: ${c.title.slice(0, 50)}`); continue; }
+        const system = playlistSystem(c.title, ch.title, systemFor);
+        if (!system) { unknownSystem.push(`${ch.title}: ${c.title.slice(0, 50)}`); continue; }
+        const { game } = system;
         if (!existingGames.has(game.id)) {
           await writeFile(join(DATA_ROOT, 'games', `${game.id}.yml`), stringify(game), 'utf8');
           existingGames.add(game.id);
@@ -396,7 +394,7 @@ async function main() {
             channels: [channelId],
             format: 'video',
             status: 'unknown',
-            description: systemDescription(game, c.title),
+            description: systemDescription(system),
             links: { website: `https://www.youtube.com/playlist?list=${c.id}` },
             seasons: [{ ordinal: 1, game: game.id, episode_count: c.count }],
           }),
@@ -431,7 +429,7 @@ async function main() {
       for (const h of held) console.log(`   ${h}`);
     }
     if (unknownSystem.length) {
-      console.log(`\n${unknownSystem.length} series skipped — title states no system, so none was assumed:`);
+      console.log(`\n${unknownSystem.length} series skipped — no system or importable edition stated:`);
       for (const u of unknownSystem.slice(0, 12)) console.log(`   ${u}`);
     }
     console.log('');

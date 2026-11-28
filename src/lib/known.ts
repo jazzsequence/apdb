@@ -15,8 +15,13 @@ const GENERIC_TITLE =
 const words = (s: string) =>
   s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean).join(' ');
 
-/** Show titles that are also the name of a game or setting held under no game record. */
-const ALSO_A_GAME = new Set(['candela obscura', 'dark sun', 'delta green', 'tainted grail']);
+/** Show titles that name a game, setting or adventure with no game record to say so. */
+const ALSO_A_GAME = new Set([
+  'candela obscura', 'dark sun', 'delta green', 'tainted grail', 'eat the reich', 'phoenix dawn command',
+  'teenagers from outer space',
+  // Published adventures, which any number of tables play.
+  'crypt of the everflame', 'ghosts of saltmarsh', 'seasons of ghosts', 'strange aeons',
+]);
 
 /**
  * The catalogued show a name or tag refers to, if any.
@@ -25,8 +30,12 @@ const ALSO_A_GAME = new Set(['candela obscura', 'dark sun', 'delta green', 'tain
  * own name, with different items and playlists, so identifiers miss it. A
  * one-word title, or one that is also a game's name, says too little.
  */
-export function showMatcher(dataset: { shows: Array<{ title: string }>; games: Array<{ name: string }> }) {
-  const games = new Set(dataset.games.map((g) => words(g.name)));
+export function showMatcher(dataset: {
+  shows: Array<{ title: string }>;
+  games: Array<{ name: string; edition?: string }>;
+}) {
+  // "Cyberpunk" with the edition "Red" is what people call "Cyberpunk Red".
+  const games = new Set(dataset.games.flatMap((g) => [words(g.name), words(`${g.name} ${g.edition ?? ''}`)]));
   const titles = dataset.shows
     .map((s) => ({ title: s.title, key: words(s.title) }))
     .filter((t) => t.key.includes(' ') && !games.has(t.key) && !ALSO_A_GAME.has(t.key) && !GENERIC_TITLE.test(t.key));
@@ -52,7 +61,7 @@ export function showsAwaitingCast(dataset: {
   const credited = new Set(dataset.people.flatMap((p) => p.credits.map((c) => c.show)));
   return dataset.shows.flatMap((s) => {
     const playlist = s.links?.website?.match(/youtube\.com\/playlist\?list=([\w-]+)/)?.[1];
-    const swept = s.description?.endsWith('(per the series title).');
+    const swept = /\(per the (series title|channel name)\)\.$/.test(s.description ?? '');
     return playlist && swept && s.seasons.length === 1 && !credited.has(s.id) ? [{ show: s.id, playlist }] : [];
   });
 }

@@ -1,9 +1,8 @@
 /**
  * Which game an Internet Archive series says it plays.
  */
+import { mentionsDnd, readDnd, type Game } from '../dnd-edition.js';
 import type { ArchiveItem } from './archive.js';
-
-interface Game { id: string; name: string; edition: string; publisher: string }
 
 /** Subject tags map to systems — the uploader's own tagging, not a guess. */
 const SYSTEMS: [RegExp, Game][] = [
@@ -21,9 +20,6 @@ const SYSTEMS: [RegExp, Game][] = [
   [/dungeon world/i, { id: 'dungeon-world', name: 'Dungeon World', edition: '1st Edition', publisher: 'Sage Kobold Productions' }],
 ];
 
-const dnd = (id: string, edition: string): Game =>
-  ({ id, name: 'Dungeons & Dragons', edition, publisher: 'Wizards of the Coast' });
-
 /** Fifth edition was published in August 2014. */
 const FIFTH_EDITION = '2014-08';
 
@@ -34,13 +30,9 @@ export function systemFor(series: {
 }): Game | undefined {
   const text = [...series.subjects, series.title].join(' ');
   for (const [re, game] of SYSTEMS) if (re.test(text)) return game;
-  if (!/d&d|dungeons (and|&) dragons|\b5e\b/i.test(text)) return undefined;
-  if (/\b4(th)?[ -]?ed(ition|\.)?(?![a-z])|\b4e\b/i.test(text)) return dnd('dnd-4e', '4th Edition');
-  if (/\b5\.5 ?e\b/i.test(text)) return dnd('dnd-5e-2024', '5th Edition (2024)');
-  const fifth = dnd('dnd-5e', '5th Edition (2014)');
-  if (/\b5e\b|\b5th[ -]?ed/i.test(text)) return fifth;
-  if (/\b3\.5|\b(1st|2nd|3rd)[ -]?ed/i.test(text)) return undefined;
+  const dnd = mentionsDnd(text) ? readDnd(text) : undefined;
+  if (!dnd || dnd.named) return dnd?.game;
   // A bare "D&D" from before fifth edition existed is some other edition.
   const first = series.items.map((i) => i.date ?? i.published).filter((d): d is string => Boolean(d)).sort()[0];
-  return first && first.slice(0, 7) < FIFTH_EDITION ? undefined : fifth;
+  return first && first.slice(0, 7) < FIFTH_EDITION ? undefined : dnd.game;
 }

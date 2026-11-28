@@ -5,11 +5,12 @@ import { showMatcher, showsAwaitingCast } from '../src/lib/known.js';
 import { systemFor } from '../src/lib/sources/archive-systems.js';
 import { parseWorks } from '../src/lib/sources/wikipedia.js';
 import { creditsFromDescription, parseCast } from '../src/lib/sources/youtube.js';
-import { systemDescription } from '../src/lib/youtube-series.js';
+import { playlistSystem, systemDescription } from '../src/lib/youtube-series.js';
 
 const matcher = showMatcher({
-  shows: ['Dungeon Masters', 'Shattered Sea', 'Dimension', 'Delta Green', 'Honey Heist', 'One Shots'].map((title) => ({ title })),
-  games: [{ name: 'Honey Heist' }],
+  shows: ['Dungeon Masters', 'Shattered Sea', 'Dimension', 'Delta Green', 'Honey Heist', 'One Shots', 'Cyberpunk Red', 'Strange Aeons']
+    .map((title) => ({ title })),
+  games: [{ name: 'Honey Heist' }, { name: 'Cyberpunk', edition: 'Red' }],
 });
 
 test('a channel or tag naming a catalogued show is recognised', () => {
@@ -21,7 +22,7 @@ test('one-word, generic and game-name titles identify nothing', () => {
   for (const name of ['Dimension Door Games', 'Delta Green Radio', 'Honey Heist Hour', 'One Shots Club', 'Dungeon Mastersons']) {
     assert.equal(matcher.within(name), undefined, name);
   }
-  assert.equal(matcher.tagged(['delta green', 'actual play', 'shattered sea stories']), undefined);
+  assert.equal(matcher.tagged(['delta green', 'cyberpunk red', 'strange aeons', 'shattered sea stories']), undefined);
 });
 
 const series = (subjects: string[], date?: string, published?: string) =>
@@ -39,13 +40,50 @@ test('a D&D edition is read from tags, and not assumed before fifth edition', ()
   assert.equal(systemFor(series(['comedy'], '2020-01-01')), undefined);
 });
 
-test('a swept show does not claim an edition its title leaves out', () => {
-  const game = { id: 'dnd-5e', name: 'Dungeons & Dragons', edition: '5th Edition (2014)' };
-  const bare = systemDescription(game, 'Ravenloft D&D Campaign');
-  assert.match(bare, /title names no edition/);
-  assert.match(systemDescription(game, 'A 5e Campaign'), /5th Edition \(2014\)/);
-  // The sweep finds shows still awaiting a cast by this ending.
-  for (const description of [bare, systemDescription(game, 'A 5e Campaign')]) {
+test('older, conflicting and ambiguous editions are held', () => {
+  for (const tags of [
+    ['d&d', '3.5e'], ['d&d 3.5e'], ['d&d 3.5'], ['d&d', '3e'], ['ad&d', '2e'], ['d&d', '2nd edition'],
+    ['d&d 2024'], ['d&d', '3.5e', '5e'], ['d&d', '4e', '5e'],
+  ]) {
+    assert.equal(systemFor(series(tags, '2020-01-01')), undefined, tags.join());
+  }
+  for (const [tags, id] of [
+    [['dnd5e'], 'dnd-5e'], [['dnd 4e'], 'dnd-4e'], [['d&d', '5.5e'], 'dnd-5e-2024'],
+    [['d&d 5e 2024'], 'dnd-5e-2024'], [['d&d', '2024 rules'], 'dnd-5e-2024'], [['d&d', '5th edition'], 'dnd-5e'],
+  ] as const) {
+    assert.equal(systemFor(series([...tags], '2020-01-01'))?.id, id, tags.join());
+  }
+  // Without a mention of D&D, an edition number identifies no game.
+  assert.equal(systemFor(series(['dnd', '2020'], '2020-01-01')), undefined);
+});
+
+const other = (text: string) =>
+  /pathfinder/i.test(text) ? { id: 'pathfinder-2e', name: 'Pathfinder', edition: '2nd Edition', publisher: 'Paizo' } : undefined;
+const pick = (title: string, channel = 'Some Channel') => playlistSystem(title, channel, other);
+
+test('a playlist gets the edition stated, and none it does not', () => {
+  assert.equal(pick('D&D 3.5e Campaign'), undefined);
+  assert.equal(pick('3.5e Campaign', 'D&D Heroes'), undefined);
+  assert.equal(pick('Dungeons & Dragons 2024 Campaign'), undefined);
+  assert.equal(pick('A5E Dragonlance Campaign'), undefined);
+  assert.equal(pick('Arc 3.5 of our D&D Campaign')?.game.id, 'dnd-5e');
+  assert.equal(pick('D&D 5.5 Campaign')?.game.id, 'dnd-5e-2024');
+  assert.equal(pick('Pathfinder 2e Campaign', 'D&D Heroes')?.game.id, 'pathfinder-2e');
+  assert.equal(pick('Our Campaign'), undefined);
+  // Another game's edition is not D&D's, and does not hide the channel's system.
+  assert.equal(pick('Legend of the Five Rings 4th Edition'), undefined);
+  assert.equal(pick('Our 2nd Edition Campaign', 'Pathfinder Pals')?.game.id, 'pathfinder-2e');
+  assert.equal(pick('5.5e Campaign')?.game.id, 'dnd-5e-2024');
+
+  for (const [title, channel, pattern] of [
+    ['DnD5e Campaign', 'x', /^System per source: .*5th Edition \(2014\) \(per the series title\)/],
+    ['Our Campaign', '5e Heroes', /^System per source: .*\(per the channel name\)/],
+    ['Ravenloft D&D Campaign', 'x', /the series title names no edition/],
+    ['Our Campaign', 'D&D Heroes', /the channel name names no edition/],
+  ] as const) {
+    const description = systemDescription(pick(title, channel)!);
+    assert.match(description, pattern, title);
+    // The sweep finds shows still awaiting a cast by this ending.
     const shows = [{ id: 's', description, links: { website: 'https://www.youtube.com/playlist?list=PL1' }, seasons: [1] }];
     assert.equal(showsAwaitingCast({ shows, people: [] }).length, 1, description);
   }
@@ -87,4 +125,10 @@ test('a long log keeps whole lines from both ends and says what it dropped', () 
   const omitted = Number(clipped.join('\n').match(/(\d+) line\(s\) omitted/)![1]);
   assert.equal(omitted + clipped.length - 1, lines.length);
   assert.equal(clipLog('short'), 'short');
+  for (const body of [`head\n${'x'.repeat(30000)}`, `a\n${'x'.repeat(30000)}\nz`]) {
+    const kept = clipLog(body);
+    assert.match(kept, /x{1000}/);
+    assert.ok(kept.length < 20000);
+    assert.doesNotMatch(kept, /omitted/);
+  }
 });

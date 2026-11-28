@@ -6,7 +6,9 @@
  */
 export function clipLog(body: string, max = 20000): string {
   if (body.length <= max) return body;
-  const lines = body.split('\n');
+  // One enormous line must not use up an end's whole share.
+  const longest = Math.floor(max * 0.2);
+  const lines = body.split('\n').map((l) => (l.length > longest ? `${l.slice(0, longest)} [… cut]` : l));
   const take = (from: string[], budget: number) => {
     const kept: string[] = [];
     for (const line of from) {
@@ -19,5 +21,6 @@ export function clipLog(body: string, max = 20000): string {
   const head = take(lines, max * 0.4);
   const tail = take(lines.slice(head.length).reverse(), max * 0.6).reverse();
   const omitted = lines.length - head.length - tail.length;
-  return [...head, `[… ${omitted} line(s) omitted here; the run's artifact has the whole log …]`, ...tail].join('\n');
+  const marker = omitted ? [`[… ${omitted} line(s) omitted here; the run's artifact has the whole log …]`] : [];
+  return [...head, ...marker, ...tail].join('\n');
 }

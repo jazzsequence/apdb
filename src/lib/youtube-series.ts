@@ -1,6 +1,7 @@
 /**
  * Choosing which of a channel's playlists are series worth cataloguing.
  */
+import { readDnd, type Game } from './dnd-edition.js';
 import { creditsFromDescription, type YouTubeVideo } from './sources/youtube.js';
 
 /** "All Episodes" gathers other series; it is not one. */
@@ -31,15 +32,39 @@ export function tableSize(videos: YouTubeVideo[]): number {
 /** The cast import reads this many episodes, so the gate may count no more. */
 export const CAST_EPISODES = 50;
 
+export type NamedBy = 'series title' | 'channel name';
+
 /**
- * The system line a swept show carries. It must keep ending "(per the series
- * title)." — that is how a show still awaiting its cast is recognised.
+ * The system a playlist states, from its own title or failing that the
+ * channel's name. A title naming an edition that is not imported stops the
+ * channel's "D&D" overruling it.
  */
-export function systemDescription(game: { id: string; name: string; edition: string }, title: string): string {
-  if (game.id === 'dnd-5e' && !/\b5e\b|\b5th[ -]?ed/i.test(title)) {
-    return `System: ${game.name}, filed as 5th Edition although the title names no edition (per the series title).`;
+export function playlistSystem(
+  title: string,
+  channel: string,
+  /** Systems other than Dungeons & Dragons. */
+  other: (text: string) => Game | undefined,
+): { game: Game; named: boolean; by: NamedBy } | undefined {
+  let editionHeld = false;
+  for (const [text, by] of [[title, 'series title'], [channel, 'channel name']] as const) {
+    const game = other(text);
+    if (game) return { game, named: true, by };
+    if (editionHeld) continue;
+    const dnd = readDnd(text);
+    if (dnd?.game) return { game: dnd.game, named: dnd.named, by };
+    editionHeld = Boolean(dnd);
   }
-  return `System per source: ${game.name} ${game.edition} (per the series title).`;
+  return undefined;
+}
+
+/**
+ * The system line a swept show carries. It must keep ending "(per the …)." —
+ * that is how a show still awaiting its cast is recognised.
+ */
+export function systemDescription({ game, named, by }: { game: Game; named: boolean; by: NamedBy }): string {
+  return named
+    ? `System per source: ${game.name} ${game.edition} (per the ${by}).`
+    : `System: ${game.name}, filed as 5th Edition although the ${by} names no edition (per the ${by}).`;
 }
 
 export interface ReadPlaylist {
