@@ -426,16 +426,15 @@ jobs:
 
           The branch is rebuilt from `main` and force-pushed every run (Mondays, or
           by hand), which discards anything pushed here and not yet merged. Fixes
-          to records already on `main` belong on `main`.
+          to records already on `main` belong on `main`. Each run also rewrites
+          this title and description, so keep notes in comments.
 
           🤖 Generated with [Claude Code](https://claude.com/claude-code)
           BODY
 
           BASE="${{ github.event.repository.default_branch || 'main' }}"
-          by_hand() {
-            echo "The branch '$BRANCH' IS pushed — this run's work is not lost, only the PR."
-            echo "  ${{ github.server_url }}/${{ github.repository }}/compare/$BRANCH?expand=1"
-          }
+          REPO_URL="${{ github.server_url }}/${{ github.repository }}"
+          pushed() { echo "The branch '$BRANCH' IS pushed — this run's work is not lost."; }
 
           # --head matches the branch name alone, so a fork's branch of the same
           # name is listed too. Only this repository's own PR may be rewritten.
@@ -443,7 +442,9 @@ jobs:
             --json number,isCrossRepository \
             --jq '[.[] | select(.isCrossRepository | not)][0].number // empty'); then
             echo "::error::Could not look for an open pull request."
-            by_hand
+            pushed
+            echo "See the changes, and open a pull request if there is none:"
+            echo "  $REPO_URL/compare/$BRANCH?expand=1"
             exit 1
           fi
           if [ -n "$OPEN" ]; then
@@ -451,7 +452,8 @@ jobs:
             if ! gh api -X PATCH "repos/${{ github.repository }}/pulls/$OPEN" \
               -f title="$TITLE" -F body=@out/pr-body.md --silent; then
               echo "::error::PR #$OPEN has the new data but still shows the old title and description."
-              by_hand
+              pushed
+              echo "The open pull request: $REPO_URL/pull/$OPEN"
               exit 1
             fi
             echo "PR #$OPEN already open for $BRANCH — pushed, and its title and description updated."
@@ -468,7 +470,9 @@ jobs:
             --title "$TITLE" \
             --body-file out/pr-body.md; then
             echo "::error::Could not open the pull request."
-            by_hand
+            pushed
+            echo "Open it by hand:"
+            echo "  $REPO_URL/compare/$BRANCH?expand=1"
             echo ""
             echo "Most likely cause: Settings > Actions > General > Workflow permissions"
             echo "  > 'Allow GitHub Actions to create and approve pull requests' is off."

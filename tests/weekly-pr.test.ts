@@ -72,6 +72,7 @@ test('an open weekly pull request gets the new title and description', () => {
   assert.match(body, /^Records added by the weekly import\./);
   assert.match(body, /\| Portraits \| <portraits> \|/);
   assert.match(body, /`no_auto_image: true`/);
+  assert.match(body, /rewrites\s+this title and description, so keep notes in comments/);
 });
 
 test('with none of its own open, the pull request is created from the same text', () => {
@@ -83,16 +84,19 @@ test('with none of its own open, the pull request is created from the same text'
   }
 });
 
-test('each failing call says the branch is pushed and where to find it', () => {
-  for (const [open, fail, error] of [
-    [[own], 'pr list', /Could not look for an open pull request/],
-    [[own], 'api -X', /PR #46 has the new data but still shows the old title/],
-    [[], 'pr create', /Could not open the pull request/],
+test('each failing call says the branch is pushed and where to go', () => {
+  const compare = /value\/value\/compare\/discovery\/weekly\?expand=1/;
+  for (const [open, fail, error, next] of [
+    [[own], 'pr list', /Could not look for an open pull request/, /open a pull request if there is none:\n/],
+    [[own], 'api -X', /PR #46 has the new data but still shows the old title/, /The open pull request: value\/value\/pull\/46\n/],
+    [[], 'pr create', /Could not open the pull request/, /Open it by hand:\n/],
   ] as const) {
     const { status, output } = pullRequestStep([...open], fail);
     assert.equal(status, 1, fail);
     assert.match(output, error);
-    assert.match(output, /'discovery\/weekly' IS pushed/);
-    assert.match(output, /value\/value\/compare\/discovery\/weekly\?expand=1/);
+    assert.match(output, next);
+    assert.match(output, /'discovery\/weekly' IS pushed — this run's work is not lost\./);
+    // A known pull request is linked itself; otherwise the comparison is.
+    assert.equal(compare.test(output), fail !== 'api -X', fail);
   }
 });
