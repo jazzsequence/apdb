@@ -376,20 +376,10 @@ jobs:
           Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           git push --force-with-lease origin "$BRANCH"
 
-          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')" ]; then
-            echo "PR already open for $BRANCH — the push updated it."
-            exit 0
-          fi
-
-          # `gh pr create` fails with an opaque GraphQL error when the repo
-          # setting is off, and the branch is already pushed by this point, so
-          # the run's work is not lost — only the PR is missing. Say which
-          # setting, and leave a link that opens the PR by hand.
-          if ! gh pr create \
-            --head "$BRANCH" \
-            --base "${{ github.event.repository.default_branch || 'main' }}" \
-            --title "Weekly import — ${{ steps.added.outputs.shows }} show(s), ${{ steps.added.outputs.credits }} credit(s)" \
-            --body "$(cat <<'BODY'
+          # Written once and used for both cases: an open PR left with an earlier
+          # run's counts misdescribes the data the push just replaced.
+          TITLE="Weekly import — ${{ steps.added.outputs.shows }} show(s), ${{ steps.added.outputs.credits }} credit(s)"
+          cat > out/pr-body.md <<'BODY'
           Records added by the weekly import. **This is a data PR** — read the `data/`
           diff, not prose.
 
@@ -440,7 +430,25 @@ jobs:
 
           🤖 Generated with [Claude Code](https://claude.com/claude-code)
           BODY
-          )"; then
+
+          OPEN=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$OPEN" ]; then
+            # The REST API, because `gh pr edit` fails on this repository.
+            gh api -X PATCH "repos/${{ github.repository }}/pulls/$OPEN" \
+              -f title="$TITLE" -F body=@out/pr-body.md --silent
+            echo "PR #$OPEN already open for $BRANCH — pushed, and its title and description updated."
+            exit 0
+          fi
+
+          # `gh pr create` fails with an opaque GraphQL error when the repo
+          # setting is off, and the branch is already pushed by this point, so
+          # the run's work is not lost — only the PR is missing. Say which
+          # setting, and leave a link that opens the PR by hand.
+          if ! gh pr create \
+            --head "$BRANCH" \
+            --base "${{ github.event.repository.default_branch || 'main' }}" \
+            --title "$TITLE" \
+            --body-file out/pr-body.md; then
             echo "::error::Could not open the pull request."
             echo "The branch '$BRANCH' IS pushed — this run's work is not lost, only the PR."
             echo ""
