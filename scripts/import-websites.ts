@@ -58,7 +58,7 @@ for (const f of (await readdir(join(DATA_ROOT, 'channels'))).filter((f) => f.end
   if (url && isOwnWebsite(url)) channelSite.set(c.id, url);
 }
 
-const targets: { id: string; title: string; url: string; episodes: number }[] = [];
+const targets: { id: string; title: string; url: string; episodes: number; seasons: number }[] = [];
 for (const f of (await readdir(join(DATA_ROOT, 'shows'))).filter((f) => f.endsWith('.yml'))) {
   const s = parse(await readFile(join(DATA_ROOT, 'shows', f), 'utf8'));
   if (credited.has(s.id)) continue;
@@ -71,6 +71,7 @@ for (const f of (await readdir(join(DATA_ROOT, 'shows'))).filter((f) => f.endsWi
     title: s.title,
     url,
     episodes: (s.seasons ?? []).reduce((n: number, x: any) => n + (x.episode_count ?? 0), 0),
+    seasons: (s.seasons ?? []).length,
   });
 }
 targets.sort((a, b) => b.episodes - a.episodes);
@@ -122,7 +123,8 @@ for (const t of targets.slice(0, limit)) {
 
     const credit: any = {
       show: t.id,
-      season: 1,
+      // A site's cast list says who was in the show, not in which season.
+      ...(t.seasons === 1 ? { season: 1 } : {}),
       role: c.role,
       ...(c.character ? { character: c.character } : {}),
       sources: [source],
@@ -131,7 +133,7 @@ for (const t of targets.slice(0, limit)) {
 
     // An existing credit is the show's own site confirming what another
     // source already said — corroboration, not a duplicate.
-    const result = upsertCredit(person.credits ??= [], credit);
+    const result = upsertCredit(person.credits ??= [], credit, { keepSeriesLevel: t.seasons > 1 });
     if (result.outcome === 'already-cited') continue;
     person.credits = result.credits;
     await writeFile(path, stringify(person), 'utf8');

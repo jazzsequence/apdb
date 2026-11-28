@@ -122,7 +122,7 @@ for (const show of targets) {
         note: `Cast for "${show.title}" per ${origin}.`,
       }];
 
-      const out = upsertCredit(person.credits ??= [], credit);
+      const out = upsertCredit(person.credits ??= [], credit, { keepSeriesLevel: show.seasons > 1 });
       if (out.outcome === 'already-cited') continue;
       person.credits = out.credits;
       await writeFile(path, stringify(person), 'utf8');

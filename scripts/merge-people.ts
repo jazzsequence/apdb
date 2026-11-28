@@ -17,7 +17,8 @@ import { readdir, readFile, writeFile, unlink } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parse, stringify } from 'yaml';
 import { DATA_ROOT } from '../src/lib/load.js';
-import { upsertCredit } from '../src/lib/credits.js';
+import { multiSeason, upsertCredit } from '../src/lib/credits.js';
+import { readShows } from '../src/lib/show-records.js';
 import { mergePortrait } from '../src/lib/merge-portrait.js';
 
 const args = process.argv.slice(2);
@@ -25,6 +26,7 @@ const AUTO = args.includes('--auto');
 const DRY = args.includes('--dry-run');
 
 const peopleDir = join(DATA_ROOT, 'people');
+const several = multiSeason(await readShows());
 const load = async (id: string) => parse(await readFile(join(peopleDir, `${id}.yml`), 'utf8'));
 
 function aliasId(name: string): string {
@@ -70,7 +72,7 @@ async function merge(fromId: string, intoId: string): Promise<number> {
   for (const c of from.credits ?? []) {
     const copy = { ...c };
     if (copy.alias && !into.aliases.some((a: any) => a.id === copy.alias)) delete copy.alias;
-    const result = upsertCredit(into.credits ?? [], copy);
+    const result = upsertCredit(into.credits ?? [], copy, { keepSeriesLevel: several.has(copy.show) });
     into.credits = result.credits;
     if (result.outcome === 'added') moved++;
     else if (result.outcome === 'corroborated') corroborated++;

@@ -115,7 +115,7 @@ for (const t of targets) {
       if (c.character) credit.character = c.character;
       if (person.aliases?.length === 1) credit.alias = person.aliases[0].id;
 
-      const result = upsertCredit(person.credits ??= [], credit);
+      const result = upsertCredit(person.credits ??= [], credit, { keepSeriesLevel: t.seasons > 1 });
       if (result.outcome === 'already-cited') continue;
       person.credits = result.credits;
       await writeFile(path, stringify(person), 'utf8');

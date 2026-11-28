@@ -21,7 +21,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { parse as parseYaml, stringify } from 'yaml';
 import { DATA_ROOT, loadDataset } from '../src/lib/load.js';
-import { GUEST_NOTE, upsertCredit } from '../src/lib/credits.js';
+import { GUEST_NOTE, multiSeason, upsertCredit } from '../src/lib/credits.js';
 import { personMatcher } from '../src/lib/match-person.js';
 import { failed } from '../src/lib/failures.js';
 import { assertCleared, SOURCES } from '../src/lib/sources/registry.js';
@@ -541,6 +541,7 @@ async function collectFromYouTube(apply: boolean): Promise<void> {
 
   const { dataset } = await loadDataset();
   const matcher = personMatcher(dataset.people, dataset.shows);
+  const several = multiSeason(dataset.shows);
   const dir = apply ? join(DATA_ROOT, 'people') : STAGING;
   await mkdir(dir, { recursive: true });
 
@@ -591,6 +592,7 @@ async function collectFromYouTube(apply: boolean): Promise<void> {
       }
       const result = upsertCredit((base.credits ?? []) as Person['credits'], credit as Person['credits'][number], {
         explicitRole: true,
+        keepSeriesLevel: several.has(showId),
       });
       if (result.outcome === 'already-cited') continue;
       records.set(id, { ...base, credits: result.credits } as Person);
