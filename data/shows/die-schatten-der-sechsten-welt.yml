@@ -1,0 +1,23 @@
+id: die-schatten-der-sechsten-welt
+title: Die Schatten Der Sechsten Welt
+channels:
+  - die-schattenspieler
+format: podcast
+status: unknown
+description: "Preserved on the Internet Archive. System per the uploader's own
+  tags: Shadowrun. Uploader licence:
+  http://creativecommons.org/licenses/by-nc/3.0/."
+links:
+  website: https://archive.org/details/DieSchattenDerSechstenWeltEpisode3
+seasons:
+  - ordinal: 1
+    game: shadowrun
+    episode_count: 4
+    started: 2014-01-01
+    ended: 2016-03-15
+image:
+  url: https://archive.org/services/img/DieSchattenDerSechstenWeltEpisode3
+  licence: CC-BY-NC-3.0
+  attribution: Die SchattenSpieler, CC-BY-NC-3.0. Via the Internet Archive.
+  source: https://archive.org/details/DieSchattenDerSechstenWeltEpisode3
+  depicts: Cover art for Die Schatten Der Sechsten Welt

@@ -1,0 +1,17 @@
+id: daniel-matthews
+canonical_name: Daniel Matthews
+sort_name: Matthews, Daniel
+aliases:
+  - id: default
+    name: Daniel Matthews
+    alias_type: legal
+credits:
+  - show: adventures-in-warhammer
+    season: 1
+    role: player
+    alias: default
+    sources:
+      - tier: official
+        url: https://www.youtube.com/watch?v=UR8sO4qiHZc
+        note: Cast per the production's own description of "01 The Hunt | Adventures in
+          Warhammer The Old World RPG Actual Play".

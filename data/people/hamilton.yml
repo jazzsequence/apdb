@@ -1,0 +1,18 @@
+id: hamilton
+canonical_name: Hamilton
+sort_name: Hamilton
+aliases:
+  - id: default
+    name: Hamilton
+    alias_type: handle
+credits:
+  - show: adventures-in-warhammer
+    season: 1
+    role: player
+    character: Narrator
+    alias: default
+    sources:
+      - tier: official
+        url: https://www.youtube.com/watch?v=YodJLzo7A1s
+        note: Cast per the production's own description of "Adventures in Mordheim | 01
+          Sigmar's Ruin | Warhammer Fantasy Roleplay".

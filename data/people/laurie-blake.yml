@@ -1,0 +1,18 @@
+id: laurie-blake
+canonical_name: Laurie Blake
+sort_name: Blake, Laurie
+aliases:
+  - id: default
+    name: Laurie Blake
+    alias_type: legal
+credits:
+  - show: chaotic-neutral-plays-call-of-cthulhu
+    season: 1
+    role: player
+    character: Eldritch Presley
+    alias: default
+    sources:
+      - tier: official
+        url: https://www.youtube.com/watch?v=CTqs3w1b4hc
+        note: Cast per the production's own description of "Edge of Darkness | Chaotic
+          Neutral Plays Call of Cthulhu".
