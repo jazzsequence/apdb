@@ -1,4 +1,4 @@
-# Discovery sweep — 2026-11-28
+# Discovery sweep — 2026-11-30
 
 Automated run. Credits that needed no guessing are already in the `data/` diff.
 What is listed below was **not filed**. It came from a reference work or a wiki,
@@ -8,22 +8,16 @@ each one against something closer to the fact before filing it.
 
 ## Person-first sweep
 
-174 people read, **0 lookups failed**. **1 show** with no record here (named by 1 credit), **2 missing credits** on shows we already have, 1534 unclear, 6700 excluded as not actual play. 9 candidates filed and not listed here.
-
-### Shows with no record
-
-| Show | Named by | Role / character | Why it reads as actual play |
-| --- | --- | --- | --- |
-| [Filmography](https://en.wikipedia.org/wiki/Matthew_Mercer_filmography) | matthew-mercer | GM/DM | lead describes an actual play / live play series |
+173 people read, **0 lookups failed**. **0 shows** with no record here (named by 0 credits), **2 missing credits** on shows we already have, 1543 unclear, 6695 excluded as not actual play. 9 candidates filed and not listed here.
 
 ### Missing credits on shows we have
 
 | Person | Show | Role / character | Evidence |
 | --- | --- | --- | --- |
 | erika-ishii | `ny-by-night` | — | category "Actual play web series" |
-| celia-rose-gooding | `critical-role` | {{tableTBA}} as {{tableTBA}} | category "Actual play podcasts" |
+| celia-rose-gooding | `critical-role` | — | category "Actual play podcasts" |
 
-<details><summary>Unclear — read these before deciding (1534)</summary>
+<details><summary>Unclear — read these before deciding (1543)</summary>
 
 - **erica-lindbeck** — The Seven Deadly Sins: no Wikipedia article for this work — nothing to classify it by
 - **erica-lindbeck** — Mordred: no Wikipedia article for this work — nothing to classify it by
@@ -116,13 +110,28 @@ each one against something closer to the fact before filing it.
 - **gemma-whelan** — Radiant Vermin (2015): no Wikipedia article for this work — nothing to classify it by
 - **gemma-whelan** — Underdog: The Other Other Brontë (2024): no Wikipedia article for this work — nothing to classify it by
 - **gemma-whelan** — Herself (2010): no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — Episode XLIX: no Wikipedia article for this work — nothing to classify it by
 - **grey-delisle** — Barbara Eileen Gordon: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Evil Con Carne: no Wikipedia article for this work — nothing to classify it by
 - **grey-delisle** — Dis-Harmony/Collect All 5/Ninjcompoop: no Wikipedia article for this work — nothing to classify it by
 - **grey-delisle** — Talent Suckers/Ole/Mini-Puffs: no Wikipedia article for this work — nothing to classify it by
 - **grey-delisle** — Planet of the Taz: no Wikipedia article for this work — nothing to classify it by
 - **grey-delisle** — Alien Girl #1: no Wikipedia article for this work — nothing to classify it by
 - **grey-delisle** — Ice Queen: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Patricia Bunny: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Prom Night: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Super Best Friends Forever: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Belly Bros: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — The Soccer Football Movie: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Sharwyn: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Wubbzy: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — A Haunt of a Thousand Voices!: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Supermodels: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Breakfast Princess: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Go! Go! Moba Boy!: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Shrinking Rae: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Kya: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — When Marnie Was There: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Bayonetta: Bloody Fate: no Wikipedia article for this work — nothing to classify it by
 - **griffin-mcelroy** — My Brother, My Brother and Me: no actual-play signal in categories or lead
 - **griffin-mcelroy** — The Adventure Zone: Here There Be Gerblins: no Wikipedia article for this work — nothing to classify it by
 - **griffin-mcelroy** — The Adventure Zone: Murder on the Rockport Limited!: no Wikipedia article for this work — nothing to classify it by
@@ -880,16 +889,6 @@ each one against something closer to the fact before filing it.
 - **seth-green** — Foreign Affairs: no actual-play signal in categories or lead
 - **seth-green** — 8 Simple Rules for Buying My Teenage Daughter: no actual-play signal in categories or lead
 - **seth-green** — Back to the Woods: no actual-play signal in categories or lead
-- **seth-green** — A House Full of Peters: no actual-play signal in categories or lead
-- **seth-green** — Foxx in the Men House: no actual-play signal in categories or lead
-- **seth-green** — Nanny Goats: no actual-play signal in categories or lead
-- **seth-green** — Follow the Money: no actual-play signal in categories or lead
-- **seth-green** — Three Directors: no actual-play signal in categories or lead
-- **seth-green** — The D in Apartment 23: no actual-play signal in categories or lead
-- **seth-green** — V Is for Mystery: no actual-play signal in categories or lead
-- **seth-green** — Cop and a Half-Wit: no actual-play signal in categories or lead
-- **seth-green** — The Peter Principal: no actual-play signal in categories or lead
-- **seth-green** — Dearly Deported: no actual-play signal in categories or lead
 - **simone-missick** — The Defenders (2018): no Wikipedia article for this work — nothing to classify it by
 - **simone-missick** — Jinn (2019): no Wikipedia article for this work — nothing to classify it by
 - **simone-missick** — Altered Carbon (2020): no Wikipedia article for this work — nothing to classify it by
@@ -1362,13 +1361,6 @@ each one against something closer to the fact before filing it.
 - **bob-the-drag-queen** — Cherry Pop: no Wikipedia article for this work — nothing to classify it by
 - **bob-the-drag-queen** — The Traitors, season 3: no actual-play signal in categories or lead
 - **brandon-routh** — Norwalk High School: no actual-play signal in categories or lead
-- **brandon-routh** — Crisis on Infinite Earths: Part Five: no Wikipedia article for this work — nothing to classify it by
-- **brandon-routh** — A Head of Her Time: no Wikipedia article for this work — nothing to classify it by
-- **brandon-routh** — Mortal Khanbat: no Wikipedia article for this work — nothing to classify it by
-- **brandon-routh** — Mr. Parker's Cul-De-Sac: no Wikipedia article for this work — nothing to classify it by
-- **brandon-routh** — Romeo v Juliet: Dawn of Justness: no Wikipedia article for this work — nothing to classify it by
-- **brandon-routh** — Superhero Fight Club: no Wikipedia article for this work — nothing to classify it by
-- **brandon-routh** — Superhero Fight Club 2.0: no Wikipedia article for this work — nothing to classify it by
 - **brandon-routh** — Invasion!: no actual-play signal in categories or lead
 - **brandon-routh** — Night of the Hawk: no Wikipedia article for this work — nothing to classify it by
 - **brandon-routh** — Progeny: no Wikipedia article for this work — nothing to classify it by
@@ -1417,12 +1409,20 @@ each one against something closer to the fact before filing it.
 - **brandon-routh** — Crisis on Infinite Earths: Part Two: no Wikipedia article for this work — nothing to classify it by
 - **brandon-routh** — Crisis on Infinite Earths: Part Three: no Wikipedia article for this work — nothing to classify it by
 - **brandon-routh** — Crisis on Infinite Earths: Part One: no Wikipedia article for this work — nothing to classify it by
+- **brandon-routh** — Crisis on Infinite Earths: Part Five: no Wikipedia article for this work — nothing to classify it by
+- **brandon-routh** — A Head of Her Time: no Wikipedia article for this work — nothing to classify it by
+- **brandon-routh** — Mortal Khanbat: no Wikipedia article for this work — nothing to classify it by
+- **brandon-routh** — Mr. Parker's Cul-De-Sac: no Wikipedia article for this work — nothing to classify it by
+- **brandon-routh** — Romeo v Juliet: Dawn of Justness: no Wikipedia article for this work — nothing to classify it by
+- **brandon-routh** — Superhero Fight Club: no Wikipedia article for this work — nothing to classify it by
+- **brandon-routh** — Superhero Fight Club 2.0: no Wikipedia article for this work — nothing to classify it by
 - **brennan-lee-mulligan** — AA: no actual-play signal in categories or lead
 - **brennan-lee-mulligan** — Parker Bradley (voice): no Wikipedia article for this work — nothing to classify it by
 - **brennan-lee-mulligan** — Strong Female Protagonist: no actual-play signal in categories or lead
 - **brennan-lee-mulligan** — Make Some Noise: no Wikipedia article for this work — nothing to classify it by
 - **brennan-lee-mulligan** — Round 4: no Wikipedia article for this work — nothing to classify it by
 - **brennan-lee-mulligan** — Ultramechatron Team Go!: no Wikipedia article for this work — nothing to classify it by
+- **brennan-lee-mulligan** — To Catch a Branzino: no Wikipedia article for this work — nothing to classify it by
 - **brett-gelman** — Stranger Things, season 4 vol. 2: no Wikipedia article for this work — nothing to classify it by
 - **brian-david-gilbert** — 2winz²: no Wikipedia article for this work — nothing to classify it by
 - **brian-posehn** — The Solo Oscillation: no Wikipedia article for this work — nothing to classify it by
@@ -1511,7 +1511,10 @@ each one against something closer to the fact before filing it.
 - **dominic-monaghan** — The Gaffer Tapes: Fantasy Football Podcast: no actual-play signal in categories or lead
 - **dominic-monaghan** — Stockport, So Good They Named It Once (1999): no Wikipedia article for this work — nothing to classify it by
 - **dominic-monaghan** — Moriarty: The Silent Order, Book 2 (2023): no Wikipedia article for this work — nothing to classify it by
+- **dominic-monaghan** — Lost, season 4: no actual-play signal in categories or lead
 - **dominic-monaghan** — Lost, season 1: no actual-play signal in categories or lead
+- **dominic-monaghan** — Lost, season 3: no actual-play signal in categories or lead
+- **dominic-monaghan** — Lost, season 2: no actual-play signal in categories or lead
 - **dominic-monaghan** — Monster Butler: no Wikipedia article for this work — nothing to classify it by
 - **dominic-monaghan** — The Millionaire Tour: no Wikipedia article for this work — nothing to classify it by
 - **dylan-sprouse** — That's So Suite Life of Hannah Montana: no actual-play signal in categories or lead
@@ -1567,12 +1570,12 @@ each one against something closer to the fact before filing it.
 <details><summary>Raw output, including what each pass held back for a person to decide</summary>
 
 ```
-125 audit finding(s) before this import, 127 after.
+126 audit finding(s) before this import, 129 after.
 
 3 new or changed:
-   [seasons with no credits] Alli Diskin — 1/1 seasons empty (S1)
-   [show title looks like a person, not a production] Alli Diskin — no credits, and the title is a personal name. Probably an uploader taken as a show title; check before keeping.
-   [shows defaulted to D&D 5e] 63 shows are all-5e with no sourced system line — check they were not defaulted
+   [seasons with no credits] Die Schatten Der Sechsten Welt — 1/1 seasons empty (S1)
+   [season with players but no GM] Adventures in... Warhammer — S1 (4 credits, none GMing)
+   [season with players but no GM] Chaotic Neutral Plays Call of Cthulhu — S1 (4 credits, none GMing)
 ```
 
 </details>
@@ -1585,33 +1588,110 @@ each one against something closer to the fact before filing it.
 > actual-play-db@0.1.0 discover:youtube
 > tsx scripts/discover-youtube.ts
 
-  search failed for "actual play dnd campaign": YouTube 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleap
-  search failed for "call of cthulhu actual play": YouTube 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleap
-  search failed for "pathfinder actual play": YouTube 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleap
-  search failed for "ttrpg actual play campaign": YouTube 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleap
-  search failed for "blades in the dark actual play": YouTube 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleap
-  search failed for "daggerheart actual play": YouTube 429: {
-  "error": {
-    "code": 429,
-    "message": "Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleap
 
-0 candidate channel(s).
+28 candidate channel(s).
 
+
+REALM: A D&D Actual Play Series  (UCoDQBXEfMFQHGU0T-TUHIUQ)
+     17 eps  Season 0 & 1 of REALM                                no cast in descriptions
+     13 eps  Season One: Paradise Nigh                            no cast in descriptions
+
+High Rollers DnD  (UC3qtZRMtWNaD2Q96STxgOrA)
+    195 eps  Campaign 2: AEROIS (5e D&D)                          no cast in descriptions
+    128 eps  Campaign 3: ALTHEYA: The Dragon Empire (5e D&D)      no cast in descriptions
+    100 eps  Campaign 1: LIGHTFALL (5e D&D)                       no cast in descriptions
+     87 eps  One Shots, Live Shows & Specials!                    no cast in descriptions
+     14 eps  Aerois | Chapter Twenty Five: At the Edge of the Uni no cast in descriptions
+     14 eps  Aerois | Chapter Twenty One: The Valley of Death     no cast in descriptions
+
+Silvery Bards  (UCPmkm6oVPcLIvUFysaxixdg)
+     56 eps  The Chronicles of Celestria – Full Campaign Chronolo no cast in descriptions
+     48 eps  Campaign 1: Embers of Anarchy - The Chronicles of Ce no cast in descriptions
+      7 eps  Campaign 2: Curse of Strahd                          no cast in descriptions
+
+The Kingdom Sleeps | Bedtime DnD Actual Play  (UCBj4HeNOOLyUnE51q3jqtpg)
+     44 eps  The Kingdom Sleeps | D&D Bedtime Adventures          no cast in descriptions
+     13 eps  Yohm | Arc 1                                         no cast in descriptions
+      9 eps  Nina | Arc 2                                         no cast in descriptions
+      7 eps  Hiram | Arc 3                                        no cast in descriptions
+
+Chaotic Neutral  (UC6KvUTHUfCUF05gfnFTBHjA)
+     13 eps  Chaotic One Shots                                    no cast in descriptions
+
+The Glass Cannon Network  (UC83CJFLyDe72XgkKBd5a9IA)
+    100 eps  Glass Cannon Live! | Pathfinder 2E Strange Aeons Adv 5 credits readable
+         PLz3Be--ot61NuA-PaoFDt-GlKOSbxQIfq
+           player       Troy Lavallee as GM
+           player       Grant Berger
+           player       Matthew Capodicasa
+           player       Skid Maher
+           player       Joe O'Brien
+     60 eps  Androids & Aliens | Starfinder Dead Suns Adventure P no cast in descriptions
+     45 eps  Haunted City | Original Blades in the Dark Adventure 4 credits readable
+         PLz3Be--ot61Nip0tbIMHcVnZWz3LOE_rb
+           player       Jared Logan as GM
+           player       Ross Bryant
+           player       Josephine McAdam
+           player       Abubakar Salim
+     20 eps  Voyagers of the Jump | Original Traveller Adventure  5 credits readable
+         PLz3Be--ot61P_-ge1l71k7ps4y8U12H4A
+           player       Matthew Capodicasa as Referee
+           player       Sydney Amanuel
+           player       Skid Maher
+           player       Alicia Marie
+           player       Seth Skorkowsky
+     11 eps  Inherit the Sand | Original Dune: Adventures in the  no cast in descriptions
+      5 eps  The Glass Cannon Podcast Campaign Two Character Intr no cast in descriptions
+
+CPlusContent  (UCqZjfTxFNA20C-bJdhUJrbw)
+     64 eps  C+ Spooky | Horror-themed TTRPG Actual Play Series a no cast in descriptions
+     57 eps  C+ Fantasy | Fantasy-themed TTRPG Actual Play Series no cast in descriptions
+     37 eps  C+ One-Shots & Limited Series                        no cast in descriptions
+     30 eps  C+ Sci-Fi | Science Fiction-themed TTRPG Actual Play no cast in descriptions
+      6 eps  Star Trek Adventures | Star Trek: Pioneer            no cast in descriptions
+
+Into the Darkness Club  (UCYk0EPjEA-CFxFbRQJLPFeg)
+     15 eps  The Magnus Archives RPG                              no cast in descriptions
+     13 eps  Mothership: Et in Arcadia Ego                        no cast in descriptions
+
+FaenlissFynurlyActualPlays  (UCBnqfmGbzwtxwCL1NRv0Lxg)
+      8 eps  Faenliss's Adventure Playtests                       no cast in descriptions
+
+BORP!  (UCl0hUh0RnT0cWdliXAnzEaQ)
+      4 eps  Ironfang Invasion | Pathfinder 2e Actual Play Campai no cast in descriptions
+      4 eps  Mummy's Mask | Pathfinder 2e Actual Play Campaign    no cast in descriptions
+
+Table Runners - Actual Play TTRPG!  (UCHGEWQmKGgPzBe7FBgO9uFA)
+     54 eps  STILLHEARTH (D&D5e Actual Play Series)               no cast in descriptions
+     19 eps  Actual Play - TTRPG ONE SHOT ADVENTURES              3 credits readable
+         PL9WmhzpDbXnnb-F41wZzSZoi-Xdw4DmZF
+           producer     Jessi Wills
+           editor       Jessi Wills
+           editor       Mark Walentiny
+
+Arcanarama  (UCZypxipNmn_8WzTwy_2lXqQ)
+     79 eps  Arcanarama | Campaign One                            no cast in descriptions
+      4 eps  Overdark | Mini Arc Mondays                          no cast in descriptions
+
+OSRPG  (UClXx5ASEx5X5naosmlYd5gA)
+     23 eps  Blades in the Dark Season 1                          no cast in descriptions
+     18 eps  VtM: Dark City Season 1                              no cast in descriptions
+     10 eps  Shades of Legacy Campaign                            no cast in descriptions
+
+Rigamaroll  (UCK_fPDGpaxxqNhGDlmz5aqg)
+     13 eps  Rigamaroll Campaign 1                                no cast in descriptions
+
+Tales of Collide: Daggerheart Actual Play Podcast  (UCZSycaZLi5irMnAIU0umFXA)
+     14 eps  Phoenix Portal Season 1                              4 credits readable
+         PL6yxBISTVwyk6naS5RoyNfCMliEm6T6yX
+           player       Grace Campbell as Manda Potter  playing Vivi Briar
+           player       Ceasar Udave as L.R.N.R. playing Maple Catchum
+           player       Nathan Zimmerer as Rolo Rollington playing Edgar
+           player       Daniel Lok as your Gamemaster playing Ronaldo the newbie Gamemaster
+
+The Faint Divinities  (UChp6ah7CumiIAvWwPcUQwxA)
+     26 eps  Daggerheart Campaign 1: Fireflies                    no cast in descriptions
+      4 eps  Daggerheart One Shots                                no cast in descriptions
 
 Import a playlist with:
   npm run collect -- --youtube --playlist <ID> --show <show-id> --season <n> --dry-run
@@ -1624,115 +1704,146 @@ Import a playlist with:
 <details><summary>Raw output, including what each pass held back for a person to decide</summary>
 
 ```
-ry Rose Has Its Thorns — channel "high-rollers-dnd" already has a show
-   High Rollers DnD: Aerois | Chapter One: Stormy Skies — channel "high-rollers-dnd" already has a show
-   High Rollers DnD: Campaign 2: AEROIS (5e D&D) — channel "high-rollers-dnd" already has a show
-   High Rollers DnD: One Shots, Live Shows & Specials! — channel "high-rollers-dnd" already has a show
-   High Rollers DnD: Campaign 1: LIGHTFALL (5e D&D) — channel "high-rollers-dnd" already has a show
-   Seth Skorkowsky: Mystery of BT-SHT 365 - Campaign Diary — no readable table of players and game master in the descriptions
-   Seth Skorkowsky: Two-Headed Serpent - Campaign Diary — no readable table of players and game master in the descriptions
-   Seth Skorkowsky: Playing RPGs — no readable table of players and game master in the descriptions
-   The Glass Cannon Network: The Glass Cannon Podcast Campaign Two Character In — channel "the-glass-cannon-network" already has a show
-   The Glass Cannon Network: GCN Plays... — channel "the-glass-cannon-network" already has a show
-   The Glass Cannon Network: Master of the Metaverse: Troy Plays Persona 5 — channel "the-glass-cannon-network" already has a show
-   The Glass Cannon Network: Lorc's Gonna Lorc: Joe Plays Skyrim Requiem — channel "the-glass-cannon-network" already has a show
-   The Glass Cannon Network: tWitcher 3 - Troy plays The Witcher 3: Wild Hunt B — channel "the-glass-cannon-network" already has a show
-   The Glass Cannon Network: Dekes & Geeks: Troy Plays NHL17! — channel "the-glass-cannon-network" already has a show
-   Dungeons & Dragons: Dungeon Masters: Dungeons & Dragons: Dungeons Masters All Episodes — gathers other playlists
-   Dungeons & Dragons: Dungeon Masters: Dungeon Masters: Arcana Unleashed D&D Campaign — no readable table of players and game master in the descriptions
-   Dungeons & Dragons: Dungeon Masters: Dungeons & Dragons: Dungeons Masters All Arcana Un — mostly repeats other playlists
-   Dungeons & Dragons: Dungeon Masters: D&D Dungeon Masters | World Of Warcraft Campaign — no readable table of players and game master in the descriptions
-   Dungeons & Dragons: Dungeon Masters: Dungeons & Dragons: Dungeons Masters All Ravenloft — mostly repeats other playlists
-   Dungeons & Dragons: Dungeon Masters: Dungeon Masters: World Of Warcraft D&D Campaign — mostly repeats other playlists
-   Dungeons & Dragons: Dungeon Masters: D&D Dungeon Masters | World Of Warcraft Campaign — mostly repeats other playlists
-   The Rules Lawyer: War of Immortals (Animist + Exemplar) playtest cov — no readable table of players and game master in the descriptions
-   The Rules Lawyer: "D&D 5e players react to Pathfinder 2e" series — no readable table of players and game master in the descriptions
-   The Rules Lawyer: "Lawyer's Critique" series on D&D 5.5e / One D&D — no readable table of players and game master in the descriptions
-   The Rules Lawyer: Livestream Play — no readable table of players and game master in the descriptions
-   The Rules Lawyer: "D&D YouTubers Learn Pathfinder 2E" series — no readable table of players and game master in the descriptions
-   Ascension: Homepage Playlist — no readable table of players and game master in the descriptions
-   Ascension: Launcher Playlist — mostly repeats other playlists
-   Dice Times: Red Dead Tabletop Roleplaying Game — channel "dice-times" already has a show
-   Dice Times: Last of Us Tabletop Roleplaying Game | Broken Hear — channel "dice-times" already has a show
-   Dice Times: Attack on Titan Tabletop Roleplaying Game | The Da — channel "dice-times" already has a show
-   Dice Times: The Mummy Tabletop Roleplaying Game — channel "dice-times" already has a show
-   Dice Times: The Hunger Games Tabletop Roleplaying Game — channel "dice-times" already has a show
-   Dice Times: Attack on Titan Tabletop Roleplaying Game | Humani — channel "dice-times" already has a show
-   Dice Times: Demon Slayer Tabletop Roleplaying Game | Omen Saga — channel "dice-times" already has a show
-   Dice Times: Aliens Colonial Marines Tabletop Roleplaying Game  — channel "dice-times" already has a show
-   Dice Times: Last of Us Tabletop Roleplaying Game | Quarantine — channel "dice-times" already has a show
-   Dice Times: Stranger Things Tabletop Roleplaying Game — channel "dice-times" already has a show
-   11dragonkid: The Running Mech, a Lancer Battle Report Series — no readable table of players and game master in the descriptions
-   11dragonkid: Anzenmezzeron Hell Games, a Maleghast Actual Play  — no readable table of players and game master in the descriptions
-   11dragonkid: Drink Deep & Descend, a Lancer Lore Series — no readable table of players and game master in the descriptions
-   11dragonkid: Mechanic Brewery (Formerly Welcome to Lancer), a L — no readable table of players and game master in the descriptions
-   REALM: A D&D Actual Play Series: Season One: Paradise Nigh — channel "realm-a-new-d-d-actual-play" already has a show
-   The Kingdom Sleeps | Bedtime DnD Actual Play: Hiram | Arc 3 — channel "the-kingdom-sleeps" already has a show
-   The Kingdom Sleeps | Bedtime DnD Actual Play: Nina | Arc 2 — channel "the-kingdom-sleeps" already has a show
-   The Kingdom Sleeps | Bedtime DnD Actual Play: Yohm | Arc 1 — channel "the-kingdom-sleeps" already has a show
-   Free League Publishing: Coriolis The Great Dark Roleplaying Game — channel "free-league-publishing" already has a show
-   Free League Publishing: The Lord of the Rings™ Roleplaying — channel "free-league-publishing" already has a show
-   Free League Publishing: BLADE RUNNER – The Roleplaying Game — channel "free-league-publishing" already has a show
-   Free League Publishing: THE ONE RING™ Roleplaying Game — channel "free-league-publishing" already has a show
-   Free League Publishing: ALIEN - The Roleplaying Game — channel "free-league-publishing" already has a show
-   Moonskull: Deathrattle | Deadlands Actual Play RPG | Weird We — channel "moonskull" already has a show
-   Moonskull: Strange Aeons VOD Playlist — channel "moonskull" already has a show
-   Moonskull: Moonskull One-Shots & Mini Campaigns | TTRPG Horro — channel "moonskull" already has a show
-   Moonskull: Star Wars: Dawn of Defiance | Saga Edition Actual  — channel "moonskull" already has a show
-   Man Alone: Live Playthroughs — no readable table of players and game master in the descriptions
-   Man Alone: Main SoloRPG Campaigns — no readable table of players and game master in the descriptions
-   Man Alone: Pendragon 5 Year Campaign — no readable table of players and game master in the descriptions
-   Man Alone: Solo Playthroughs — no readable table of players and game master in the descriptions
-   Critical Play: La team Critical Play chez les copains — no readable table of players and game master in the descriptions
-   Dungeon Musings: Delta Green: Puppet Shows and Shadow Plays — channel "dungeon-musings" already has a show
-   Dungeon Musings: Mongoose's Conan the Roleplaying Game - Holiday in — channel "dungeon-musings" already has a show
-   LAWhammer: LAWhammer Warhammer Roleplay Campaign 1: The Enemy — no readable table of players and game master in the descriptions
-   Double Crit Fail: Actual Plays — no readable table of players and game master in the descriptions
-   Red Moon Roleplaying: Warhammer Fantasy Roleplay Fifth Edition — no readable table of players and game master in the descriptions
-   Red Moon Roleplaying: Warhammer Fantasy Roleplay: The Enemy Within — no readable table of players and game master in the descriptions
-   The Huddyverse : Of Bane and Blood Season 2 — no readable table of players and game master in the descriptions
-   The Huddyverse : Berlin Bloodlines Season 2 — no readable table of players and game master in the descriptions
-   John Harper: Blades in the Dark (Let's Play, Tabletop) — no readable table of players and game master in the descriptions
-   Rigamaroll: Rigamaroll Campaign 1 — channel "rigamaroll" already has a show
-   Third Floor Wars: City of Mist Actual Play — channel "third-floor-wars" already has a show
-   Third Floor Wars: One Shot Plays — channel "third-floor-wars" already has a show
-   Garblag Games: Pirates of Drinax - Traveller Actual Play — no readable table of players and game master in the descriptions
-   Garblag Games: Fractured Empire Season 2 - Star Wars Actual Play — no readable table of players and game master in the descriptions
-   Garblag Games: :Otherscape RPG - Garblag Actual Play — no readable table of players and game master in the descriptions
-   Garblag Games: Lex Arcana - Momento Mori - Part 1 Spectres of the — no readable table of players and game master in the descriptions
-   Garblag Games: Lower Decks - Star Trek Adventures — no readable table of players and game master in the descriptions
-   Garblag Games: West Marches Campaign — no readable table of players and game master in the descriptions
-   Garblag Games: Daggerheart Actual Play - The Mechanolith — no readable table of players and game master in the descriptions
-   Garblag Games: Red Hand of Doom - Heroic Deeds Actual Play — no readable table of players and game master in the descriptions
-   Garblag Games: Once Upon A Time In The Old World Season 3 - WFRP  — no readable table of players and game master in the descriptions
-   Garblag Games: Once Upon a Time in the Old World - Season 2 - WFR — no readable table of players and game master in the descriptions
-   Limithron: Dark Caribbean Research — no readable table of players and game master in the descriptions
-   The DM Lair Plays: Fallout RPG Actual Play — no readable table of players and game master in the descriptions
-   The DM Lair Plays: Mothership RPG Actual Play — no readable table of players and game master in the descriptions
-   The DM Lair Plays: Manus Invictus | D&D 5e Actual Play — no readable table of players and game master in the descriptions
-   The DM Lair Plays: D&D One-Shot Games — no readable table of players and game master in the descriptions
-   The DM Lair Plays: D&D Adventure Creation Streams — no readable table of players and game master in the descriptions
-   The DM Lair Plays: Sword Coast Guard | D&D 5e Actual Play — no readable table of players and game master in the descriptions
-   Happy Jacks RPG Network: Happy Jacks RPG Podcast Season 37 — channel "happy-jacks" already has a show
-   Happy Jacks RPG Network: Apostates of Dune | Dune: Adventures in the Imperi — channel "happy-jacks" already has a show
-   Happy Jacks RPG Network: Happy Jacks RPG Podcast Season 36 — channel "happy-jacks" already has a show
-   Happy Jacks RPG Network: Happy Jacks RPG Podcast Season 35 — channel "happy-jacks" already has a show
-   Happy Jacks RPG Network: Happy Jacks RPG Podcast Season 34 — channel "happy-jacks" already has a show
-   Happy Jacks RPG Network: Aldgate Adventures | Savage Worlds — channel "happy-jacks" already has a show
-   Happy Jacks RPG Network: Happy Jacks RPG Podcast Season 33 — channel "happy-jacks" already has a show
-   Happy Jacks RPG Network: Pinnacles | Wild Talents | Actual Play — channel "happy-jacks" already has a show
-   Happy Jacks RPG Network: Happy Jacks RPG Podcast Season 32 — channel "happy-jacks" already has a show
-   Happy Jacks RPG Network: Happy Jacks RPG Podcast Season 29 — channel "happy-jacks" already has a show
-   Happy Jacks RPG Network: The Unsung Tales | The One Ring 2nd Edition | Actu — channel "happy-jacks" already has a show
-   Happy Jacks RPG Network: Happy Jacks RPG Podcast Season 31 — channel "happy-jacks" already has a show
-   Happy Jacks RPG Network: The Drop: New System Playtest — channel "happy-jacks" already has a show
-   Alchemy RPG: Learn To Play Workshops — no readable table of players and game master in the descriptions
-   Table Runners - Actual Play TTRPG!: StillHearth - DnD Actual Play — channel "table-runners-actual-play-ttrpg" already has a show
-   Table Runners - Actual Play TTRPG!: Actual Play - TTRPG ONE SHOT ADVENTURES — channel "table-runners-actual-play-ttrpg" already has a show
-   Bandit's Keep Actual Play: Home Brew BX Adventures — channel "bandit-s-keep-actual-play" already has a show
-   Bandit's Keep Actual Play: Hyperborean Tales - Astonishing Swordsmen and Sorc — channel "bandit-s-keep-actual-play" already has a show
-   Bandit's Keep Actual Play: A Thousand Thousand Islands - Dungeon Crawl Classi — channel "bandit-s-keep-actual-play" already has a show
-   RebelThenKing: Battlecry Playtest — no readable table of players and game master in the descriptions
+> actual-play-db@0.1.0 sweep:youtube
+> tsx scripts/sweep-youtube.ts --castable-out out/castable.tsv
+
+
+444 candidate channels from 65 searches.
+118 channels with >= 2000 subscribers.
+
+3 catalogued show(s) still await a cast; queued again.
+Vijay Television  (28,900,000 subs) — 5 series
+PrestonPlayz  (18,000,000 subs) — 4 series
+UnspeakablePlays  (8,370,000 subs) — 1 series
+dakblake  (4,080,000 subs) — 36 series
+Jessii Vee  (3,760,000 subs) — 6 series
+Avatar Legends  (3,410,000 subs) — 1 series
+berleezy  (2,960,000 subs) — 8 series
+Critical Role  (2,900,000 subs) — 6 series
+AfroSenju XL  (2,130,000 subs) — 5 series
+Hakos Baelz Ch. hololive  (1,240,000 subs) — 1 series
+Dungeons & Dragons  (760,000 subs) — 15 series
+Avatar: The Last Airbender  (383,000 subs) — 1 series
+Amaz  (355,000 subs) — 1 series
+Bricky EP. 2  (262,000 subs) — 1 series
+AlphaReplay  (248,000 subs) — 1 series
+High Rollers DnD  (216,000 subs) — 27 series
+Seth Skorkowsky  (139,000 subs) — 4 series
+Caddy Plays  (132,000 subs) — 27 series
+Quinns Quest  (116,000 subs) — 3 series
+Baalorlord  (112,000 subs) — 5 series
+World of Darkness  (95,500 subs) — 5 series
+Lexy  (78,200 subs) — 3 series
+The Glass Cannon Network  (74,900 subs) — 12 series
+Chaotic Neutral  (72,600 subs) — 5 series
+Rhapsody  (62,500 subs) — 1 series
+Worlds Beyond Number  (58,200 subs) — 1 series
+FORGE-DND LIVE PLAY  (55,500 subs) — 4 series
+Dungeons & Dragons: Dungeon Masters  (50,900 subs) — 8 series
+The Rules Lawyer  (50,200 subs) — 5 series
+Ascension  (48,200 subs) — 2 series
+Dice Times  (39,500 subs) — 12 series
+11dragonkid  (33,700 subs) — 4 series
+Glueboy  (28,400 subs) — 2 series
+REALM: A D&D Actual Play Series  (24,600 subs) — 2 series
+Liveplayrock-official  (23,900 subs) — 7 series
+The Kingdom Sleeps | Bedtime DnD Actual Play  (23,800 subs) — 4 series
+Free League Publishing  (18,800 subs) — 6 series
+Moonskull  (18,200 subs) — 8 series
+Man Alone  (16,700 subs) — 4 series
+Tales off the Script  (14,500 subs) — 1 series
+The Evil Dungeon Master  (13,800 subs) — 13 series
+Dork Tales  (13,400 subs) — 1 series
+Turk's RPG Couch  (12,600 subs) — 15 series
+Dungeon Doomhand | D&D Actual Play & DM Tips  (12,000 subs) — 9 series
+Complex Action  (11,800 subs) — 1 series
+Critical Play  (10,700 subs) — 1 series
+Dungeon Musings  (10,700 subs) — 5 series
+EN World Live | D&D & TTRPG News  (9,920 subs) — 9 series
+LAWhammer  (9,720 subs) — 1 series
+The Bad Spot  (9,470 subs) — 9 series
+Apocalypse Players  (9,310 subs) — 1 series
+Legion of Myth  (8,910 subs) — 2 series
+Red Moon Roleplaying  (8,170 subs) — 3 series
+Quests & Chaos  (7,670 subs) — 8 series
+The Huddyverse   (7,490 subs) — 2 series
+John Harper  (7,390 subs) — 1 series
+Into the Darkness Club  (6,940 subs) — 2 series
+Rigamaroll  (6,740 subs) — 1 series
+Third Floor Wars  (6,520 subs) — 3 series
+Garblag Games  (6,500 subs) — 10 series
+Bonding With Boardgames & RPGs  (6,490 subs) — 8 series
+Limithron  (6,330 subs) — 1 series
+The DM Lair Plays  (5,990 subs) — 6 series
+Happy Jacks RPG Network  (5,770 subs) — 13 series
+d20play  (5,120 subs) — 33 series
+Table Runners - Actual Play TTRPG!  (5,010 subs) — 3 series
+Bandit's Keep Actual Play  (4,620 subs) — 3 series
+Hyperdice  (4,360 subs) — 1 series
+RebelThenKing  (4,260 subs) — 2 series
+Dungeon Damsel  (4,130 subs) — 2 series
+NWTBPODCAST  (4,050 subs) — 8 series
+Theatre Macabre  (3,680 subs) — 1 series
+Fuzzy on the Details  (3,540 subs) — 2 series
+Three Skulls Tavern  (3,390 subs) — 10 series
+FedorableWill - TTRPG Quests  (3,140 subs) — 2 series
+Blood Roll  (3,060 subs) — 1 series
+SciFriDM  (2,840 subs) — 1 series
+Saving Throw Society  (2,830 subs) — 3 series
+Roll Corruption  (2,800 subs) — 7 series
+Rise Heroes Rise!  (2,700 subs) — 5 series
+Two D Ten  (2,550 subs) — 1 series
+Lone Horizons  (2,520 subs) — 1 series
+THE INFINITE CONSTRUCT  (2,510 subs) — 1 series
+Ryan of the North  (2,430 subs) — 5 series
+Roll to One  (2,420 subs) — 9 series
+Twenty Sides to Every Story  (2,330 subs) — 5 series
+Role Playing Public Radio  (2,320 subs) — 6 series
+Looking For Mom  (2,320 subs) — 16 series
+The Pocket Dimension  (2,290 subs) — 3 series
+Rolls of Engagement  (2,230 subs) — 2 series
+Dungeons & Dice  (2,210 subs) — 1 series
+Undeniably Good Time  (2,050 subs) — 3 series
+
+2 channels, 2 shows added.
+
+2 have a readable cast — import with --youtube --playlist:
+   chaotic-neutral-plays-call-of-cthulhu  PLLequ-GJiOFU  (4 cast)
+   adventures-in-warhammer  PLLGm-axvlfhE  (4 cast)
+
+   full list -> out/castable.tsv
+
+463 series held for review:
+   Vijay Television: Ottikichi - Vijay Sethupathi x Sachu Madrasi | Big — no readable table of players and game master in the descriptions
+   Vijay Television: Bigg Boss Tamil Season 10 | Contestant Intro — no readable table of players and game master in the descriptions
+   Vijay Television: Bigg Boss Season 10 | Digital Exclusive — no readable table of players and game master in the descriptions
+   Vijay Television: Ippadikku Admin | Bigg Boss Tamil Season 10 — no readable table of players and game master in the descriptions
+   Vijay Television: Cooku With Comali 7 | Webisode & Trouble Series — no readable table of players and game master in the descriptions
+   PrestonPlayz: PrestonPlayz: Minecraft's Rarest Seeds — no readable table of players and game master in the descriptions
+   PrestonPlayz: PrestonPlayz: Exposing Fake Videos — no readable table of players and game master in the descriptions
+   PrestonPlayz: PrestonPlayz: Minecraft Scary Myths — no readable table of players and game master in the descriptions
+   PrestonPlayz: PrestonPlayz: Insane Minecraft Mods — no readable table of players and game master in the descriptions
+   UnspeakablePlays: Playing Wobbly Life Without Breaking LAWS! — no readable table of players and game master in the descriptions
+   dakblake: Dakblake Plays My Singing Monsters — no readable table of players and game master in the descriptions
+   dakblake: Hello Neighbor - Official Release PLAYTHROUGH — no readable table of players and game master in the descriptions
+   dakblake: My Little Blacksmith Shop Series — no readable table of players and game master in the descriptions
+   dakblake: Dakblake Plays Zoonomaly — no readable table of players and game master in the descriptions
+   dakblake: Bendy And The Ink Machine Series — no readable table of players and game master in the descriptions
+   dakblake: Minecraft Adventure Maps: Season 1 — no readable table of players and game master in the descriptions
+   dakblake: Dakblake Plays Zoochosis — no readable table of players and game master in the descriptions
+   dakblake: Dakblake Plays Bendy And The Dark Revival — no readable table of players and game master in the descriptions
+   dakblake: Dakblake Plays Dark Pals — no readable table of players and game master in the descriptions
+   dakblake: Dakblake Plays Schoolboy Runaway — no readable table of players and game master in the descriptions
+   dakblake: Dakblake Plays Joyville — no readable table of players and game master in the descriptions
+   dakblake: Dakblake Plays Hello Guest — no readable table of players and game master in the descriptions
+   dakblake: Dakblake Plays Choo Choo Charles — no readable table of players and game master in the descriptions
+   dakblake: Dakblake Plays That's Not My Neighbor — no readable table of players and game master in the descriptions
+   dakblake: Dakblake Story: Granny (Season 2) — no readable table of players and game master in the descriptions
+   dakblake: Dakblake Plays FNAF Secret Of The Mimic — no readable table of players and game master in the descriptions
+   dakblake: State of Decay: Season 1 — no readable table of players and game master in the descriptions
+   dakblake: Dakblake Plays The Pou Horror Game — no readable table of players and game master in the descriptions
+   dakblake: Dakblake Plays Sprunki (Incredibox Mods) — no readable table of players and game master in the descriptions
+[… 341 line(s) omitted here; the run's artifact has the whole log …]
    RebelThenKing: Player Core 2 — no readable table of players and game master in the descriptions
    Dungeon Damsel: Role Playing — no readable table of players and game master in the descriptions
    Dungeon Damsel: Crystal Saga Live Play — no readable table of players and game master in the descriptions
@@ -1744,8 +1855,25 @@ ry Rose Has Its Thorns — channel "high-rollers-dnd" already has a show
    NWTBPODCAST: Ghosts And The Machine - A Gradient Descent Series — no readable table of players and game master in the descriptions
    NWTBPODCAST: Ghosts and The Machine - A Gradient Descent Campai — mostly repeats other playlists
    NWTBPODCAST: The Ultimate Mothership RPG Experience Playlist! — mostly repeats other playlists
+   Fuzzy on the Details: Alien: Earth 616 Actual Play — no readable table of players and game master in the descriptions
+   Fuzzy on the Details: Blood Hunt Actual Play — no readable table of players and game master in the descriptions
+   Three Skulls Tavern: The One Ring 2e Mini-Campaign — no readable table of players and game master in the descriptions
+   Three Skulls Tavern: Twilight 2000 Actual Play — no readable table of players and game master in the descriptions
+   Three Skulls Tavern: Vaesen Actual Play — a show or season already has this title
+   Three Skulls Tavern: TOR Strider Mode Campaign — no readable table of players and game master in the descriptions
+   Three Skulls Tavern: One-Shots — no readable table of players and game master in the descriptions
+   Three Skulls Tavern: YEAR ZERO MINI actual plays — no readable table of players and game master in the descriptions
+   Three Skulls Tavern: Twilight: 2000 2-player co-op — no readable table of players and game master in the descriptions
+   Three Skulls Tavern: Forbidden Lands Actual Play — no readable table of players and game master in the descriptions
+   Three Skulls Tavern: Forbidden Lands SOLO: Season 1 — no readable table of players and game master in the descriptions
+   Three Skulls Tavern: Star Wars Galaxy of Adventures (in order) — no readable table of players and game master in the descriptions
    FedorableWill - TTRPG Quests: PokeQuest (Campaign & One-Shots) — no readable table of players and game master in the descriptions
    FedorableWill - TTRPG Quests: Super Smash Quest - TTRPG Actual Play Campaign — no readable table of players and game master in the descriptions
+   Blood Roll: Lets Play — no readable table of players and game master in the descriptions
+   SciFriDM: The Rising Tide (Draw Steel Actual Play) — no readable table of players and game master in the descriptions
+   Saving Throw Society: Saving Throw Society - Barrier Cities: New Orleans — no readable table of players and game master in the descriptions
+   Saving Throw Society: Saving Throw Society - Barrier Cities: New Orleans — no readable table of players and game master in the descriptions
+   Saving Throw Society: Saving Throw Society - One Shots — no readable table of players and game master in the descriptions
    Roll Corruption: Trouble in Tahme | Season 3?! — no readable table of players and game master in the descriptions
    Roll Corruption: Warhammer Fantasy Foundry Content & Campaign — no readable table of players and game master in the descriptions
    Roll Corruption: The Ballad of Eirich | A Warhammer Fantasy 4th Edi — no readable table of players and game master in the descriptions
@@ -1753,17 +1881,38 @@ ry Rose Has Its Thorns — channel "high-rollers-dnd" already has a show
    Roll Corruption: Warhammer Fantasy Roleplay 4E Season 2 — no readable table of players and game master in the descriptions
    Roll Corruption: Trouble in Tahme | Rat Pack Season 2 — no readable table of players and game master in the descriptions
    Roll Corruption: The Rat Pack Campaign | Warhammer Fantasy 4th Edit — mostly repeats other playlists
-   The RPG Blender: Rupture Actual Play — no readable table of players and game master in the descriptions
-   The RPG Blender: Kids on Brooms Play — no readable table of players and game master in the descriptions
-   The RPG Blender: RPG Blender - Paranoia Season 1 — no readable table of players and game master in the descriptions
-   The RPG Blender: RPG Blender - Exalted Season 1 — no readable table of players and game master in the descriptions
-   The RPG Blender: RPG Blender - Main Campaign — mostly repeats other playlists
-   The RPG Blender: Actual Plays — mostly repeats other playlists
+   Rise Heroes Rise!: The Fall of Blackbottom | Draw Steel Campaign — no readable table of players and game master in the descriptions
+   Rise Heroes Rise!: Alien RPG Live Plays — no readable table of players and game master in the descriptions
+   Rise Heroes Rise!: We Draw Steel Where Evil Lives! | The Iron Saints  — no readable table of players and game master in the descriptions
+   Rise Heroes Rise!: CROWS Live Plays — no readable table of players and game master in the descriptions
+   Rise Heroes Rise!: One Shots! — no readable table of players and game master in the descriptions
+   Two D Ten: Podcast Episodes — no readable table of players and game master in the descriptions
+   Lone Horizons: One Shots & Game Overviews — no readable table of players and game master in the descriptions
+   THE INFINITE CONSTRUCT: Actual Plays — no readable table of players and game master in the descriptions
    Ryan of the North: Strider Mode Solo Play - Long Play — no readable table of players and game master in the descriptions
    Ryan of the North: Free Landmark Adventures — no readable table of players and game master in the descriptions
    Ryan of the North: Blade Runner - Solo Actual Play RPG — no readable table of players and game master in the descriptions
    Ryan of the North: A PLAYER'S GUIDE to The One Ring 2E RPG — no readable table of players and game master in the descriptions
    Ryan of the North: The One Ring RPG - Strider Mode/Solo Play — no readable table of players and game master in the descriptions
+   Roll to One: 🔴STARWARS Ragtag: Parallax | OUTGUNNED Live Actua — no readable table of players and game master in the descriptions
+   Roll to One: Vecna: Eve of Ruin as a Marvel Campaign | Marvel M — no readable table of players and game master in the descriptions
+   Roll to One: 🔴STARWARS Ragtag | Dungeon World Live Actual Play — no readable table of players and game master in the descriptions
+   Roll to One: Whisked Away | D&D Actual Play — no readable table of players and game master in the descriptions
+   Roll to One: Nomenclad | ShadowDark RPG Actual Play — no readable table of players and game master in the descriptions
+   Roll to One: Whispers of Old Harbor | Monster of the Week Actua — no readable table of players and game master in the descriptions
+   Roll to One: ORBIT 21 | D&D Actual Play — no readable table of players and game master in the descriptions
+   Roll to One: Laruusian Legends | D&D Actual Play — no readable table of players and game master in the descriptions
+   Roll to One: Crow's Curtain Call | D&D Actual Play — no readable table of players and game master in the descriptions
+   Twenty Sides to Every Story: Twenty Sides Plays The Walking Dead Universe Rolep — no readable table of players and game master in the descriptions
+   Twenty Sides to Every Story: Castle Xyntillan Actual Play — no readable table of players and game master in the descriptions
+   Twenty Sides to Every Story: Isle of Dread Actual Plays — no readable table of players and game master in the descriptions
+   Twenty Sides to Every Story: Twenty Sides Plays Forbidden Lands — no readable table of players and game master in the descriptions
+   Role Playing Public Radio: RPPR Plays — no readable table of players and game master in the descriptions
+   Role Playing Public Radio: Delta Green: God's Teeth - The Original Playtest C — no readable table of players and game master in the descriptions
+   Role Playing Public Radio: The Endius Mandate: A Warhammer 40k Imperium Maled — no readable table of players and game master in the descriptions
+   Role Playing Public Radio: Descending Derelictus: A Heart the City Beneath ca — no readable table of players and game master in the descriptions
+   Role Playing Public Radio: Role Playing Public Radio — no readable table of players and game master in the descriptions
+   Role Playing Public Radio: RPPR Actual Play — no readable table of players and game master in the descriptions
    Looking For Mom: The Heroes of Lockley Glen: A Nimble Actual Play — no readable table of players and game master in the descriptions
    Looking For Mom: The Breaking Symphony: A Daggerheart Actual Play — no readable table of players and game master in the descriptions
    Looking For Mom: Bad Deal Blues: An Orbital Blues Actual Play — no readable table of players and game master in the descriptions
@@ -1779,24 +1928,24 @@ ry Rose Has Its Thorns — channel "high-rollers-dnd" already has a show
    Looking For Mom: As It Is Below: A Brindlewood Bay Actual Play Expe — no readable table of players and game master in the descriptions
    Looking For Mom: The Ambition’s Wake | Sundered Isles Co-Op Campaig — no readable table of players and game master in the descriptions
    Looking For Mom: Maia’s Game Room | Narrative Play Anthology — no readable table of players and game master in the descriptions
-   Twenty Sides to Every Story: Twenty Sides Plays The Walking Dead Universe Rolep — no readable table of players and game master in the descriptions
-   Twenty Sides to Every Story: Castle Xyntillan Actual Play — no readable table of players and game master in the descriptions
-   Twenty Sides to Every Story: Isle of Dread Actual Plays — no readable table of players and game master in the descriptions
-   Twenty Sides to Every Story: Twenty Sides Plays Forbidden Lands — no readable table of players and game master in the descriptions
-   Role Playing Public Radio: RPPR Plays — no readable table of players and game master in the descriptions
-   Role Playing Public Radio: Delta Green: God's Teeth - The Original Playtest C — no readable table of players and game master in the descriptions
-   Role Playing Public Radio: The Endius Mandate: A Warhammer 40k Imperium Maled — no readable table of players and game master in the descriptions
-   Role Playing Public Radio: Descending Derelictus: A Heart the City Beneath ca — no readable table of players and game master in the descriptions
-   Role Playing Public Radio: Role Playing Public Radio — no readable table of players and game master in the descriptions
-   Role Playing Public Radio: RPPR Actual Play — no readable table of players and game master in the descriptions
+   The Pocket Dimension: The Adventures of Bud & Herb Bonus Content! — no readable table of players and game master in the descriptions
+   The Pocket Dimension: Daggerheart Actual Plays — no readable table of players and game master in the descriptions
+   The Pocket Dimension: ADHd20: Seasons 2 – 4! — no readable table of players and game master in the descriptions
    Rolls of Engagement: Blue Note - A Vampire: The Masquerade Actual Play — no readable table of players and game master in the descriptions
    Rolls of Engagement: DIVISION 12 - A CAIN ACTUAL PLAY — no readable table of players and game master in the descriptions
+   Dungeons & Dice: New London by Night - Vampire the requiem 2nd edit — no readable table of players and game master in the descriptions
+   Undeniably Good Time: One Shots — no readable table of players and game master in the descriptions
+   Undeniably Good Time: Extinction Curse- FULL Online live play campaign — no readable table of players and game master in the descriptions
+   Undeniably Good Time: Age of Ashes- FULL Actual Play campaign — no readable table of players and game master in the descriptions
 
-4 series skipped — title states no system, so none was assumed:
+7 series skipped — no system or importable edition stated:
    Seth Skorkowsky: Seth Playing
+   The Bad Spot: Public Access - Analog Horror RPG Actual Play
+   The Bad Spot: The Lands Remaining | Souls-like RPG Actual Play
+   The Bad Spot: The Between - RPG Actual Play
    Red Moon Roleplaying: Red Moon Roleplaying
-   Looking For Mom: One Shots!
    Twenty Sides to Every Story: Dark Tower (Original Adventures Reincarnated #7)
+   Looking For Mom: One Shots!
 ```
 
 </details>
@@ -1810,50 +1959,48 @@ ry Rose Has Its Thorns — channel "high-rollers-dnd" already has a show
 > tsx scripts/import-archive.ts
 
 
-1000 archived episodes -> 45 series (>= 4 episodes).
+1000 archived episodes -> 43 series (>= 4 episodes).
 
-  + Alli Diskin                                Dungeons & Dragons   5 eps
+  + Die Schatten Der Sechsten Welt             Shadowrun            4 eps
 
 1 channel(s), 1 show(s) added from the Internet Archive.
 
-25 series held for review:
+23 series held for review:
    Bone Throwers Theater: Bone Throwers Theater — a show with the id "bone-throwers-theater" already exists
-   dregadude: dregadude — 34 upload(s) newer than what is catalogued
-   West of the Wood: West of the Wood — a show with the id "west-of-the-wood" already exists
-   Edward DuBois: Edward DuBois — a show with the id "edward-dubois" already exists
    Chris Renshaw: Chris Renshaw — a show with the id "chris-renshaw" already exists
-   d5 Gamers: d5 Gamers — a show with the id "d5-gamers" already exists
-   Plus One to Gaming: Plus One to Gaming — 20 upload(s) newer than what is catalogued
-   La Petite Pause JDR: La Petite Pause JDR — 4 upload(s) newer than what is catalogued
+   dregadude: The Djekian Crusaders — 27 upload(s) newer than what is catalogued
+   d5 Gamers: d5 Gamers — 24 upload(s) newer than what is catalogued
+   Edward DuBois: Edward DuBois — 22 upload(s) newer than what is catalogued
+   West of the Wood: West of the Wood — tagged "West of the Wood", a catalogued show
+   Plus One to Gaming: Plus One to Gaming — 2 upload(s) newer than what is catalogued
    Michael L. Jaegers & Team: Michael L. Jaegers & Team — a show with the id "michael-l-jaegers-team" already exists
-   RIchard Thomas George: Old Men — 14 upload(s) newer than what is catalogued
-   Mel White: Mel White — a show with the id "mel-white" already exists
-   TGIF Arcade: TGIF Arcade — a show with the id "tgif-arcade" already exists
-   Monster Hunt: Monster Hunt — a show with the id "monster-hunt" already exists
-   Sunday-Skypers: Sunday Skypers — 10 upload(s) newer than what is catalogued
+   TGIF Arcade: TGIF Arcade — tagged "TGIF Arcade", a catalogued show
    Canon Fodder Podcasts: Canon Fodder Podcasts — a show with the id "canon-fodder-podcasts" already exists
+   The Esoteric Order of Roleplayers: The Esoteric Order of Roleplayers — 10 upload(s) newer than what is catalogued
+   Monster Hunt: Monster Hunt — a show with the id "monster-hunt" already exists
    Dadventurous: Dadventurous — a show with the id "dadventurous" already exists
-   Audiomancer Media: Audiomancer Media — a show with the id "audiomancer-media" already exists
-   gamestersrpg.blogspot.com: gamestersrpg.blogspot.com — episodes do not all name Pathfinder; may be several series
-   Liam Gallagher: Liam Gallagher — 4 upload(s) newer than what is catalogued
-   Bill White: Bill White — 4 upload(s) newer than what is catalogued
-   The Lifecast: The Lifecast — 4 upload(s) newer than what is catalogued
-   Joe Litobarski: Uncaring Cosmos — a show with the id "uncaring-cosmos" already exists
-   Stewart Wyatt: Stewart Wyatt — episodes do not all name Powered by the Apocalypse; may be several series
-   Andy Miller: Andy Miller — a show with the id "andy-miller" already exists
+   Bill White: Bill White — 2 upload(s) newer than what is catalogued
    Role Playing Public Radio: Role Playing Public Radio — episodes do not all name Red Markets; may be several series
+   OHGG: OHGG — a show with the id "ohgg" already exists
+   Frivolous Gaming: Frivolous Gaming — a show with the id "frivolous-gaming" already exists
+   Sunday-Skypers: Sunday-Skypers — tagged "Sunday-Skypers", a catalogued show
+   A Gamer and Son: Curse Of Strahd Live Play — a show with the id "curse-of-strahd-live-play" already exists
+   John Shimmin: Librarians and Leviathans play — channel "john-shimmin" already has a show
+   Richard Thomas George: Old Men Play — channel "richard-thomas-george" already has a show
+   The Story Network: The Story Network — 3 upload(s) newer than what is catalogued
+   Audiomancer Media: Audiomancer Media — 3 upload(s) newer than what is catalogued
 
-17 series skipped — tags name no system, so none was assumed:
-   Logan Horsford: Logan Horsford (120 eps)
-   Nerd Poker with Brian Posehn and Friends: Nerd Poker (Earwolf) (31 eps)
-   Benjamin Yendall: Benjamin Yendall (22 eps)
-   Kristine Chester and Ben Yendall: Kristine Chester and Ben Yendall (14 eps)
+17 series skipped — tags name no system or edition, so none was assumed:
+   Logan Horsford: Logan Horsford (113 eps)
+   Benjamin Yendall: Benjamin Yendall (40 eps)
+   Kristine Chester and Ben Yendall: Kristine Chester and Ben Yendall (35 eps)
+   Nerd Poker with Brian Posehn and Friends: Nerd Poker (Earwolf) (30 eps)
+   A Bunch of Gamers: A Bunch of Gamers (17 eps)
+   Mel White: Mel White (16 eps)
    Claude Féry: Claude Féry (14 eps)
-   The Rolemonkeys: The Rolemonkeys (13 eps)
-   A Bunch of Gamers: A Bunch of Gamers (11 eps)
-   The Esoteric Order of Roleplayers: The Esoteric Order of Roleplayers (9 eps)
-   Andarta Yendall: Heroes S (9 eps)
-   Scott: Scott (8 eps)
+   La Petite Pause JDR: La Petite Pause JDR (14 eps)
+   Andarta Yendall: Heroes S (14 eps)
+   Whit Mattson: Whit Mattson (13 eps)
 ```
 
 </details>
@@ -1929,23 +2076,43 @@ ry Rose Has Its Thorns — channel "high-rollers-dnd" already has a show
 
 
 > actual-play-db@0.1.0 collect
-> tsx scripts/collect.ts --youtube --playlist PLErqHOYedjVE --show dungeon-masters-ravenloft-d-d-campaign --season 1 --apply
+> tsx scripts/collect.ts --youtube --playlist PLLequ-GJiOFU --show chaotic-neutral-plays-call-of-cthulhu --season 1 --apply
 
 
-8 video(s) in playlist PLErqHOYedjVE.
-2/8 descriptions carried a cast line.
-    held "Pre-order Ravenloft: The Horrors Within: https://marketplace.dndbeyond.com/BB-Ravenloft-WK" — cannot tell the performer from the character
-    held "Discover more about Ravenloft: https://www.dungeonsanddragons.com/ravenloft/" — cannot tell the performer from the character
+17 video(s) in playlist PLLequ-GJiOFU.
+1/17 descriptions carried a cast line.
+    held "Logo designed by: Lee Wildgoose" — cannot tell the performer from the character
+    held "Dom Allen - https://www.instagram.com/domJallen/" — cannot tell the performer from the character
+    held "Laurie Blake - https://www.instagram.com/blakestationone/?hl=en" — cannot tell the performer from the character
+    held "Tilly Steele - https://www.instagram.com/tillstee/?hl=en" — cannot tell the performer from the character
+    held "Anna María - https://www.instagram.com/onlyannamaria/?hl=en" — cannot tell the performer from the character
+    held "Johnny Chiodini - https://www.instagram.com/sheetbike/?hl=en" — cannot tell the performer from the character
 
-  would import 5 credit(s):
+  would import 4 credit(s):
 
-    GM/DM         Jasmine Bhullar
-    player        Mayanna Berrin  as Wesley
-    player        Christian Navarro  as Eloin Emberleaf
-    player        Neil Newbon  as Professor Crem
-    player        Devora Wilde  as Zora Thornska
+    player        Tom Syms  as Randall Hearse
+    player        Laurie Blake  as Eldritch Presley
+    player        Blair Shepperd  as Dr. Cepha Lapod
+    player        Sullivan Brown  as Valerie Drizzle
 
-5 file(s) written.
+4 file(s) written.
+
+
+> actual-play-db@0.1.0 collect
+> tsx scripts/collect.ts --youtube --playlist PLLGm-axvlfhE --show adventures-in-warhammer --season 1 --apply
+
+
+11 video(s) in playlist PLLGm-axvlfhE.
+9/11 descriptions carried a cast line.
+
+  would import 4 credit(s):
+
+    player        Hamilton  as Narrator
+    player        Chloe Elliott
+    player        Daniel Matthews
+    player        Will Byford
+
+4 file(s) written.
 ```
 
 </details>
@@ -1955,155 +2122,146 @@ ry Rose Has Its Thorns — channel "high-rollers-dnd" already has a show
 <details><summary>Raw output, including what each pass held back for a person to decide</summary>
 
 ```
-classify it by]
-      "episode of Star Trek: Strange New Worlds"
-  ? Q141566731 — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "episode of Star Trek: Strange New Worlds"
+> actual-play-db@0.1.0 discover:person
+> tsx scripts/discover-person.ts --all --max-minutes 40 --apply --json out/person-sweep.json
 
-charlie-cox  https://en.wikipedia.org/wiki/Charlie_Cox
-  ? The H Word — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "episode of The Defenders (S1 E1)"
-  ? Mean Right Hook — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "episode of The Defenders (S1 E2)"
-  ? Worst Behavior — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "episode of The Defenders (S1 E3)"
-  ? Royal Dragon — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "episode of The Defenders (S1 E4)"
-  ? Take Shelter — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "episode of The Defenders (S1 E5)"
-  ? Ashes, Ashes — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "episode of The Defenders (S1 E6)"
-  ? Fish in the Jailhouse — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "episode of The Defenders (S1 E7)"
-  ? The Defenders — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "episode of The Defenders (S1 E8)"
-  ? Spider-Man: No Way Home - The More Fun Stuff Version — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "extended version of 2021 film directed by Jon Watts"
 
-chelsea-green  https://en.wikipedia.org/wiki/Chelsea_Green
-  ? NXT North American Champion — NO SHOW RECORD
-      role unknown  [unclear: no actual-play signal in categories or lead]
-      "On the August 19 episode of NXT, The Green Regime appeared to aid the NXT North American Champion Ethan Page in his feud against Tavion Heights and Tyra Mae Steele."
-  ? 2024 — NO SHOW RECORD
-      [[WWE Champions]] as [[WWE Champions]]  [unclear: no Wikipedia article for this work — nothing to classify it by]
+Person-first sweep: 173 of 173 people with a reference handle.
+840 of 1013 people carry neither a Wikipedia link nor a QID — unreachable by this pass, and the reason it is not the whole answer.
 
-chris-hardwick  https://en.wikipedia.org/wiki/Chris_Hardwick
-  ? The Life Coach — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "2005 film directed by Josh Stolberg"
-  ? Beach House — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "1996 film directed by Leigh Scott"
 
-chris-tallman
-  nothing new (59 works read)
+erica-lindbeck  https://en.wikipedia.org/wiki/Erica_Lindbeck
+  ? The Seven Deadly Sins — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "Japanese anime television series"
+  ? Mordred — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "fictional character from the Fate franchise"
+  ? Eli Ayase — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "fictional character from Love Live! School Idol Project"
+  ? Loona — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "character from Helluva Boss"
+  ? Celica — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "fictional character from Fire Emblem Gaiden"
+  ? Heris Ardebit — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "fictional character"
+  ? Shionne — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "fictional character from Tales of Arise"
+  ? Promare — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "English dubbing of the Promare anime film"
+  ? Myrrh — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "fictional character from Fire Emblem: The Sacred Stones"
+  ? Ashley — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "WarioWare character"
+  ? Sumire Kakei — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "fictional character from Boruto"
+  ? Rubina — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "fictional character from Pokémon Horizons"
+  ? Augustine De Vries — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "fictional character in the 2025 video game The Outer Worlds 2"
+  ? Tamamo-no-Mae — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "fictional character from Fate/Extra"
+  ? Kit — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "fictional character from Gameoverse"
+  ? Silver — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "fictional character from the video game Deadlock"
+  ? Lindverne Sunbringer — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "character in Zenless Zone Zero"
+  ? Eldreda Sunbringer — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "character in Zenless Zone Zero"
+  ? Dracaene Sunbringer — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "character in Zenless Zone Zero"
+  ? Meredith Stout — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "character in the video game Cyberpunk 2077"
+  ? Misty Olszewski — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "character in the video game Cyberpunk 2077"
 
-christine-lakin  https://en.wikipedia.org/wiki/Christine_Lakin
-  ? Super Bowl XLI — NO SHOW RECORD
-      role unknown  [unclear: no actual-play signal in categories or lead]
-      "In 2006, she also appeared in a commercial called "But He Has Bud Light" that aired during Super Bowl XLI, in which her male companion wants to pick up a hitchhiker who has Bud Light beer in one hand "
-  ? With Special Guest Lauren Lapkus — NO SHOW RECORD
-      role unknown  [unclear: no actual-play signal in categories or lead]
-      "Lakin appeared on With Special Guest Lauren Lapkus on May 12, 2017."
-  ? Jungle Juice — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "2001 film"
-  ? Bethlehem — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "2014 film directed by Matt McInnis"
-  ? Mystery Woman: At First Sight — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "2006 television film directed by Kellie Martin"
-
-clint-mcelroy  https://en.wikipedia.org/wiki/Clint_McElroy
-  ? The Adventure Zone: Here There Be Gerblins — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "graphic novel"
-  ? The Adventure Zone: Murder on the Rockport Limited! — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "Graphic Novel"
-  ? The Adventure Zone: Petals to the Metal — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "Graphic Novel"
-
-dan-peck
-  nothing new (0 works read)
-
-daniel-portman  https://en.wikipedia.org/wiki/Daniel_Portman
-  ? Game of Thrones (season 2) — NO SHOW RECORD
+erik-mona  https://en.wikipedia.org/wiki/Erik_Mona
+  ? Ennies — NO SHOW RECORD
       player  [unclear: no actual-play signal in categories or lead]
-      "He portrayed this role from the second season to the final season."
-  ? Game of Thrones (season 8) — NO SHOW RECORD
-      player  [unclear: no actual-play signal in categories or lead]
-      "He portrayed this role from the second season to the final season."
+      "{{Infobox writer | name = | image = ErikMona2011Ennies.JPG | caption = Erik Mona on August 5, 2011 at the Gen Con Ennies awards show | pen_name = | birth_name = Erik Mona | birth_date = | birth_place "
+  ? Dragon — NO SHOW RECORD
+      player  [unclear: category "Defunct role-playing game magazines" — tabletop, but nothing says actual play]
+      "Mona served as the editor-in-chief of the Dungeons & Dragons role-playing game magazines Dragon beginning in 2004 and Dungeon from 2004 to 2006; at the time, both magazines were published by Paizo unt"
+  ? Dungeon — NO SHOW RECORD
+      player  [unclear: category "Defunct role-playing game magazines" — tabletop, but nothing says actual play]
+      "Mona served as the editor-in-chief of the Dungeons & Dragons role-playing game magazines Dragon beginning in 2004 and Dungeon from 2004 to 2006; at the time, both magazines were published by Paizo unt"
 
-david-harbour  https://en.wikipedia.org/wiki/David_Harbour
-  ? Peter, Paula & Murray — NO SHOW RECORD
+erika-ishii  https://en.wikipedia.org/wiki/Erika_Ishii
+  ? Best Performance — NO SHOW RECORD
       role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "sketch from Saturday Night Live"
-  ? Sauce — NO SHOW RECORD
+  ? {{nom}} — NO SHOW RECORD
       role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "sketch from Saturday Night Live"
-  ? SoulCycle — NO SHOW RECORD
+  ? Sprint Vector (2018) — NO SHOW RECORD
       role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "sketch from Saturday Night Live"
-  ? Stranger Things, season 4 vol. 2 — NO SHOW RECORD
+  ? Atsu — NO SHOW RECORD
       role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "Second volume of the fourth season of Netflix series Stranger Things"
-  ? Eric Frankenstein — NO SHOW RECORD
+  ? Extra Life D&D with Saving Throw Show (2015) — NO SHOW RECORD
       role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "fictional character from the DC Universe"
+  ? Natural 20 (2016) — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+  ? Game Engine (2016–2019) — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+  ? Starcade Marathon — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+  ? ForeverVerse (2017–2018) — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+  ? The Neon Noir — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+  ? Into Carnival Row — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+  ? The Calyx (2020) — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+  ? Dimension 20: The Seven (2021) — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+  ? The Auction with Becca Scott — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+  ? Dimension 20: Coffin Run — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+  + NY by Night — have show "ny-by-night", no credit
+      role unknown  [actual-play: category "Actual play web series"]
+  ? Dirty Laundry — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+  ? Dimension 20: Burrow's End — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
 
-deborah-ann-woll  https://en.wikipedia.org/wiki/Deborah_Ann_Woll
-  ? Satellite Award for Best Cast – Television Series — NO SHOW RECORD
-      player  [unclear: no actual-play signal in categories or lead]
-      "In 2009, she and her True Blood co-stars won the Satellite Award for Best Cast – Television Series at the 14th annual ceremony."
-  ? Tomb of Annihilation — NO SHOW RECORD
-      guest player  [unclear: category "Dungeons & Dragons modules" — tabletop, but nothing says actual play]
-      "Woll starred in the second season of Force Grey: Lost City of Omu (2017), a Dungeons & Dragons (D&D) web series which focused on the Tomb of Annihilation storyline, and appeared as a guest player in C"
-  ? Dungeon Master's Guide — NO SHOW RECORD
-      GM/DM  [unclear: category "Dungeons & Dragons sourcebooks" — tabletop, but nothing says actual play]
-      "Woll was then a consultant on the Dungeon Master's Guide (2024) for the revised 5th Edition of Dungeons & Dragons."
-  ? The H Word — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "episode of The Defenders (S1 E1)"
-  ? Take Shelter — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "episode of The Defenders (S1 E5)"
-  ? Fish in the Jailhouse — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "episode of The Defenders (S1 E7)"
-  ? The Defenders — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "episode of The Defenders (S1 E8)"
-  ? Laufey — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "fictional character from God of War"
-
-devora-wilde  
-  ? Galbrena — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "fictional character in Wuthering Waves"
-
-dominic-monaghan  https://en.wikipedia.org/wiki/Dominic_Monaghan
-  ? The Gaffer Tapes: Fantasy Football Podcast — NO SHOW RECORD
-      guest player  [unclear: no actual-play signal in categories or lead]
-      "Monaghan is a fan of The Gaffer Tapes: Fantasy Football Podcast and has appeared as a guest between April–November 2016, as well as May 2018, and submitted several audio questions which are played on "
-  ? Stockport, So Good They Named It Once (1999) — NO SHOW RECORD
+erin-yvette  https://en.wikipedia.org/wiki/Erin_Yvette
+  ? Level Up Norge{{unreliable source?|date=August 2025}} (2017) — NO SHOW RECORD
+      Alex as Alex  [unclear: no Wikipedia article for this work — nothing to classify it by]
+  ? 2018 — NO SHOW RECORD
+[… 4247 line(s) omitted here; the run's artifact has the whole log …]
       Jason Conroy as Jason Conroy  [unclear: no Wikipedia article for this work — nothing to classify it by]
   ? Moriarty: The Silent Order, Book 2 (2023) — NO SHOW RECORD
       Audible Original{{cite web|url=https://www.audible.com/pd/Moriarty-The-Silent-Order-Audiobook/B0CGKH3F5R as Audible Original{{cite web|url=https://www.audible.com/pd/Moriarty-The-Silent-Order-Audiobook/B0CGKH3F5R  [unclear: no Wikipedia article for this work — nothing to classify it by]
+  ? Lost, season 4 — NO SHOW RECORD
+      role unknown  [unclear: no actual-play signal in categories or lead]
+      "season of television series"
   ? Lost, season 1 — NO SHOW RECORD
+      role unknown  [unclear: no actual-play signal in categories or lead]
+      "season of television series"
+  ? Lost, season 3 — NO SHOW RECORD
+      role unknown  [unclear: no actual-play signal in categories or lead]
+      "season of television series"
+  ? Lost, season 2 — NO SHOW RECORD
       role unknown  [unclear: no actual-play signal in categories or lead]
       "season of television series"
   ? Monster Butler — NO SHOW RECORD
@@ -2227,10 +2385,10 @@ emily-axford  https://en.wikipedia.org/wiki/Emily_Axford
   ? Babson — NO SHOW RECORD
       Episode: "Lookout, Here We Come!" as Episode: "Lookout, Here We Come!"  [unclear: no Wikipedia article for this work — nothing to classify it by]
 
-1 show(s) with no record, 2 missing credit(s) on shows we have, 1534 unclear, 6446 excluded as not actual play.
+0 show(s) with no record, 2 missing credit(s) on shows we have, 1543 unclear, 6441 excluded as not actual play.
 
-0 credit(s) added, 6 existing credit(s) gained Wikipedia as a second source.
-1 skipped — no show record here; 50 skipped — the source states no role; 35 skipped — season unstated or role conflicts with what we hold.
+0 credit(s) added, 0 existing credit(s) gained Wikipedia as a second source.
+0 skipped — no show record here; 50 skipped — the source states no role; 35 skipped — season unstated or role conflicts with what we hold.
 
 35 claim(s) held for review:
    erika-ishii: la-by-night as player — season-unstated
@@ -2284,28 +2442,10 @@ Wrote out/person-sweep.json
 > tsx scripts/fetch-images.ts
 
 0 series image(s) from YouTube thumbnails (fair use).
-13 series image(s) from wikis and podcast feeds (fair use).
+0 series image(s) from wikis and podcast feeds (fair use).
 0 cover image(s) from the Internet Archive.
-     portrait: Amelia Tyler (CC-BY-SA-4.0)
-     portrait: Nick Lowe (CC-BY-3.0)
-2 portrait(s) from Commons (free licences only).
-     portrait: Anne Richmond (via glasscannonnetwork.fandom.com)
-     portrait: Ari Rubin (via glasscannonnetwork.fandom.com)
-     portrait: Blair Herter (via criticalrole.fandom.com)
-     portrait: Cynthia Marie (via vampire-the-masquerade-la-by-night.fandom.com)
-     portrait: Dan Casey (via criticalrole.fandom.com)
-     portrait: Dani Carr (via criticalrole.fandom.com)
-     portrait: Dani Fernandez (via dimension20.fandom.com)
-     portrait: Eric Bauza (via criticalrole.fandom.com)
-     portrait: Erica Luttrell (via criticalrole.fandom.com)
-     portrait: Ethan Nestor (via kollok.fandom.com)
-     portrait: Jennifer Hale (via criticalrole.fandom.com)
-     portrait: Justin Turner (via savingthrowshow.fandom.com)
-     portrait: Mary Lou (via glasscannonnetwork.fandom.com)
-     portrait: TJ Storm (via criticalrole.fandom.com)
-     portrait: Wendy Sullivan Green (via criticalrole.fandom.com)
-     portrait: Wes Otis (via savingthrowshow.fandom.com)
-16 portrait(s) from fan wikis (fair use).
+0 portrait(s) from Commons (free licences only).
+0 portrait(s) from fan wikis (fair use).
 ```
 
 </details>

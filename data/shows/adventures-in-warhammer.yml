@@ -1,0 +1,24 @@
+id: adventures-in-warhammer
+title: Adventures in... Warhammer
+channels:
+  - theatre-macabre
+format: video
+status: unknown
+description: "System per source: Warhammer Fantasy Roleplay 4th Edition (per the
+  series title)."
+links:
+  website: https://www.youtube.com/playlist?list=PLLGm-axvlfhE
+seasons:
+  - ordinal: 1
+    game: warhammer-frp
+    episode_count: 11
+image:
+  url: https://i.ytimg.com/vi/YodJLzo7A1s/hqdefault.jpg
+  licence: fair use
+  attribution: Adventures in... Warhammer series art, © its producers. Via YouTube.
+  source: https://www.youtube.com/playlist?list=PLLGm-axvlfhE
+  depicts: Series art for Adventures in... Warhammer
+  rationale: Low-resolution thumbnail used solely to identify the show in an index
+    of its credits. Non-commercial, does not substitute for the original, and
+    links back to the source. Removed on request by the rights holder — see
+    POLICY.md.

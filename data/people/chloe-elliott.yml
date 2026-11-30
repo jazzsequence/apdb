@@ -1,0 +1,17 @@
+id: chloe-elliott
+canonical_name: Chloe Elliott
+sort_name: Elliott, Chloe
+aliases:
+  - id: default
+    name: Chloe Elliott
+    alias_type: legal
+credits:
+  - show: adventures-in-warhammer
+    season: 1
+    role: player
+    alias: default
+    sources:
+      - tier: official
+        url: https://www.youtube.com/watch?v=UR8sO4qiHZc
+        note: Cast per the production's own description of "01 The Hunt | Adventures in
+          Warhammer The Old World RPG Actual Play".

@@ -1,0 +1,24 @@
+id: chaotic-neutral-plays-call-of-cthulhu
+title: Chaotic Neutral Plays Call of Cthulhu
+channels:
+  - chaotic-neutral
+format: video
+status: unknown
+description: "System per source: Call of Cthulhu 7th Edition (per the series title)."
+links:
+  website: https://www.youtube.com/playlist?list=PLLequ-GJiOFU
+seasons:
+  - ordinal: 1
+    game: call-of-cthulhu
+    episode_count: 17
+image:
+  url: https://i.ytimg.com/vi/hsAmTB7wWP8/hqdefault.jpg
+  licence: fair use
+  attribution: Chaotic Neutral Plays Call of Cthulhu series art, © its producers.
+    Via YouTube.
+  source: https://www.youtube.com/playlist?list=PLLequ-GJiOFU
+  depicts: Series art for Chaotic Neutral Plays Call of Cthulhu
+  rationale: Low-resolution thumbnail used solely to identify the show in an index
+    of its credits. Non-commercial, does not substitute for the original, and
+    links back to the source. Removed on request by the rights holder — see
+    POLICY.md.
