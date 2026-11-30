@@ -5,6 +5,15 @@ aliases:
   - id: default
     name: Clancy Nacht
     alias_type: legal
+image:
+  url: https://res.cloudinary.com/wellfleet/image/upload/c_fill,f_auto,h_400,q_auto,r_max,w_400/4lsluoman6tqyylzrnt60mx15ibg
+  licence: fair use
+  attribution: Clancy Nacht
+  source: https://github.com/jazzsequence/apdb/issues/51
+  depicts: Clancy Nacht
+  rationale: The subject's own headshot, submitted for this page in issue 51, which
+    states no open licence. Shown at thumbnail size solely to identify them, with
+    attribution. Removed on request.
 credits:
   - show: cainite-chronicles
     season: 1
