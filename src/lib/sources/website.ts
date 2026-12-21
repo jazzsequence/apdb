@@ -13,9 +13,8 @@
  * is cheap; inventing a performer is not.
  */
 import type { CreditRole } from '../schema.js';
+import { USER_AGENT as UA } from '../user-agent.js';
 
-const UA =
-  'ActualPlayDatabase/0.1 (community actual-play credit index; contact via repository issues)';
 
 /** Paths productions commonly put a cast on. */
 export const CAST_PATHS = [

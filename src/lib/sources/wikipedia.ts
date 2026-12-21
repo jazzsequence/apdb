@@ -32,11 +32,10 @@
 
 import { realCharacter } from '../credits.js';
 import { politeFetch } from './http.js';
+import { USER_AGENT } from '../user-agent.js';
 
 const API = 'https://en.wikipedia.org/w/api.php';
 
-const USER_AGENT =
-  'ActualPlayDatabase/0.1 (https://github.com/; community actual-play credit index) node-fetch';
 
 /** One work a person's article says they were in. Not yet a credit. */
 export interface WikiWork {

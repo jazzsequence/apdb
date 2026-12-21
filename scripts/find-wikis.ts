@@ -20,8 +20,8 @@ import { join } from 'node:path';
 import { parse } from 'yaml';
 import { DATA_ROOT } from '../src/lib/load.js';
 import { CAMPAIGN_TEMPLATES } from '../src/lib/sources/mediawiki.js';
+import { USER_AGENT as UA } from '../src/lib/user-agent.js';
 
-const UA = 'ActualPlayDatabase/0.1 (community actual-play credit index)';
 const args = process.argv.slice(2);
 const flag = (n: string) => {
   const i = args.indexOf(`--${n}`);

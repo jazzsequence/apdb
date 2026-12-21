@@ -24,6 +24,7 @@ import { parse, stringify } from 'yaml';
 import { DATA_ROOT } from '../src/lib/load.js';
 import { upsertCredit, realCharacter } from '../src/lib/credits.js';
 import type { CreditRole } from '../src/lib/schema.js';
+import { USER_AGENT as UA } from '../src/lib/user-agent.js';
 
 const args = process.argv.slice(2);
 const feedUrl = args.find((a) => /^https?:\/\//.test(a));
@@ -44,7 +45,6 @@ if (!feedUrl) {
   process.exit(1);
 }
 
-const UA = 'ActualPlayDatabase/0.1 (community actual-play credit index; contact via repository issues)';
 const slug = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
   .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 55).replace(/-+$/, '');
 const sortName = (n: string) => { const p = n.trim().split(/\s+/); if (p.length < 2) return n; const l = p.pop()!; return `${l}, ${p.join(' ')}`; };

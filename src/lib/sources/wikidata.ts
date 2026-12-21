@@ -11,12 +11,11 @@
  */
 import type { Alias } from '../schema.js';
 import { politeFetch } from './http.js';
+import { USER_AGENT } from '../user-agent.js';
 
 const ENTITY_DATA = 'https://www.wikidata.org/wiki/Special:EntityData';
 const API = 'https://www.wikidata.org/w/api.php';
 
-const USER_AGENT =
-  'ActualPlayDatabase/0.1 (https://github.com/; community actual-play credit index) node-fetch';
 
 /** What the adapter can establish about a person. Credits are never included. */
 export interface WikidataPerson {

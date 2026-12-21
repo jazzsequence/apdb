@@ -14,10 +14,10 @@
  * Many items carry an explicit `licenseurl`, which is better provenance than
  * anything else in this project — the uploader stating their own terms.
  */
+import { USER_AGENT as UA } from '../user-agent.js';
 
 const SEARCH = 'https://archive.org/advancedsearch.php';
 const METADATA = 'https://archive.org/metadata';
-const UA = 'ActualPlayDatabase/0.1 (community actual-play credit index)';
 
 export interface ArchiveItem {
   identifier: string;
