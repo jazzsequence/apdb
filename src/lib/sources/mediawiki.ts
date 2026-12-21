@@ -15,9 +15,8 @@
  */
 
 import type { CreditRole } from '../schema.js';
+import { USER_AGENT } from '../user-agent.js';
 
-const USER_AGENT =
-  'ActualPlayDatabase/0.1 (community actual-play credit index; contact via repository issues)';
 
 export interface WikiPerson {
   name: string;

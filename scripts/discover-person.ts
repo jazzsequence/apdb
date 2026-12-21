@@ -207,6 +207,8 @@ interface PersonReport {
   wikipedia?: string;
   qid?: string;
   error?: string;
+  /** Wikidata's half failed; the Wikipedia half may still have been read. */
+  wikidata_error?: string;
   candidates: Candidate[];
 }
 
@@ -218,6 +220,9 @@ function alreadyCredited(credits: Credit[], showId: string, season?: number): bo
 const reports: PersonReport[] = [];
 
 const deadline = Date.now() + maxMinutes * 60_000;
+
+/** Set once the Wikidata query service answers 403; it is not queried again this run. */
+let queryRefused: string | undefined;
 
 for (const target of queue) {
   if (Date.now() >= deadline) break;
@@ -235,9 +240,38 @@ for (const target of queue) {
     let article = target.wikipedia;
     let wikidataWorks: Awaited<ReturnType<typeof fetchWorks>> = [];
     if (target.qid) {
-      if (!article) article = (await fetchPerson(target.qid)).wikipedia;
-      wikidataWorks = await fetchWorks(target.qid);
       report.qid = target.qid;
+      // Wikidata is the extra half of this lookup, not its precondition. When
+      // it fails, the person's Wikipedia article is still read — one refused
+      // source must not cost the week's sweep, as it did on 2026-12-21 when
+      // the query service turned every request away and 173 people yielded
+      // nothing, Wikipedia included.
+      //
+      // The entity lookup and the query service are separate services, and
+      // the entity lookup is where most people's article link comes from, so
+      // a refusal from one does not stop the other.
+      try {
+        if (!article) article = (await fetchPerson(target.qid)).wikipedia;
+      } catch (error) {
+        report.wikidata_error = (error as Error).message;
+      }
+      if (queryRefused) {
+        report.wikidata_error ??= queryRefused;
+      } else {
+        try {
+          wikidataWorks = await fetchWorks(target.qid);
+        } catch (error) {
+          const message = (error as Error).message;
+          report.wikidata_error ??= message;
+          // A 403 is a refusal, not a bad lookup: every later query gets the
+          // same answer. Stop asking for the rest of the run rather than send
+          // a service that has just turned us away one query per person.
+          if (/^403\b/.test(message)) {
+            queryRefused = message;
+            console.error(`The Wikidata query service refused a query (${message}). Not querying it again this run.`);
+          }
+        }
+      }
     }
 
     const works: WikiWork[] = [];
@@ -315,12 +349,13 @@ for (const report of reports) {
     console.log(`\n${report.person}\n  ✗ ${report.error}`);
     continue;
   }
+  const partial = report.wikidata_error ? ' — Wikipedia only, Wikidata unavailable' : '';
   if (interesting.length === 0) {
-    console.log(`\n${report.person}\n  nothing new (${report.candidates.length} works read)`);
+    console.log(`\n${report.person}\n  nothing new (${report.candidates.length} works read${partial})`);
     continue;
   }
 
-  console.log(`\n${report.person}  ${report.wikipedia ?? ''}`);
+  console.log(`\n${report.person}  ${report.wikipedia ?? ''}${partial}`);
   for (const candidate of interesting) {
     const mark = candidate.verdict === 'actual-play' ? '+' : '?';
     const where =
@@ -480,6 +515,17 @@ if (!has('apply')) {
 
 const lookups = reports.filter((r) => r.error).length;
 if (lookups > 0) failed(`${lookups} of ${reports.length} lookups failed.`);
+
+// Still a failure: a source that is down must not look like a quiet week. But
+// it is reported as its own line, and what Wikipedia gave is kept above.
+const withQid = reports.filter((r) => r.qid).length;
+const wikidataMissed = reports.filter((r) => r.wikidata_error).length;
+if (wikidataMissed > 0) {
+  failed(
+    `Wikidata could not be read for ${wikidataMissed} of ${withQid} people with a QID` +
+      `${queryRefused ? ` (query service refused: ${queryRefused})` : ''}; their Wikipedia articles were still read.`,
+  );
+}
 
 // Last, so it is not lost above the per-person output.
 const unswept = queue.length - reports.length;

@@ -11,10 +11,10 @@
  * often named in prose ("Hosted by cuppycup and Scott Dorward"), which is worth
  * reading. Per-episode casts generally are not there, and are not guessed at.
  */
+import { USER_AGENT as UA } from '../user-agent.js';
 
 const LOOKUP = 'https://itunes.apple.com/lookup';
 const SEARCH = 'https://itunes.apple.com/search';
-const UA = 'ActualPlayDatabase/0.1 (community actual-play credit index)';
 
 export interface PodcastShow {
   appleId: number;

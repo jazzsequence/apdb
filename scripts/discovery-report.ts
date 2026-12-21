@@ -47,6 +47,7 @@ interface PersonReport {
   wikipedia?: string;
   qid?: string;
   error?: string;
+  wikidata_error?: string;
   candidates: Candidate[];
 }
 
@@ -174,6 +175,18 @@ if (sweep) {
     lines.push('<details><summary>Lookups that failed (' + errors.length + ')</summary>', '');
     for (const report of errors) lines.push(`- \`${report.person}\` — ${report.error}`);
     lines.push('', '</details>', '');
+  }
+
+  // Wikipedia was still read for these people; only the Wikidata half is missing.
+  const wikidataMissed = reports.filter((r) => r.wikidata_error && !r.error);
+  if (wikidataMissed.length > 0) {
+    const reasons = [...new Set(wikidataMissed.map((r) => r.wikidata_error))];
+    lines.push(
+      `**Wikidata could not be read for ${plural(wikidataMissed.length, 'person', 'people')}**, so works it alone ` +
+        `knows about were missed for them. Their Wikipedia articles were still read. ` +
+        `${reasons.length === 1 ? `Reason: ${reasons[0]}` : `${reasons.length} different reasons; see the raw sweep.`}`,
+      '',
+    );
   }
 }
 

@@ -20,6 +20,7 @@ import { parse, stringify } from 'yaml';
 import { DATA_ROOT } from './load.js';
 import { withImage } from './show-image.js';
 import { wikidataImage } from './sources/wikidata.js';
+import { USER_AGENT } from './user-agent.js';
 
 /** Portraits for every person that has none. Safe to re-run. */
 export async function fetchPortraits(quiet = false): Promise<number> {
@@ -147,7 +148,7 @@ export async function fetchOtherSeriesArt(): Promise<number> {
       if (id) {
         try {
           const r = await fetch(`https://itunes.apple.com/lookup?id=${id}&entity=podcast`, {
-            headers: { 'User-Agent': 'ActualPlayDatabase/0.1' },
+            headers: { 'User-Agent': USER_AGENT },
           });
           const data: any = await r.json();
           const art = data?.results?.[0]?.artworkUrl600 ?? data?.results?.[0]?.artworkUrl100;
@@ -219,7 +220,7 @@ export async function fetchArchiveArt(only?: Set<string>): Promise<number> {
     let creator: string | undefined;
     try {
       const r = await fetch(`https://archive.org/metadata/${encodeURIComponent(identifier)}`, {
-        headers: { 'User-Agent': 'ActualPlayDatabase/0.1' },
+        headers: { 'User-Agent': USER_AGENT },
       });
       const meta: any = (await r.json())?.metadata;
       licenceUrl = meta?.licenseurl;
@@ -285,8 +286,6 @@ export async function fetchAllImages(): Promise<void> {
  * A person is only looked up on a wiki their own credits cite, so a name is
  * never resolved against a wiki that has nothing to do with them.
  */
-const UA_WIKI =
-  'ActualPlayDatabase/0.1 (community actual-play credit index; contact via repository issues)';
 
 /** The lead image of a wiki page, at thumbnail scale. */
 async function wikiPageImage(
@@ -306,7 +305,7 @@ async function wikiPageImage(
   });
   try {
     const r = await fetch(`https://${host}/api.php?${q}`, {
-      headers: { 'User-Agent': UA_WIKI },
+      headers: { 'User-Agent': USER_AGENT },
       signal: AbortSignal.timeout(12000),
     });
     if (!r.ok) return undefined;

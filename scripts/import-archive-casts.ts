@@ -20,8 +20,8 @@ import { castFromArchiveDescription } from '../src/lib/sources/archive-cast.js';
 import { upsertCredit } from '../src/lib/credits.js';
 import { personMatcher } from '../src/lib/match-person.js';
 import { failed } from '../src/lib/failures.js';
+import { USER_AGENT as UA } from '../src/lib/user-agent.js';
 
-const UA = 'ActualPlayDatabase/0.1 (community actual-play credit index; contact via repository issues)';
 const args = process.argv.slice(2);
 const DRY = args.includes('--dry-run');
 const only = (() => { const i = args.indexOf('--only'); return i >= 0 ? args[i + 1] : undefined; })();
