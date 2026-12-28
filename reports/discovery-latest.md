@@ -1,4 +1,4 @@
-# Discovery sweep — 2026-11-30
+# Discovery sweep — 2026-12-28
 
 Automated run. Credits that needed no guessing are already in the `data/` diff.
 What is listed below was **not filed**. It came from a reference work or a wiki,
@@ -8,16 +8,16 @@ each one against something closer to the fact before filing it.
 
 ## Person-first sweep
 
-173 people read, **0 lookups failed**. **0 shows** with no record here (named by 0 credits), **2 missing credits** on shows we already have, 1543 unclear, 6695 excluded as not actual play. 9 candidates filed and not listed here.
+173 people read, **0 lookups failed**. **0 shows** with no record here (named by 0 credits), **2 missing credits** on shows we already have, 1637 unclear, 6798 excluded as not actual play. 9 candidates filed and not listed here.
 
 ### Missing credits on shows we have
 
 | Person | Show | Role / character | Evidence |
 | --- | --- | --- | --- |
 | erika-ishii | `ny-by-night` | — | category "Actual play web series" |
-| celia-rose-gooding | `critical-role` | — | category "Actual play podcasts" |
+| celia-rose-gooding | `critical-role` | Eshu'a Kaor/Nuvis as Eshu'a Kaor/Nuvis | category "Actual play podcasts" |
 
-<details><summary>Unclear — read these before deciding (1543)</summary>
+<details><summary>Unclear — read these before deciding (1637)</summary>
 
 - **erica-lindbeck** — The Seven Deadly Sins: no Wikipedia article for this work — nothing to classify it by
 - **erica-lindbeck** — Mordred: no Wikipedia article for this work — nothing to classify it by
@@ -35,15 +35,20 @@ each one against something closer to the fact before filing it.
 - **erica-lindbeck** — Tamamo-no-Mae: no Wikipedia article for this work — nothing to classify it by
 - **erica-lindbeck** — Kit: no Wikipedia article for this work — nothing to classify it by
 - **erica-lindbeck** — Silver: no Wikipedia article for this work — nothing to classify it by
-- **erica-lindbeck** — Lindverne Sunbringer: no Wikipedia article for this work — nothing to classify it by
-- **erica-lindbeck** — Eldreda Sunbringer: no Wikipedia article for this work — nothing to classify it by
-- **erica-lindbeck** — Dracaene Sunbringer: no Wikipedia article for this work — nothing to classify it by
 - **erica-lindbeck** — Meredith Stout: no Wikipedia article for this work — nothing to classify it by
 - **erica-lindbeck** — Misty Olszewski: no Wikipedia article for this work — nothing to classify it by
+- **erica-lindbeck** — Fate/stay night: Unlimited Blade Works: no Wikipedia article for this work — nothing to classify it by
+- **erica-lindbeck** — Anohana: no Wikipedia article for this work — nothing to classify it by
+- **erica-lindbeck** — Granblue Fantasy The Animation: no Wikipedia article for this work — nothing to classify it by
+- **erica-lindbeck** — Fate/Apocrypha: no Wikipedia article for this work — nothing to classify it by
+- **erica-lindbeck** — Kanae Kotonami: no Wikipedia article for this work — nothing to classify it by
+- **erica-lindbeck** — Demon Slayer: Kimetsu no Yaiba: no Wikipedia article for this work — nothing to classify it by
+- **erica-lindbeck** — Your Lie in April: no Wikipedia article for this work — nothing to classify it by
+- **erica-lindbeck** — Boruto: Naruto Next Generations: no Wikipedia article for this work — nothing to classify it by
 - **erik-mona** — Ennies: no actual-play signal in categories or lead
 - **erik-mona** — Dragon: category "Defunct role-playing game magazines" — tabletop, but nothing says actual play
 - **erik-mona** — Dungeon: category "Defunct role-playing game magazines" — tabletop, but nothing says actual play
-- **erika-ishii** — Best Performance: no Wikipedia article for this work — nothing to classify it by
+- **erika-ishii** — Best Performance: no actual-play signal in categories or lead
 - **erika-ishii** — {{nom}}: no Wikipedia article for this work — nothing to classify it by
 - **erika-ishii** — Sprint Vector (2018): no Wikipedia article for this work — nothing to classify it by
 - **erika-ishii** — Atsu: no Wikipedia article for this work — nothing to classify it by
@@ -73,7 +78,7 @@ each one against something closer to the fact before filing it.
 - **erin-yvette** — Red Matter 2: no Wikipedia article for this work — nothing to classify it by
 - **erin-yvette** — Ledgerbound: no Wikipedia article for this work — nothing to classify it by
 - **erin-yvette** — Tia Noto Yoko: no Wikipedia article for this work — nothing to classify it by
-- **erin-yvette** — Cissia: no Wikipedia article for this work — nothing to classify it by
+- **erin-yvette** — Digimon Adventure: no Wikipedia article for this work — nothing to classify it by
 - **faye-mata** — Lego Friends: Girls on a Mission (2018–2021): no actual-play signal in categories or lead
 - **faye-mata** — Glitz and Glam: no Wikipedia article for this work — nothing to classify it by
 - **faye-mata** — Lovers of Aether: no Wikipedia article for this work — nothing to classify it by
@@ -81,6 +86,10 @@ each one against something closer to the fact before filing it.
 - **faye-mata** — Aqua: no Wikipedia article for this work — nothing to classify it by
 - **faye-mata** — Dot: no Wikipedia article for this work — nothing to classify it by
 - **faye-mata** — Lene: no Wikipedia article for this work — nothing to classify it by
+- **faye-mata** — Glitz: no Wikipedia article for this work — nothing to classify it by
+- **faye-mata** — Glam: no Wikipedia article for this work — nothing to classify it by
+- **faye-mata** — Malty S Melromarc: no Wikipedia article for this work — nothing to classify it by
+- **faye-mata** — Granblue Fantasy The Animation: no Wikipedia article for this work — nothing to classify it by
 - **felicia-day** — violinist: no actual-play signal in categories or lead
 - **felicia-day** — Tabletop: no actual-play signal in categories or lead
 - **felicia-day** — My Drunk Kitchen: no actual-play signal in categories or lead
@@ -110,40 +119,29 @@ each one against something closer to the fact before filing it.
 - **gemma-whelan** — Radiant Vermin (2015): no Wikipedia article for this work — nothing to classify it by
 - **gemma-whelan** — Underdog: The Other Other Brontë (2024): no Wikipedia article for this work — nothing to classify it by
 - **gemma-whelan** — Herself (2010): no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Episode XLIX: no Wikipedia article for this work — nothing to classify it by
 - **grey-delisle** — Barbara Eileen Gordon: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — Evil Con Carne: no Wikipedia article for this work — nothing to classify it by
 - **grey-delisle** — Dis-Harmony/Collect All 5/Ninjcompoop: no Wikipedia article for this work — nothing to classify it by
 - **grey-delisle** — Talent Suckers/Ole/Mini-Puffs: no Wikipedia article for this work — nothing to classify it by
 - **grey-delisle** — Planet of the Taz: no Wikipedia article for this work — nothing to classify it by
 - **grey-delisle** — Alien Girl #1: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Dragons: Rescue Riders: Hunt for the Golden Dragon: no Wikipedia article for this work — nothing to classify it by
+- **grey-delisle** — Dragons: Rescue Riders: Huttsgalor Holiday: no Wikipedia article for this work — nothing to classify it by
 - **grey-delisle** — Ice Queen: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — Patricia Bunny: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — Prom Night: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — Super Best Friends Forever: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — Belly Bros: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — The Soccer Football Movie: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — Sharwyn: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — Wubbzy: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — A Haunt of a Thousand Voices!: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — Supermodels: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — Breakfast Princess: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — Go! Go! Moba Boy!: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — Shrinking Rae: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — Kya: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — When Marnie Was There: no Wikipedia article for this work — nothing to classify it by
-- **grey-delisle** — Bayonetta: Bloody Fate: no Wikipedia article for this work — nothing to classify it by
 - **griffin-mcelroy** — My Brother, My Brother and Me: no actual-play signal in categories or lead
 - **griffin-mcelroy** — The Adventure Zone: Here There Be Gerblins: no Wikipedia article for this work — nothing to classify it by
 - **griffin-mcelroy** — The Adventure Zone: Murder on the Rockport Limited!: no Wikipedia article for this work — nothing to classify it by
 - **griffin-mcelroy** — The Adventure Zone: Petals to the Metal: no Wikipedia article for this work — nothing to classify it by
 - **griffin-mcelroy** — Wonderful!: no Wikipedia article for this work — nothing to classify it by
 - **griffin-mcelroy** — Monster Factory: no Wikipedia article for this work — nothing to classify it by
+- **hal-sparks** — Dr. Quinn, Medicine Woman: no actual-play signal in categories or lead
 - **hal-sparks** — Bleacher Bums: no Wikipedia article for this work — nothing to classify it by
 - **hal-sparks** — Slip Away: no Wikipedia article for this work — nothing to classify it by
 - **hal-sparks** — Celebracadabra, season 1: no Wikipedia article for this work — nothing to classify it by
 - **hal-sparks** — Celebrity Duets, season 1: no Wikipedia article for this work — nothing to classify it by
 - **hank-green** — 2022 United States House of Representatives elections in Montana: no actual-play signal in categories or lead
 - **hank-green** — Democrat: no actual-play signal in categories or lead
+- **hank-green** — 2026 United States House of Representatives elections in Montana: no actual-play signal in categories or lead
 - **hank-green** — Writer: no Wikipedia article for this work — nothing to classify it by
 - **hank-green** — {{yes}}: no Wikipedia article for this work — nothing to classify it by
 - **hank-green** — The Brain Scoop (2013–2014): no Wikipedia article for this work — nothing to classify it by
@@ -298,6 +296,7 @@ each one against something closer to the fact before filing it.
 - **kevin-smith** — Film Hawk: no Wikipedia article for this work — nothing to classify it by
 - **kevin-smith** — Making Fun: The Story of Funko: no Wikipedia article for this work — nothing to classify it by
 - **kevin-smith** — Diner Cook: no Wikipedia article for this work — nothing to classify it by
+- **kevin-smith** — Violet Vendetta: no Wikipedia article for this work — nothing to classify it by
 - **kevin-sussman** — The Wedding Album: no actual-play signal in categories or lead
 - **kevin-sussman** — The Classified Materials Turbulence: no Wikipedia article for this work — nothing to classify it by
 - **kevin-sussman** — The Hofstadter Isotope: no Wikipedia article for this work — nothing to classify it by
@@ -311,6 +310,14 @@ each one against something closer to the fact before filing it.
 - **kevin-sussman** — The Maternal Conclusion: no Wikipedia article for this work — nothing to classify it by
 - **khary-payton** — Q2286914: no Wikipedia article for this work — nothing to classify it by
 - **khary-payton** — Circle of Eight: no Wikipedia article for this work — nothing to classify it by
+- **khary-payton** — Acts of God: no Wikipedia article for this work — nothing to classify it by
+- **khary-payton** — Lockdown: no actual-play signal in categories or lead
+- **khary-payton** — What's Been Lost: no actual-play signal in categories or lead
+- **khary-payton** — Outpost 22: no Wikipedia article for this work — nothing to classify it by
+- **khary-payton** — A New Deal: no Wikipedia article for this work — nothing to classify it by
+- **khary-payton** — Variant: no actual-play signal in categories or lead
+- **khary-payton** — Faith: no actual-play signal in categories or lead
+- **khary-payton** — Family: no actual-play signal in categories or lead
 - **kofi-kingston** — Unforgiven: no actual-play signal in categories or lead
 - **kofi-kingston** — World Heavyweight Champion: no actual-play signal in categories or lead
 - **kofi-kingston** — World Tag Team Champions: no actual-play signal in categories or lead
@@ -321,11 +328,15 @@ each one against something closer to the fact before filing it.
 - **laura-bailey** — Sana Kurata: no Wikipedia article for this work — nothing to classify it by
 - **laura-bailey** — Yūkimaru: no Wikipedia article for this work — nothing to classify it by
 - **laura-bailey** — Schrödinger: no Wikipedia article for this work — nothing to classify it by
-- **laura-bailey** — Soul Eater: no Wikipedia article for this work — nothing to classify it by
 - **laura-bailey** — NieR Replicant ver.1.22474487139...: no Wikipedia article for this work — nothing to classify it by
 - **laura-bailey** — Cheria Barnes: no Wikipedia article for this work — nothing to classify it by
 - **laura-bailey** — When Marnie Was There: no Wikipedia article for this work — nothing to classify it by
 - **laura-bailey** — Black Widow: no Wikipedia article for this work — nothing to classify it by
+- **laura-bailey** — Fruits Basket: no Wikipedia article for this work — nothing to classify it by
+- **laura-bailey** — Tressa: no Wikipedia article for this work — nothing to classify it by
+- **laura-bailey** — Maria Kurenai: no Wikipedia article for this work — nothing to classify it by
+- **laura-bailey** — Serana: no Wikipedia article for this work — nothing to classify it by
+- **laura-bailey** — Fullmetal Alchemist: Brotherhood: no Wikipedia article for this work — nothing to classify it by
 - **lauren-lapkus** — With Special Guest Lauren Lapkus (2014–2019): no actual-play signal in categories or lead
 - **lauren-lapkus** — Upright Citizens Brigade Theatre: no actual-play signal in categories or lead
 - **lauren-lapkus** — 2012–2026: no Wikipedia article for this work — nothing to classify it by
@@ -395,6 +406,7 @@ each one against something closer to the fact before filing it.
 - **liam-mcintyre** — Con Man: no actual-play signal in categories or lead
 - **liam-mcintyre** — The Clearing: no Wikipedia article for this work — nothing to classify it by
 - **magnus-stinnerbom** — Hedningarna: no actual-play signal in categories or lead
+- **magnus-stinnerbom** — Q142815194: no Wikipedia article for this work — nothing to classify it by
 - **maitreyi-ramakrishnan** — Super Bowl LX: no actual-play signal in categories or lead
 - **maitreyi-ramakrishnan** — Pokémon: no actual-play signal in categories or lead
 - **mark-meer** — Mass Effect 3: Extended Cut: no Wikipedia article for this work — nothing to classify it by
@@ -437,12 +449,23 @@ each one against something closer to the fact before filing it.
 - **matthew-mercer** — Promare: no Wikipedia article for this work — nothing to classify it by
 - **matthew-mercer** — Ryoma: no Wikipedia article for this work — nothing to classify it by
 - **matthew-mercer** — Rory: no Wikipedia article for this work — nothing to classify it by
+- **matthew-mercer** — Sword Art Online: no Wikipedia article for this work — nothing to classify it by
 - **matthew-mercer** — Shigure: no Wikipedia article for this work — nothing to classify it by
 - **matthew-mercer** — Fullmetal Alchemist: The Sacred Star of Milos: no Wikipedia article for this work — nothing to classify it by
 - **matthew-mercer** — Fairy Tail: no Wikipedia article for this work — nothing to classify it by
 - **matthew-mercer** — Drifter: no Wikipedia article for this work — nothing to classify it by
 - **matthew-mercer** — Aikuro Mikisugi: no Wikipedia article for this work — nothing to classify it by
 - **matthew-mercer** — Falco: no Wikipedia article for this work — nothing to classify it by
+- **matthew-mercer** — Rook Hunt: no Wikipedia article for this work — nothing to classify it by
+- **matthew-mercer** — Divus Crewel: no Wikipedia article for this work — nothing to classify it by
+- **matthew-mercer** — One Piece Film: Red: no Wikipedia article for this work — nothing to classify it by
+- **matthew-mercer** — Sakamoto Days: no Wikipedia article for this work — nothing to classify it by
+- **matthew-mercer** — Kill la Kill: no Wikipedia article for this work — nothing to classify it by
+- **matthew-mercer** — Fate/stay night: Unlimited Blade Works: no Wikipedia article for this work — nothing to classify it by
+- **matthew-mercer** — Fate/stay night: Heaven's Feel I. presage flower: no Wikipedia article for this work — nothing to classify it by
+- **matthew-mercer** — Sword Art Online The Movie: Ordinal Scale: no Wikipedia article for this work — nothing to classify it by
+- **matthew-mercer** — Fate/Zero: no Wikipedia article for this work — nothing to classify it by
+- **matthew-mercer** — Rehgar Earthfury: no Wikipedia article for this work — nothing to classify it by
 - **melissa-villasenor** — 47th season: no actual-play signal in categories or lead
 - **melissa-villasenor** — 42nd: no actual-play signal in categories or lead
 - **melissa-villasenor** — 47th season: no actual-play signal in categories or lead
@@ -549,6 +572,7 @@ each one against something closer to the fact before filing it.
 - **nathan-fillion** — Con Man (2015–2017): no actual-play signal in categories or lead
 - **nathan-fillion** — Bridgewater (2021): no Wikipedia article for this work — nothing to classify it by
 - **nathan-fillion** — Once We Were Spacemen (2025–present): no Wikipedia article for this work — nothing to classify it by
+- **nathan-fillion** — Desperate Housewives, season 4: no actual-play signal in categories or lead
 - **nathan-fillion** — Distant Past: no actual-play signal in categories or lead
 - **nathan-fillion** — Northwest Mansion Mystery: no Wikipedia article for this work — nothing to classify it by
 - **nathan-fillion** — Behind the Lines: no Wikipedia article for this work — nothing to classify it by
@@ -564,6 +588,9 @@ each one against something closer to the fact before filing it.
 - **neil-newbon** — Elijah Kamski: no Wikipedia article for this work — nothing to classify it by
 - **paget-brewster** — season nine: no actual-play signal in categories or lead
 - **paget-brewster** — season 11: no actual-play signal in categories or lead
+- **paget-brewster** — Friends, season 4: no actual-play signal in categories or lead
+- **paget-brewster** — Batman: The Dark Knight Returns, Part 2: no Wikipedia article for this work — nothing to classify it by
+- **paget-brewster** — Batman: The Dark Knight Returns, Part 1: no Wikipedia article for this work — nothing to classify it by
 - **paget-brewster** — The One with the Dirty Girl: no Wikipedia article for this work — nothing to classify it by
 - **paget-brewster** — The One Where Chandler Crosses the Line: no Wikipedia article for this work — nothing to classify it by
 - **paget-brewster** — The One with Joey's New Girlfriend: no Wikipedia article for this work — nothing to classify it by
@@ -584,6 +611,7 @@ each one against something closer to the fact before filing it.
 - **patton-oswalt** — Q135016696: no Wikipedia article for this work — nothing to classify it by
 - **patton-oswalt** — Quarterfinal #5: Robin Thede, Patton Oswalt and Margaret Cho: no Wikipedia article for this work — nothing to classify it by
 - **patton-oswalt** — Semifinal #3: Ike Barinholtz, Patton Oswalt and Mira Sorvino: no Wikipedia article for this work — nothing to classify it by
+- **patton-oswalt** — Unattractive Giant Monster: no Wikipedia article for this work — nothing to classify it by
 - **paul-f-tompkins** — Superego (2010–2020): no actual-play signal in categories or lead
 - **paul-f-tompkins** — 826LA: no actual-play signal in categories or lead
 - **paul-f-tompkins** — 7th season: no actual-play signal in categories or lead
@@ -684,15 +712,43 @@ each one against something closer to the fact before filing it.
 - **phil-lamarr** — Doctor Strange: The Sorcerer Supreme: no Wikipedia article for this work — nothing to classify it by
 - **phil-lamarr** — Zoomates: no Wikipedia article for this work — nothing to classify it by
 - **phil-lamarr** — Back by Midnight: no Wikipedia article for this work — nothing to classify it by
-- **phil-lamarr** — Episode XLIX: no Wikipedia article for this work — nothing to classify it by
-- **phil-lamarr** — Episode XXXI: no Wikipedia article for this work — nothing to classify it by
-- **phil-lamarr** — Episode XXXIX: no Wikipedia article for this work — nothing to classify it by
 - **phil-lamarr** — The Webventures of Justin and Alden: no actual-play signal in categories or lead
 - **phil-lamarr** — Discretion: no Wikipedia article for this work — nothing to classify it by
-- **phil-lamarr** — Second Contact: no actual-play signal in categories or lead
 - **phil-lamarr** — Dangerous Liaisons: no Wikipedia article for this work — nothing to classify it by
 - **phil-lamarr** — Tremors: no Wikipedia article for this work — nothing to classify it by
 - **phil-lamarr** — The Wrath of Rama Khan: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Bone Bot: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Bolt Rolands: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Bottomlessboy: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Feffernoose: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Hair Robot: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Head of the ACLU: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Helper: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Hugh Man: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — IZac: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Jim: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Judge 724: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Leg Mutant: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Mechanic: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Mystic Aldermen of the Sun: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Ndulu: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Peaches: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Philip Joshua Fry: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Prince of Space: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Robot 1-X: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Robot God: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Rusty: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Silicon Red: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Stan: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Tex 1138's employee: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — The Dark One: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Unit 2013: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Vaxtron: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Program: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Episode XLIX: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Episode XXXI: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Episode XXXIX: no Wikipedia article for this work — nothing to classify it by
+- **phil-lamarr** — Second Contact: no actual-play signal in categories or lead
 - **phil-lamarr** — So Long and Goodnight: no Wikipedia article for this work — nothing to classify it by
 - **phil-lamarr** — The Spy Humongous: no Wikipedia article for this work — nothing to classify it by
 - **phil-lamarr** — Where Pleasant Fountains Lie: no Wikipedia article for this work — nothing to classify it by
@@ -712,11 +768,9 @@ each one against something closer to the fact before filing it.
 - **phil-lamarr** — Upper Decks: no Wikipedia article for this work — nothing to classify it by
 - **phil-lamarr** — The New Next Generation: no Wikipedia article for this work — nothing to classify it by
 - **phil-lamarr** — Q131439677: no Wikipedia article for this work — nothing to classify it by
-- **phil-lamarr** — Q133486535: no Wikipedia article for this work — nothing to classify it by
 - **reggie-watts** — Quarterfinal #2: Eddie Huang, Reggie Watts and Iliza Shlesinger: no Wikipedia article for this work — nothing to classify it by
 - **robbie-daymond** — Glitter Force: no Wikipedia article for this work — nothing to classify it by
 - **robbie-daymond** — Durarara!!×2: no actual-play signal in categories or lead
-- **robbie-daymond** — FLCL Progressive: no actual-play signal in categories or lead
 - **robbie-daymond** — Keisuke: no Wikipedia article for this work — nothing to classify it by
 - **robbie-daymond** — Talon: no Wikipedia article for this work — nothing to classify it by
 - **robbie-daymond** — {{Pending series|Reign of the Weredragon}} (2027): no Wikipedia article for this work — nothing to classify it by
@@ -732,6 +786,12 @@ each one against something closer to the fact before filing it.
 - **robbie-daymond** — Young Cricket: no Wikipedia article for this work — nothing to classify it by
 - **robbie-daymond** — Q131392449: no Wikipedia article for this work — nothing to classify it by
 - **robbie-daymond** — River Ward: no Wikipedia article for this work — nothing to classify it by
+- **robbie-daymond** — Nagare Hisui: no Wikipedia article for this work — nothing to classify it by
+- **robbie-daymond** — Jujutsu Kaisen: no Wikipedia article for this work — nothing to classify it by
+- **robbie-daymond** — Digimon Adventure: Last Evolution Kizuna: no Wikipedia article for this work — nothing to classify it by
+- **robbie-daymond** — Boruto: Naruto the Movie: no Wikipedia article for this work — nothing to classify it by
+- **robbie-daymond** — Boruto: Naruto Next Generations: no Wikipedia article for this work — nothing to classify it by
+- **robbie-daymond** — Charlotte: no Wikipedia article for this work — nothing to classify it by
 - **roger-craig-smith** — 2011–22: no Wikipedia article for this work — nothing to classify it by
 - **roger-craig-smith** — 2011–13: no Wikipedia article for this work — nothing to classify it by
 - **roger-craig-smith** — 2011–17: no Wikipedia article for this work — nothing to classify it by
@@ -754,6 +814,7 @@ each one against something closer to the fact before filing it.
 - **roger-craig-smith** — 2020–21: no Wikipedia article for this work — nothing to classify it by
 - **roger-craig-smith** — 2021–22: no Wikipedia article for this work — nothing to classify it by
 - **roger-craig-smith** — 2021: no Wikipedia article for this work — nothing to classify it by
+- **roger-craig-smith** — 2023: no Wikipedia article for this work — nothing to classify it by
 - **roger-craig-smith** — 2025: no Wikipedia article for this work — nothing to classify it by
 - **roger-craig-smith** — Various characters: no Wikipedia article for this work — nothing to classify it by
 - **roger-craig-smith** — 2020: no Wikipedia article for this work — nothing to classify it by
@@ -775,6 +836,7 @@ each one against something closer to the fact before filing it.
 - **roger-craig-smith** — Sonic at the Olympic Games – Tokyo 2020: no Wikipedia article for this work — nothing to classify it by
 - **roger-craig-smith** — 2022: no Wikipedia article for this work — nothing to classify it by
 - **roger-craig-smith** — Sonic the Hedgehog (pinball): no Wikipedia article for this work — nothing to classify it by
+- **roger-craig-smith** — Bruce Wayne / Batman: no Wikipedia article for this work — nothing to classify it by
 - **roger-craig-smith** — Raphael: no Wikipedia article for this work — nothing to classify it by
 - **roger-craig-smith** — Sonic the Hedgehog, Commander Tower, additional voices: no Wikipedia article for this work — nothing to classify it by
 - **roger-craig-smith** — Raiga Kurosuki: no Wikipedia article for this work — nothing to classify it by
@@ -844,18 +906,23 @@ each one against something closer to the fact before filing it.
 - **sean-k-reynolds** — Basic Set: category "Dungeons & Dragons sourcebooks" — tabletop, but nothing says actual play
 - **sean-k-reynolds** — Expert Set: category "Dungeons & Dragons sourcebooks" — tabletop, but nothing says actual play
 - **seth-green** — Action Family: no actual-play signal in categories or lead
-- **seth-green** — His Name Was Jason: 30 Years of Friday the 13th: no Wikipedia article for this work — nothing to classify it by
-- **seth-green** — Batman Beyond: The Movie: no Wikipedia article for this work — nothing to classify it by
-- **seth-green** — Con Man: no actual-play signal in categories or lead
-- **seth-green** — All About Alana: no actual-play signal in categories or lead
-- **seth-green** — Girlfriend, Eh?: no actual-play signal in categories or lead
-- **seth-green** — First Blood: no actual-play signal in categories or lead
-- **seth-green** — Jersey Bore: no actual-play signal in categories or lead
-- **seth-green** — Nobody's Fault But Mine: no Wikipedia article for this work — nothing to classify it by
-- **seth-green** — Substitute: no Wikipedia article for this work — nothing to classify it by
-- **seth-green** — 5:15: no Wikipedia article for this work — nothing to classify it by
-- **seth-green** — Q131440066: no Wikipedia article for this work — nothing to classify it by
-- **seth-green** — Quarterfinal #3: Rachel Brosnahan, Seth Green and Margaret Cho: no Wikipedia article for this work — nothing to classify it by
+- **seth-green** — Don't Make Me Over: no actual-play signal in categories or lead
+- **seth-green** — Family Guy Viewer Mail #1: no actual-play signal in categories or lead
+- **seth-green** — Fast Times at Buddy Cianci Jr. High: no actual-play signal in categories or lead
+- **seth-green** — From Method to Madness: no actual-play signal in categories or lead
+- **seth-green** — Model Misbehavior: no actual-play signal in categories or lead
+- **seth-green** — Padre de Familia: no actual-play signal in categories or lead
+- **seth-green** — Perfect Castaway: no actual-play signal in categories or lead
+- **seth-green** — Peter's Daughter: no actual-play signal in categories or lead
+- **seth-green** — Stuck Together, Torn Apart: no actual-play signal in categories or lead
+- **seth-green** — The Big Bang Theory: no actual-play signal in categories or lead
+- **seth-green** — The Cleveland–Loretta Quagmire: no actual-play signal in categories or lead
+- **seth-green** — Tiegs for Two: no actual-play signal in categories or lead
+- **seth-green** — Burning Down the Bayit: no actual-play signal in categories or lead
+- **seth-green** — Internal Affairs: no actual-play signal in categories or lead
+- **seth-green** — Meg and Quagmire: no actual-play signal in categories or lead
+- **seth-green** — Tom Tucker: The Man and His Dream: no actual-play signal in categories or lead
+- **seth-green** — You Can't Do That on Television, Peter: no actual-play signal in categories or lead
 - **seth-green** — A Picture Is Worth 1,000 Bucks: no actual-play signal in categories or lead
 - **seth-green** — Death Is a Bitch: no actual-play signal in categories or lead
 - **seth-green** — Love Thy Trophy: no actual-play signal in categories or lead
@@ -879,16 +946,6 @@ each one against something closer to the fact before filing it.
 - **seth-green** — Mr. Saturday Knight: no actual-play signal in categories or lead
 - **seth-green** — A Fish Out of Water: no actual-play signal in categories or lead
 - **seth-green** — Screwed the Pooch: no actual-play signal in categories or lead
-- **seth-green** — Emission Impossible: no actual-play signal in categories or lead
-- **seth-green** — Peter Griffin: Husband, Father... Brother?: no actual-play signal in categories or lead
-- **seth-green** — Ready, Willing, and Disabled: no actual-play signal in categories or lead
-- **seth-green** — A Very Special Family Guy Freakin' Christmas: no actual-play signal in categories or lead
-- **seth-green** — E. Peterbus Unum: no actual-play signal in categories or lead
-- **seth-green** — Wasted Talent: no actual-play signal in categories or lead
-- **seth-green** — And the Wiener Is...: no actual-play signal in categories or lead
-- **seth-green** — Foreign Affairs: no actual-play signal in categories or lead
-- **seth-green** — 8 Simple Rules for Buying My Teenage Daughter: no actual-play signal in categories or lead
-- **seth-green** — Back to the Woods: no actual-play signal in categories or lead
 - **simone-missick** — The Defenders (2018): no Wikipedia article for this work — nothing to classify it by
 - **simone-missick** — Jinn (2019): no Wikipedia article for this work — nothing to classify it by
 - **simone-missick** — Altered Carbon (2020): no Wikipedia article for this work — nothing to classify it by
@@ -918,6 +975,7 @@ each one against something closer to the fact before filing it.
 - **steve-agee** — Ash: no Wikipedia article for this work — nothing to classify it by
 - **steve-agee** — Ancient Psychic Tandem War Elephant: no Wikipedia article for this work — nothing to classify it by
 - **steve-agee** — Q123956507: no Wikipedia article for this work — nothing to classify it by
+- **steve-blum** — Angel of Vine: no Wikipedia article for this work — nothing to classify it by
 - **steve-blum** — Zabuza Momochi: no Wikipedia article for this work — nothing to classify it by
 - **steve-blum** — Season of Infamy: no Wikipedia article for this work — nothing to classify it by
 - **steve-blum** — Sparky: no Wikipedia article for this work — nothing to classify it by
@@ -938,6 +996,14 @@ each one against something closer to the fact before filing it.
 - **steve-blum** — Metropolis: no Wikipedia article for this work — nothing to classify it by
 - **steve-blum** — Q133862370: no Wikipedia article for this work — nothing to classify it by
 - **steve-blum** — Vincent Alzey: no Wikipedia article for this work — nothing to classify it by
+- **steve-blum** — Kizashi Haruno: no Wikipedia article for this work — nothing to classify it by
+- **steve-blum** — Durarara!!: no Wikipedia article for this work — nothing to classify it by
+- **steve-blum** — Darcia III: no Wikipedia article for this work — nothing to classify it by
+- **steve-blum** — Cowboy Bebop: no Wikipedia article for this work — nothing to classify it by
+- **steve-blum** — Samurai Champloo: no Wikipedia article for this work — nothing to classify it by
+- **steve-blum** — Digimon Frontier: no Wikipedia article for this work — nothing to classify it by
+- **steve-blum** — Digimon Tamers: no Wikipedia article for this work — nothing to classify it by
+- **steve-blum** — Digimon Data Squad: no Wikipedia article for this work — nothing to classify it by
 - **sue-perkins** — Four Nations: no actual-play signal in categories or lead
 - **sue-perkins** — Count Arthur Strong's Radio Show!: no actual-play signal in categories or lead
 - **sue-perkins** — Private Passions: no actual-play signal in categories or lead
@@ -973,6 +1039,52 @@ each one against something closer to the fact before filing it.
 - **taliesin-jaffe** — Gangrel: no Wikipedia article for this work — nothing to classify it by
 - **tanya-depass** — George Floyd protests: no actual-play signal in categories or lead
 - **tanya-depass** — The Bail Project: no actual-play signal in categories or lead
+- **taran-killam** — Duh! Winning! with Charlie Sheen: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — The Merryville Brothers: Love Tunnel: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Bedelia: The Sleepover: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Unstoppable Trailer: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Disney Channel: Middle School Kids Inspire Marvin: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — The Worst of Soul Train DVD Box Set: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Anniversary Party: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Piers Morgan Tonight: Super Bowl Halftime: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — The Kim Kardashian Fairytale Divorce Special on E!: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Politics Nation: The Payroll Tax Holiday: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Helga Lately: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Jesus Visits Tim Tebow and The Denver Broncos: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Linsanity on New York Sports Now: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — J-Pop America Fun Time Now!: Jonah Hill: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Police Line Up: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — The Rock Obama Cold Open: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — New Disney Movie: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Avengers News Report: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Brother 2 Brother: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Emergency Room: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Weekend Update: Jebidiah Atkinson Reviews the 2015 Grammy Nominees: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Super Bowl Shut Down With Seattle Seahawks Richard Sherman And Marshawn Lynch: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Celebrity Family Feud: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Patriots Press Conference On Deflated Footballs: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — The Magician's Heckler: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — The Journey: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Right Side of the Bed with Martin Freeman: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Hobbit Office: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Assembly Line: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Charlie Rose Cold Open: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — MTV's Jingle Ballerz: A Hip Hop Nativity: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — High School Theater Show with Cameron Diaz: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Match'd: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Old New York: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Weekend Update 11-15-14, Part 2 of 2: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Cut for Time: Coal Miners: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Ghost Chasers: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — He-Man and Lion-O: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — High School Theatre Show with Reese Witherspoon: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Blazer: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Orioles: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Home 2: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Father Daughter Ad: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Giuliani Cold Open: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — Sam Smith/Dr. Evil Cold Open: no Wikipedia article for this work — nothing to classify it by
+- **taran-killam** — A Drink at The White House Cold Open: no Wikipedia article for this work — nothing to classify it by
 - **taran-killam** — Life Among the Gorillas: no actual-play signal in categories or lead
 - **taran-killam** — The Chain of Screaming: no actual-play signal in categories or lead
 - **taran-killam** — Saturday Night Live, season 41: no actual-play signal in categories or lead
@@ -1042,52 +1154,6 @@ each one against something closer to the fact before filing it.
 - **taran-killam** — Eddie: The Overly Protective Brother: no Wikipedia article for this work — nothing to classify it by
 - **taran-killam** — Monologue: Emma Stone on Attracting Nerdy Fans: no Wikipedia article for this work — nothing to classify it by
 - **taran-killam** — Shana at a Halloween Party: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Duh! Winning! with Charlie Sheen: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — The Merryville Brothers: Love Tunnel: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Bedelia: The Sleepover: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Unstoppable Trailer: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Disney Channel: Middle School Kids Inspire Marvin: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — The Worst of Soul Train DVD Box Set: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Anniversary Party: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Piers Morgan Tonight: Super Bowl Halftime: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — The Kim Kardashian Fairytale Divorce Special on E!: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Politics Nation: The Payroll Tax Holiday: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Helga Lately: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Jesus Visits Tim Tebow and The Denver Broncos: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Linsanity on New York Sports Now: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — J-Pop America Fun Time Now!: Jonah Hill: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Police Line Up: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — The Rock Obama Cold Open: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — New Disney Movie: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Avengers News Report: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Brother 2 Brother: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Emergency Room: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Weekend Update: Jebidiah Atkinson Reviews the 2015 Grammy Nominees: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Super Bowl Shut Down With Seattle Seahawks Richard Sherman And Marshawn Lynch: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Celebrity Family Feud: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Patriots Press Conference On Deflated Footballs: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — The Magician's Heckler: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — The Journey: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Right Side of the Bed with Martin Freeman: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Hobbit Office: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Assembly Line: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Charlie Rose Cold Open: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — MTV's Jingle Ballerz: A Hip Hop Nativity: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — High School Theater Show with Cameron Diaz: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Match'd: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Old New York: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Weekend Update 11-15-14, Part 2 of 2: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Cut for Time: Coal Miners: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Ghost Chasers: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — He-Man and Lion-O: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — High School Theatre Show with Reese Witherspoon: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Blazer: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Orioles: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Home 2: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Father Daughter Ad: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Giuliani Cold Open: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — Sam Smith/Dr. Evil Cold Open: no Wikipedia article for this work — nothing to classify it by
-- **taran-killam** — A Drink at The White House Cold Open: no Wikipedia article for this work — nothing to classify it by
 - **terry-crews** — Flint, Michigan: no actual-play signal in categories or lead
 - **terry-crews** — Defensive end: no actual-play signal in categories or lead
 - **terry-crews** — football: no actual-play signal in categories or lead
@@ -1121,6 +1187,11 @@ each one against something closer to the fact before filing it.
 - **travis-willingham** — Lon'qu: no Wikipedia article for this work — nothing to classify it by
 - **travis-willingham** — Brady: no Wikipedia article for this work — nothing to classify it by
 - **travis-willingham** — Fullmetal Alchemist: The Sacred Star of Milos: no Wikipedia article for this work — nothing to classify it by
+- **travis-willingham** — Toga Yagari: no Wikipedia article for this work — nothing to classify it by
+- **travis-willingham** — Fullmetal Alchemist: Brotherhood: no Wikipedia article for this work — nothing to classify it by
+- **travis-willingham** — Fullmetal Alchemist: no Wikipedia article for this work — nothing to classify it by
+- **travis-willingham** — Vampire Knight: no Wikipedia article for this work — nothing to classify it by
+- **travis-willingham** — The Tower of Druaga: no Wikipedia article for this work — nothing to classify it by
 - **troy-baker** — {{sortname|Æon|Flux| Æon Flux (video game)|Aeon Flux}}: no Wikipedia article for this work — nothing to classify it by
 - **troy-baker** — Uncredited: no Wikipedia article for this work — nothing to classify it by
 - **troy-baker** — Sgt. Matt Baker: no Wikipedia article for this work — nothing to classify it by
@@ -1143,6 +1214,10 @@ each one against something closer to the fact before filing it.
 - **troy-baker** — Ace: no Wikipedia article for this work — nothing to classify it by
 - **troy-baker** — Abel Nightroad: no Wikipedia article for this work — nothing to classify it by
 - **troy-baker** — Invoker: no Wikipedia article for this work — nothing to classify it by
+- **troy-baker** — Kai Leng: no Wikipedia article for this work — nothing to classify it by
+- **troy-baker** — Fullmetal Alchemist: Brotherhood: no Wikipedia article for this work — nothing to classify it by
+- **troy-baker** — Fullmetal Alchemist: no Wikipedia article for this work — nothing to classify it by
+- **troy-baker** — Vampire Knight: no Wikipedia article for this work — nothing to classify it by
 - **urijah-faber** — WEC 43: no actual-play signal in categories or lead
 - **urijah-faber** — WEC 25: no actual-play signal in categories or lead
 - **urijah-faber** — KOTC: Predator: no actual-play signal in categories or lead
@@ -1238,6 +1313,16 @@ each one against something closer to the fact before filing it.
 - **xanthe-huynh** — Solo Leveling: no Wikipedia article for this work — nothing to classify it by
 - **xanthe-huynh** — Miuna Shiodome: no Wikipedia article for this work — nothing to classify it by
 - **xanthe-huynh** — Mari Tamaki: no Wikipedia article for this work — nothing to classify it by
+- **xanthe-huynh** — Anohana: no Wikipedia article for this work — nothing to classify it by
+- **xanthe-huynh** — Cells at Work!: no Wikipedia article for this work — nothing to classify it by
+- **xanthe-huynh** — The Irregular at Magic High School: no Wikipedia article for this work — nothing to classify it by
+- **xanthe-huynh** — I've Been Killing Slimes for 300 Years and Maxed Out My Level: no Wikipedia article for this work — nothing to classify it by
+- **xanthe-huynh** — A Place Further Than The Universe: no Wikipedia article for this work — nothing to classify it by
+- **xanthe-huynh** — Lycoris Recoil: no Wikipedia article for this work — nothing to classify it by
+- **xanthe-huynh** — Nagi-Asu: A Lull in the Sea: no Wikipedia article for this work — nothing to classify it by
+- **xanthe-huynh** — Yuki Yuna is a Hero: no Wikipedia article for this work — nothing to classify it by
+- **xanthe-huynh** — BNA: Brand New Animal: no Wikipedia article for this work — nothing to classify it by
+- **xanthe-huynh** — March Comes In Like a Lion: no Wikipedia article for this work — nothing to classify it by
 - **yuri-lowenthal** — Pip Bernadotte: no Wikipedia article for this work — nothing to classify it by
 - **yuri-lowenthal** — Enrico Maxwell: no Wikipedia article for this work — nothing to classify it by
 - **yuri-lowenthal** — Matt Miller: no Wikipedia article for this work — nothing to classify it by
@@ -1252,6 +1337,9 @@ each one against something closer to the fact before filing it.
 - **yuri-lowenthal** — Dainsleif: no Wikipedia article for this work — nothing to classify it by
 - **yuri-lowenthal** — Larry Foulke: no Wikipedia article for this work — nothing to classify it by
 - **yuri-lowenthal** — Viscous: no Wikipedia article for this work — nothing to classify it by
+- **yuri-lowenthal** — Durarara!!: no Wikipedia article for this work — nothing to classify it by
+- **yuri-lowenthal** — Gurren Lagann: no Wikipedia article for this work — nothing to classify it by
+- **yuri-lowenthal** — Code Geass: Lelouch of the Re;surrection: no Wikipedia article for this work — nothing to classify it by
 - **abubakar-salim** — The Bradwell Conspiracy (2019): no Wikipedia article for this work — nothing to classify it by
 - **abubakar-salim** — {{Pending series|Emberville}}: no Wikipedia article for this work — nothing to classify it by
 - **abubakar-salim** — {{Pending series|Touchstarved}}: no Wikipedia article for this work — nothing to classify it by
@@ -1260,7 +1348,7 @@ each one against something closer to the fact before filing it.
 - **aimee-carrero** — 2022: no Wikipedia article for this work — nothing to classify it by
 - **aleks-le** — taught himself: no actual-play signal in categories or lead
 - **aleks-le** — {{dts|2020|12|05|format=y}}–2021: no Wikipedia article for this work — nothing to classify it by
-- **aleks-le** — {{dts|2022|02|14|format=y}}-2026: no Wikipedia article for this work — nothing to classify it by
+- **aleks-le** — {{dts|2022|02|14|format=y}}–2026: no Wikipedia article for this work — nothing to classify it by
 - **aleks-le** — Shin-u: no Wikipedia article for this work — nothing to classify it by
 - **aleks-le** — {{dts|2020|01|10|format=y}}: no Wikipedia article for this work — nothing to classify it by
 - **aleks-le** — {{dts|2020|07|14|format=y}}–2021: no Wikipedia article for this work — nothing to classify it by
@@ -1284,6 +1372,10 @@ each one against something closer to the fact before filing it.
 - **aleks-le** — Mamoru Akasaka: no Wikipedia article for this work — nothing to classify it by
 - **aleks-le** — Majide: no Wikipedia article for this work — nothing to classify it by
 - **aleks-le** — Camille: no Wikipedia article for this work — nothing to classify it by
+- **aleks-le** — Demon Slayer: Kimetsu no Yaiba – Infinity Castle: no Wikipedia article for this work — nothing to classify it by
+- **aleks-le** — Dandadan: no Wikipedia article for this work — nothing to classify it by
+- **aleks-le** — Demon Slayer: Kimetsu no Yaiba: no Wikipedia article for this work — nothing to classify it by
+- **aleks-le** — Lycoris Recoil: no Wikipedia article for this work — nothing to classify it by
 - **alexa-bliss** — WrestleMania XXX: no actual-play signal in categories or lead
 - **alexa-bliss** — tournament: no actual-play signal in categories or lead
 - **alexa-bliss** — The Horror Show at Extreme Rules: no actual-play signal in categories or lead
@@ -1327,6 +1419,7 @@ each one against something closer to the fact before filing it.
 - **ashly-burch** — Muzzled the Musical: no Wikipedia article for this work — nothing to classify it by
 - **ashly-burch** — I'm Happy You're Here (2025–present): no Wikipedia article for this work — nothing to classify it by
 - **ashly-burch** — 2015: no Wikipedia article for this work — nothing to classify it by
+- **ashly-burch** — Best Performance: no actual-play signal in categories or lead
 - **ashly-burch** — Best Gaming Performance: no Wikipedia article for this work — nothing to classify it by
 - **ashly-burch** — Best Performance: no Wikipedia article for this work — nothing to classify it by
 - **ashly-burch** — Best Voice Performance: no Wikipedia article for this work — nothing to classify it by
@@ -1361,6 +1454,13 @@ each one against something closer to the fact before filing it.
 - **bob-the-drag-queen** — Cherry Pop: no Wikipedia article for this work — nothing to classify it by
 - **bob-the-drag-queen** — The Traitors, season 3: no actual-play signal in categories or lead
 - **brandon-routh** — Norwalk High School: no actual-play signal in categories or lead
+- **brandon-routh** — Crisis on Infinite Earths: Part Five: no Wikipedia article for this work — nothing to classify it by
+- **brandon-routh** — A Head of Her Time: no Wikipedia article for this work — nothing to classify it by
+- **brandon-routh** — Mortal Khanbat: no Wikipedia article for this work — nothing to classify it by
+- **brandon-routh** — Mr. Parker's Cul-De-Sac: no Wikipedia article for this work — nothing to classify it by
+- **brandon-routh** — Romeo v Juliet: Dawn of Justness: no Wikipedia article for this work — nothing to classify it by
+- **brandon-routh** — Superhero Fight Club: no Wikipedia article for this work — nothing to classify it by
+- **brandon-routh** — Superhero Fight Club 2.0: no Wikipedia article for this work — nothing to classify it by
 - **brandon-routh** — Invasion!: no actual-play signal in categories or lead
 - **brandon-routh** — Night of the Hawk: no Wikipedia article for this work — nothing to classify it by
 - **brandon-routh** — Progeny: no Wikipedia article for this work — nothing to classify it by
@@ -1409,13 +1509,6 @@ each one against something closer to the fact before filing it.
 - **brandon-routh** — Crisis on Infinite Earths: Part Two: no Wikipedia article for this work — nothing to classify it by
 - **brandon-routh** — Crisis on Infinite Earths: Part Three: no Wikipedia article for this work — nothing to classify it by
 - **brandon-routh** — Crisis on Infinite Earths: Part One: no Wikipedia article for this work — nothing to classify it by
-- **brandon-routh** — Crisis on Infinite Earths: Part Five: no Wikipedia article for this work — nothing to classify it by
-- **brandon-routh** — A Head of Her Time: no Wikipedia article for this work — nothing to classify it by
-- **brandon-routh** — Mortal Khanbat: no Wikipedia article for this work — nothing to classify it by
-- **brandon-routh** — Mr. Parker's Cul-De-Sac: no Wikipedia article for this work — nothing to classify it by
-- **brandon-routh** — Romeo v Juliet: Dawn of Justness: no Wikipedia article for this work — nothing to classify it by
-- **brandon-routh** — Superhero Fight Club: no Wikipedia article for this work — nothing to classify it by
-- **brandon-routh** — Superhero Fight Club 2.0: no Wikipedia article for this work — nothing to classify it by
 - **brennan-lee-mulligan** — AA: no actual-play signal in categories or lead
 - **brennan-lee-mulligan** — Parker Bradley (voice): no Wikipedia article for this work — nothing to classify it by
 - **brennan-lee-mulligan** — Strong Female Protagonist: no actual-play signal in categories or lead
@@ -1529,6 +1622,7 @@ each one against something closer to the fact before filing it.
 - **eden-riegel** — Kana: no Wikipedia article for this work — nothing to classify it by
 - **eden-riegel** — Sumia: no Wikipedia article for this work — nothing to classify it by
 - **eden-riegel** — Nah: no Wikipedia article for this work — nothing to classify it by
+- **eden-riegel** — Vindicta: no Wikipedia article for this work — nothing to classify it by
 - **elyse-willems** — Mandatory Update (2014–2015): no Wikipedia article for this work — nothing to classify it by
 - **elyse-willems** — On the Spot (2015–2016): no Wikipedia article for this work — nothing to classify it by
 - **elyse-willems** — Always Open (2016–2020): no Wikipedia article for this work — nothing to classify it by
@@ -1570,12 +1664,11 @@ each one against something closer to the fact before filing it.
 <details><summary>Raw output, including what each pass held back for a person to decide</summary>
 
 ```
-126 audit finding(s) before this import, 129 after.
+129 audit finding(s) before this import, 130 after.
 
-3 new or changed:
-   [seasons with no credits] Die Schatten Der Sechsten Welt — 1/1 seasons empty (S1)
-   [season with players but no GM] Adventures in... Warhammer — S1 (4 credits, none GMing)
-   [season with players but no GM] Chaotic Neutral Plays Call of Cthulhu — S1 (4 credits, none GMing)
+2 new or changed:
+   [seasons with no credits] Stuff Weekly! — 1/1 seasons empty (S1)
+   [shows defaulted to D&D 5e] 63 shows are all-5e with no sourced system line — check they were not defaulted
 ```
 
 </details>
@@ -1589,25 +1682,21 @@ each one against something closer to the fact before filing it.
 > tsx scripts/discover-youtube.ts
 
 
-28 candidate channel(s).
+27 candidate channel(s).
 
-
-REALM: A D&D Actual Play Series  (UCoDQBXEfMFQHGU0T-TUHIUQ)
-     17 eps  Season 0 & 1 of REALM                                no cast in descriptions
-     13 eps  Season One: Paradise Nigh                            no cast in descriptions
 
 High Rollers DnD  (UC3qtZRMtWNaD2Q96STxgOrA)
     195 eps  Campaign 2: AEROIS (5e D&D)                          no cast in descriptions
     128 eps  Campaign 3: ALTHEYA: The Dragon Empire (5e D&D)      no cast in descriptions
     100 eps  Campaign 1: LIGHTFALL (5e D&D)                       no cast in descriptions
-     87 eps  One Shots, Live Shows & Specials!                    no cast in descriptions
+     88 eps  One Shots, Live Shows & Specials!                    no cast in descriptions
      14 eps  Aerois | Chapter Twenty Five: At the Edge of the Uni no cast in descriptions
      14 eps  Aerois | Chapter Twenty One: The Valley of Death     no cast in descriptions
 
 Silvery Bards  (UCPmkm6oVPcLIvUFysaxixdg)
      56 eps  The Chronicles of Celestria – Full Campaign Chronolo no cast in descriptions
      48 eps  Campaign 1: Embers of Anarchy - The Chronicles of Ce no cast in descriptions
-      7 eps  Campaign 2: Curse of Strahd                          no cast in descriptions
+     11 eps  Campaign 2: Curse of Strahd                          no cast in descriptions
 
 The Kingdom Sleeps | Bedtime DnD Actual Play  (UCBj4HeNOOLyUnE51q3jqtpg)
      44 eps  The Kingdom Sleeps | D&D Bedtime Adventures          no cast in descriptions
@@ -1615,8 +1704,9 @@ The Kingdom Sleeps | Bedtime DnD Actual Play  (UCBj4HeNOOLyUnE51q3jqtpg)
       9 eps  Nina | Arc 2                                         no cast in descriptions
       7 eps  Hiram | Arc 3                                        no cast in descriptions
 
-Chaotic Neutral  (UC6KvUTHUfCUF05gfnFTBHjA)
-     13 eps  Chaotic One Shots                                    no cast in descriptions
+REALM: A D&D Actual Play Series  (UCoDQBXEfMFQHGU0T-TUHIUQ)
+     18 eps  Season 0 & 1 of REALM                                no cast in descriptions
+     14 eps  Season One: Paradise Nigh                            no cast in descriptions
 
 The Glass Cannon Network  (UC83CJFLyDe72XgkKBd5a9IA)
     100 eps  Glass Cannon Live! | Pathfinder 2E Strange Aeons Adv 5 credits readable
@@ -1652,14 +1742,14 @@ CPlusContent  (UCqZjfTxFNA20C-bJdhUJrbw)
 
 Into the Darkness Club  (UCYk0EPjEA-CFxFbRQJLPFeg)
      15 eps  The Magnus Archives RPG                              no cast in descriptions
-     13 eps  Mothership: Et in Arcadia Ego                        no cast in descriptions
+     14 eps  Mothership: Et in Arcadia Ego                        no cast in descriptions
 
 FaenlissFynurlyActualPlays  (UCBnqfmGbzwtxwCL1NRv0Lxg)
       8 eps  Faenliss's Adventure Playtests                       no cast in descriptions
 
-BORP!  (UCl0hUh0RnT0cWdliXAnzEaQ)
-      4 eps  Ironfang Invasion | Pathfinder 2e Actual Play Campai no cast in descriptions
-      4 eps  Mummy's Mask | Pathfinder 2e Actual Play Campaign    no cast in descriptions
+The DM Lair Plays  (UCl3AnQCn3R0qVMVn459E2mQ)
+     20 eps  D&D Adventure Creation Streams                       no cast in descriptions
+     16 eps  D&D One-Shot Games                                   no cast in descriptions
 
 Table Runners - Actual Play TTRPG!  (UCHGEWQmKGgPzBe7FBgO9uFA)
      54 eps  STILLHEARTH (D&D5e Actual Play Series)               no cast in descriptions
@@ -1673,16 +1763,11 @@ Arcanarama  (UCZypxipNmn_8WzTwy_2lXqQ)
      79 eps  Arcanarama | Campaign One                            no cast in descriptions
       4 eps  Overdark | Mini Arc Mondays                          no cast in descriptions
 
-OSRPG  (UClXx5ASEx5X5naosmlYd5gA)
-     23 eps  Blades in the Dark Season 1                          no cast in descriptions
-     18 eps  VtM: Dark City Season 1                              no cast in descriptions
-     10 eps  Shades of Legacy Campaign                            no cast in descriptions
-
 Rigamaroll  (UCK_fPDGpaxxqNhGDlmz5aqg)
      13 eps  Rigamaroll Campaign 1                                no cast in descriptions
 
 Tales of Collide: Daggerheart Actual Play Podcast  (UCZSycaZLi5irMnAIU0umFXA)
-     14 eps  Phoenix Portal Season 1                              4 credits readable
+     15 eps  Phoenix Portal Season 1                              4 credits readable
          PL6yxBISTVwyk6naS5RoyNfCMliEm6T6yX
            player       Grace Campbell as Manda Potter  playing Vivi Briar
            player       Ceasar Udave as L.R.N.R. playing Maple Catchum
@@ -1708,192 +1793,172 @@ Import a playlist with:
 > tsx scripts/sweep-youtube.ts --castable-out out/castable.tsv
 
 
-444 candidate channels from 65 searches.
-118 channels with >= 2000 subscribers.
+441 candidate channels from 65 searches.
+122 channels with >= 2000 subscribers.
 
 3 catalogued show(s) still await a cast; queued again.
-Vijay Television  (28,900,000 subs) — 5 series
-PrestonPlayz  (18,000,000 subs) — 4 series
-UnspeakablePlays  (8,370,000 subs) — 1 series
-dakblake  (4,080,000 subs) — 36 series
-Jessii Vee  (3,760,000 subs) — 6 series
+Aphmau  (25,500,000 subs) — 10 series
+LazarBeam  (23,300,000 subs) — 2 series
+UnspeakablePlays  (8,380,000 subs) — 1 series
+Hollow  (5,250,000 subs) — 1 series
+SQUEEZIE GAMING  (5,110,000 subs) — 5 series
 Avatar Legends  (3,410,000 subs) — 1 series
-berleezy  (2,960,000 subs) — 8 series
-Critical Role  (2,900,000 subs) — 6 series
-AfroSenju XL  (2,130,000 subs) — 5 series
-Hakos Baelz Ch. hololive  (1,240,000 subs) — 1 series
-Dungeons & Dragons  (760,000 subs) — 15 series
-Avatar: The Last Airbender  (383,000 subs) — 1 series
-Amaz  (355,000 subs) — 1 series
-Bricky EP. 2  (262,000 subs) — 1 series
-AlphaReplay  (248,000 subs) — 1 series
+RTGame  (2,960,000 subs) — 7 series
+Critical Role  (2,910,000 subs) — 6 series
+Bad Friends  (2,510,000 subs) — 4 series
+Insym  (1,250,000 subs) — 15 series
+Dungeons & Dragons  (763,000 subs) — 14 series
+Xaryu  (489,000 subs) — 17 series
+Cortes do Suetam [OFICIAL]  (388,000 subs) — 1 series
+Avatar: The Last Airbender  (387,000 subs) — 1 series
+AlphaReplay  (251,000 subs) — 1 series
 High Rollers DnD  (216,000 subs) — 27 series
+Apollo The Original  (191,000 subs) — 2 series
 Seth Skorkowsky  (139,000 subs) — 4 series
 Caddy Plays  (132,000 subs) — 27 series
-Quinns Quest  (116,000 subs) — 3 series
-Baalorlord  (112,000 subs) — 5 series
-World of Darkness  (95,500 subs) — 5 series
-Lexy  (78,200 subs) — 3 series
-The Glass Cannon Network  (74,900 subs) — 12 series
-Chaotic Neutral  (72,600 subs) — 5 series
+Baalorlord  (114,000 subs) — 5 series
+World of Darkness  (95,800 subs) — 5 series
+Sora Rediff  (90,600 subs) — 4 series
+The Glass Cannon Network  (75,300 subs) — 12 series
+Chaotic Neutral  (72,900 subs) — 5 series
 Rhapsody  (62,500 subs) — 1 series
-Worlds Beyond Number  (58,200 subs) — 1 series
-FORGE-DND LIVE PLAY  (55,500 subs) — 4 series
-Dungeons & Dragons: Dungeon Masters  (50,900 subs) — 8 series
-The Rules Lawyer  (50,200 subs) — 5 series
-Ascension  (48,200 subs) — 2 series
-Dice Times  (39,500 subs) — 12 series
-11dragonkid  (33,700 subs) — 4 series
-Glueboy  (28,400 subs) — 2 series
-REALM: A D&D Actual Play Series  (24,600 subs) — 2 series
-Liveplayrock-official  (23,900 subs) — 7 series
-The Kingdom Sleeps | Bedtime DnD Actual Play  (23,800 subs) — 4 series
-Free League Publishing  (18,800 subs) — 6 series
-Moonskull  (18,200 subs) — 8 series
-Man Alone  (16,700 subs) — 4 series
-Tales off the Script  (14,500 subs) — 1 series
+Rôle'n Play  (56,900 subs) — 6 series
+Dungeons & Dragons: Dungeon Masters  (52,800 subs) — 8 series
+Ascension  (48,100 subs) — 2 series
+Dice Times  (39,800 subs) — 12 series
+11dragonkid  (33,900 subs) — 4 series
+Glueboy  (29,100 subs) — 2 series
+Diffendice  (28,400 subs) — 1 series
+REALM: A D&D Actual Play Series  (26,100 subs) — 2 series
+Liveplayrock-official  (25,100 subs) — 7 series
+The Kingdom Sleeps | Bedtime DnD Actual Play  (24,800 subs) — 4 series
+Moonskull  (19,700 subs) — 8 series
+Orkenspalter TV Spielt - Pen and Paper Sessions   (17,100 subs) — 5 series
 The Evil Dungeon Master  (13,800 subs) — 13 series
-Dork Tales  (13,400 subs) — 1 series
-Turk's RPG Couch  (12,600 subs) — 15 series
-Dungeon Doomhand | D&D Actual Play & DM Tips  (12,000 subs) — 9 series
+Dork Tales  (13,500 subs) — 1 series
+Turk's RPG Couch  (13,400 subs) — 15 series
+Dungeon Doomhand | D&D Actual Play & DM Tips  (12,000 subs) — 8 series
 Complex Action  (11,800 subs) — 1 series
-Critical Play  (10,700 subs) — 1 series
-Dungeon Musings  (10,700 subs) — 5 series
-EN World Live | D&D & TTRPG News  (9,920 subs) — 9 series
-LAWhammer  (9,720 subs) — 1 series
-The Bad Spot  (9,470 subs) — 9 series
-Apocalypse Players  (9,310 subs) — 1 series
-Legion of Myth  (8,910 subs) — 2 series
-Red Moon Roleplaying  (8,170 subs) — 3 series
-Quests & Chaos  (7,670 subs) — 8 series
-The Huddyverse   (7,490 subs) — 2 series
-John Harper  (7,390 subs) — 1 series
-Into the Darkness Club  (6,940 subs) — 2 series
-Rigamaroll  (6,740 subs) — 1 series
-Third Floor Wars  (6,520 subs) — 3 series
-Garblag Games  (6,500 subs) — 10 series
-Bonding With Boardgames & RPGs  (6,490 subs) — 8 series
-Limithron  (6,330 subs) — 1 series
-The DM Lair Plays  (5,990 subs) — 6 series
-Happy Jacks RPG Network  (5,770 subs) — 13 series
-d20play  (5,120 subs) — 33 series
-Table Runners - Actual Play TTRPG!  (5,010 subs) — 3 series
-Bandit's Keep Actual Play  (4,620 subs) — 3 series
-Hyperdice  (4,360 subs) — 1 series
-RebelThenKing  (4,260 subs) — 2 series
+Critical Play  (10,800 subs) — 1 series
+Dungeon Musings  (10,800 subs) — 5 series
+LAWhammer  (9,710 subs) — 1 series
+The Bad Spot  (9,570 subs) — 9 series
+Apocalypse Players  (9,390 subs) — 1 series
+Legion of Myth  (9,020 subs) — 2 series
+Double Crit Fail  (8,490 subs) — 1 series
+Red Moon Roleplaying  (8,200 subs) — 3 series
+The Huddyverse   (7,520 subs) — 2 series
+John Harper  (7,400 subs) — 1 series
+Stef Kiryan  (7,190 subs) — 1 series
+Into the Darkness Club  (6,970 subs) — 2 series
+Rigamaroll  (6,840 subs) — 1 series
+Garblag Games  (6,510 subs) — 10 series
+Limithron  (6,370 subs) — 1 series
+The DM Lair Plays  (6,000 subs) — 6 series
+Alchemy RPG  (5,800 subs) — 1 series
+Happy Jacks RPG Network  (5,770 subs) — 14 series
+d20play  (5,190 subs) — 33 series
+Table Runners - Actual Play TTRPG!  (5,020 subs) — 3 series
+Bandit's Keep Actual Play  (4,630 subs) — 3 series
+Cloaks and Capes TTRPG  (4,590 subs) — 2 series
 Dungeon Damsel  (4,130 subs) — 2 series
-NWTBPODCAST  (4,050 subs) — 8 series
-Theatre Macabre  (3,680 subs) — 1 series
-Fuzzy on the Details  (3,540 subs) — 2 series
-Three Skulls Tavern  (3,390 subs) — 10 series
-FedorableWill - TTRPG Quests  (3,140 subs) — 2 series
-Blood Roll  (3,060 subs) — 1 series
-SciFriDM  (2,840 subs) — 1 series
-Saving Throw Society  (2,830 subs) — 3 series
-Roll Corruption  (2,800 subs) — 7 series
-Rise Heroes Rise!  (2,700 subs) — 5 series
+NWTBPODCAST  (4,090 subs) — 8 series
+Theatre Macabre  (3,690 subs) — 1 series
+Upturned Table  (3,610 subs) — 18 series
+Fuzzy on the Details  (3,600 subs) — 2 series
+Kill Ten Rats RPG  (3,580 subs) — 6 series
+FedorableWill - TTRPG Quests  (3,150 subs) — 2 series
+ELH Mk 1  (2,890 subs) — 5 series
+MorganWolf Marvel Multiverse RPG Corner  (2,850 subs) — 11 series
+Rise Heroes Rise!  (2,710 subs) — 5 series
+Find The Path Ventures  (2,600 subs) — 2 series
 Two D Ten  (2,550 subs) — 1 series
-Lone Horizons  (2,520 subs) — 1 series
 THE INFINITE CONSTRUCT  (2,510 subs) — 1 series
-Ryan of the North  (2,430 subs) — 5 series
-Roll to One  (2,420 subs) — 9 series
+Awkward GM Corbin  (2,480 subs) — 4 series
+Roll to One  (2,460 subs) — 9 series
+Ryan of the North  (2,450 subs) — 5 series
+Role Playing Public Radio  (2,360 subs) — 6 series
+Lorefall Studio  (2,340 subs) — 1 series
+Looking For Mom  (2,340 subs) — 16 series
 Twenty Sides to Every Story  (2,330 subs) — 5 series
-Role Playing Public Radio  (2,320 subs) — 6 series
-Looking For Mom  (2,320 subs) — 16 series
+Rolls of Engagement  (2,310 subs) — 2 series
 The Pocket Dimension  (2,290 subs) — 3 series
-Rolls of Engagement  (2,230 subs) — 2 series
-Dungeons & Dice  (2,210 subs) — 1 series
-Undeniably Good Time  (2,050 subs) — 3 series
+Dungeons & Dice  (2,220 subs) — 1 series
+Undeniably Good Time  (2,050 subs) — 4 series
+Alone in the Dork  (2,000 subs) — 4 series
 
-2 channels, 2 shows added.
+0 channels, 0 shows added.
 
-2 have a readable cast — import with --youtube --playlist:
-   chaotic-neutral-plays-call-of-cthulhu  PLLequ-GJiOFU  (4 cast)
-   adventures-in-warhammer  PLLGm-axvlfhE  (4 cast)
-
-   full list -> out/castable.tsv
-
-463 series held for review:
-   Vijay Television: Ottikichi - Vijay Sethupathi x Sachu Madrasi | Big — no readable table of players and game master in the descriptions
-   Vijay Television: Bigg Boss Tamil Season 10 | Contestant Intro — no readable table of players and game master in the descriptions
-   Vijay Television: Bigg Boss Season 10 | Digital Exclusive — no readable table of players and game master in the descriptions
-   Vijay Television: Ippadikku Admin | Bigg Boss Tamil Season 10 — no readable table of players and game master in the descriptions
-   Vijay Television: Cooku With Comali 7 | Webisode & Trouble Series — no readable table of players and game master in the descriptions
-   PrestonPlayz: PrestonPlayz: Minecraft's Rarest Seeds — no readable table of players and game master in the descriptions
-   PrestonPlayz: PrestonPlayz: Exposing Fake Videos — no readable table of players and game master in the descriptions
-   PrestonPlayz: PrestonPlayz: Minecraft Scary Myths — no readable table of players and game master in the descriptions
-   PrestonPlayz: PrestonPlayz: Insane Minecraft Mods — no readable table of players and game master in the descriptions
+458 series held for review:
+   Aphmau: MyStreet: Emerald Secret | Season 4 — no readable table of players and game master in the descriptions
+   Aphmau: MyStreet: When Angels Fall | Season 6 — no readable table of players and game master in the descriptions
+   Aphmau: MyStreet: Love~Love Paradise | Season 2 — no readable table of players and game master in the descriptions
+   Aphmau: MyStreet: Lover's Lane | Season 3 — no readable table of players and game master in the descriptions
+   Aphmau: Phoenix Drop High | Season 2 — no readable table of players and game master in the descriptions
+   Aphmau: Phoenix Drop High | Season 1 — no readable table of players and game master in the descriptions
+   Aphmau: MyStreet: Starlight | Season 5 — no readable table of players and game master in the descriptions
+   Aphmau: MyStreet Season 1 — no readable table of players and game master in the descriptions
+   Aphmau: Minecraft Diaries [Season 2] — no readable table of players and game master in the descriptions
+   Aphmau: Minecraft Diaries [Season 1] — no readable table of players and game master in the descriptions
+   LazarBeam: Roblox Series — no readable table of players and game master in the descriptions
+   LazarBeam: MINECRAFT SINGLE PLAYER — no readable table of players and game master in the descriptions
    UnspeakablePlays: Playing Wobbly Life Without Breaking LAWS! — no readable table of players and game master in the descriptions
-   dakblake: Dakblake Plays My Singing Monsters — no readable table of players and game master in the descriptions
-   dakblake: Hello Neighbor - Official Release PLAYTHROUGH — no readable table of players and game master in the descriptions
-   dakblake: My Little Blacksmith Shop Series — no readable table of players and game master in the descriptions
-   dakblake: Dakblake Plays Zoonomaly — no readable table of players and game master in the descriptions
-   dakblake: Bendy And The Ink Machine Series — no readable table of players and game master in the descriptions
-   dakblake: Minecraft Adventure Maps: Season 1 — no readable table of players and game master in the descriptions
-   dakblake: Dakblake Plays Zoochosis — no readable table of players and game master in the descriptions
-   dakblake: Dakblake Plays Bendy And The Dark Revival — no readable table of players and game master in the descriptions
-   dakblake: Dakblake Plays Dark Pals — no readable table of players and game master in the descriptions
-   dakblake: Dakblake Plays Schoolboy Runaway — no readable table of players and game master in the descriptions
-   dakblake: Dakblake Plays Joyville — no readable table of players and game master in the descriptions
-   dakblake: Dakblake Plays Hello Guest — no readable table of players and game master in the descriptions
-   dakblake: Dakblake Plays Choo Choo Charles — no readable table of players and game master in the descriptions
-   dakblake: Dakblake Plays That's Not My Neighbor — no readable table of players and game master in the descriptions
-   dakblake: Dakblake Story: Granny (Season 2) — no readable table of players and game master in the descriptions
-   dakblake: Dakblake Plays FNAF Secret Of The Mimic — no readable table of players and game master in the descriptions
-   dakblake: State of Decay: Season 1 — no readable table of players and game master in the descriptions
-   dakblake: Dakblake Plays The Pou Horror Game — no readable table of players and game master in the descriptions
-   dakblake: Dakblake Plays Sprunki (Incredibox Mods) — no readable table of players and game master in the descriptions
-[… 341 line(s) omitted here; the run's artifact has the whole log …]
-   RebelThenKing: Player Core 2 — no readable table of players and game master in the descriptions
-   Dungeon Damsel: Role Playing — no readable table of players and game master in the descriptions
-   Dungeon Damsel: Crystal Saga Live Play — no readable table of players and game master in the descriptions
-   NWTBPODCAST: Decagone Actual Play Playlist — no readable table of players and game master in the descriptions
-   NWTBPODCAST: Silence On Narcissus — no readable table of players and game master in the descriptions
-   NWTBPODCAST: The Haunt - One-Shot — no readable table of players and game master in the descriptions
-   NWTBPODCAST: Trouble In The Deep: A Gradient Descent Campaign f — no readable table of players and game master in the descriptions
-   NWTBPODCAST: Bio-Drones & Cryo-Clones | Mothership RPG 1E Actua — no readable table of players and game master in the descriptions
-   NWTBPODCAST: Ghosts And The Machine - A Gradient Descent Series — no readable table of players and game master in the descriptions
-   NWTBPODCAST: Ghosts and The Machine - A Gradient Descent Campai — mostly repeats other playlists
-   NWTBPODCAST: The Ultimate Mothership RPG Experience Playlist! — mostly repeats other playlists
-   Fuzzy on the Details: Alien: Earth 616 Actual Play — no readable table of players and game master in the descriptions
-   Fuzzy on the Details: Blood Hunt Actual Play — no readable table of players and game master in the descriptions
-   Three Skulls Tavern: The One Ring 2e Mini-Campaign — no readable table of players and game master in the descriptions
-   Three Skulls Tavern: Twilight 2000 Actual Play — no readable table of players and game master in the descriptions
-   Three Skulls Tavern: Vaesen Actual Play — a show or season already has this title
-   Three Skulls Tavern: TOR Strider Mode Campaign — no readable table of players and game master in the descriptions
-   Three Skulls Tavern: One-Shots — no readable table of players and game master in the descriptions
-   Three Skulls Tavern: YEAR ZERO MINI actual plays — no readable table of players and game master in the descriptions
-   Three Skulls Tavern: Twilight: 2000 2-player co-op — no readable table of players and game master in the descriptions
-   Three Skulls Tavern: Forbidden Lands Actual Play — no readable table of players and game master in the descriptions
-   Three Skulls Tavern: Forbidden Lands SOLO: Season 1 — no readable table of players and game master in the descriptions
-   Three Skulls Tavern: Star Wars Galaxy of Adventures (in order) — no readable table of players and game master in the descriptions
+   Hollow: Tales Beyond The Tomb Series — no readable table of players and game master in the descriptions
+   SQUEEZIE GAMING: THE DEVIL IN ME (Let's Play) — no readable table of players and game master in the descriptions
+   SQUEEZIE GAMING: THE QUARRY (Let's Play) — no readable table of players and game master in the descriptions
+   SQUEEZIE GAMING: HOUSE OF ASHES (Let's Play) — no readable table of players and game master in the descriptions
+   SQUEEZIE GAMING: LITTLE HOPE (Let's Play) — no readable table of players and game master in the descriptions
+   SQUEEZIE GAMING: MAN OF MEDAN (Let's Play) — no readable table of players and game master in the descriptions
+   Avatar Legends: Avatar: Seven Havens | New Series | Now Streaming  — no readable table of players and game master in the descriptions
+   RTGame: RTGame World of Warcraft Forever — no readable table of players and game master in the descriptions
+   RTGame: RTGame Minecraft Let's Play — no readable table of players and game master in the descriptions
+   RTGame: RTGame Pokemon Legends: Arceus — no readable table of players and game master in the descriptions
+   RTGame: RTGame Slay the Spire Series — no readable table of players and game master in the descriptions
+   RTGame: RTGame Pokemon Full Game Playthroughs — no readable table of players and game master in the descriptions
+   RTGame: RTGame Dark Souls and Fromsoftware Series — no readable table of players and game master in the descriptions
+   RTGame: RTGame The Legend of Zelda Series — no readable table of players and game master in the descriptions
+   Critical Role: All Work No Play — channel "critical-role" already has a show
+   Critical Role: One-Shots! — channel "critical-role" already has a show
+   Bad Friends: Doc Episodes — no readable table of players and game master in the descriptions
+   Bad Friends: Solo Episodes — no readable table of players and game master in the descriptions
+   Bad Friends: Special Guest Episodes — no readable table of players and game master in the descriptions
+   Bad Friends: Rudy Episodes — no readable table of players and game master in the descriptions
+   Insym: The Long Dark All Episodes — gathers other playlists
+   Insym: GTA 6 Playlist — no readable table of players and game master in the descriptions
+[… 336 line(s) omitted here; the run's artifact has the whole log …]
+   Kill Ten Rats RPG: BLACK SWORD HACK | Actual Play | Sword & Sorcery A — no readable table of players and game master in the descriptions
+   Kill Ten Rats RPG: Ironsworn Solo RPG Actual Play Chapter 2 — no readable table of players and game master in the descriptions
    FedorableWill - TTRPG Quests: PokeQuest (Campaign & One-Shots) — no readable table of players and game master in the descriptions
    FedorableWill - TTRPG Quests: Super Smash Quest - TTRPG Actual Play Campaign — no readable table of players and game master in the descriptions
-   Blood Roll: Lets Play — no readable table of players and game master in the descriptions
-   SciFriDM: The Rising Tide (Draw Steel Actual Play) — no readable table of players and game master in the descriptions
-   Saving Throw Society: Saving Throw Society - Barrier Cities: New Orleans — no readable table of players and game master in the descriptions
-   Saving Throw Society: Saving Throw Society - Barrier Cities: New Orleans — no readable table of players and game master in the descriptions
-   Saving Throw Society: Saving Throw Society - One Shots — no readable table of players and game master in the descriptions
-   Roll Corruption: Trouble in Tahme | Season 3?! — no readable table of players and game master in the descriptions
-   Roll Corruption: Warhammer Fantasy Foundry Content & Campaign — no readable table of players and game master in the descriptions
-   Roll Corruption: The Ballad of Eirich | A Warhammer Fantasy 4th Edi — no readable table of players and game master in the descriptions
-   Roll Corruption: Virtual Tabletop Systems for Games Workshop Role P — no readable table of players and game master in the descriptions
-   Roll Corruption: Warhammer Fantasy Roleplay 4E Season 2 — no readable table of players and game master in the descriptions
-   Roll Corruption: Trouble in Tahme | Rat Pack Season 2 — no readable table of players and game master in the descriptions
-   Roll Corruption: The Rat Pack Campaign | Warhammer Fantasy 4th Edit — mostly repeats other playlists
+   ELH Mk 1: Rise of Salai - Avatar Legends Actual Play — no readable table of players and game master in the descriptions
+   ELH Mk 1: Star Trek: October [Season 2] — no readable table of players and game master in the descriptions
+   ELH Mk 1: ELH's Playthrough of Vampire Therapist — no readable table of players and game master in the descriptions
+   ELH Mk 1: Avatar Legends Learn to Play Series — no readable table of players and game master in the descriptions
+   ELH Mk 1: Tekknonerd's Star Trek Adventures Intro Videos — no readable table of players and game master in the descriptions
+   MorganWolf Marvel Multiverse RPG Corner: Cataclysm of Kang- Galaxy Of Hurt_Rank6 adventure  — no readable table of players and game master in the descriptions
+   MorganWolf Marvel Multiverse RPG Corner: Cataclysm of Kang- World of Trouble_Rank5 adventur — no readable table of players and game master in the descriptions
+   MorganWolf Marvel Multiverse RPG Corner: Cataclysm of Kang- Friendly Neighborhood_Rank2 adv — no readable table of players and game master in the descriptions
+   MorganWolf Marvel Multiverse RPG Corner: Matt Forbeck Roleplays The Marvel Expansion Books — no readable table of players and game master in the descriptions
+   MorganWolf Marvel Multiverse RPG Corner: Revenge of the Super Skrull [Actual Plays] — no readable table of players and game master in the descriptions
+   MorganWolf Marvel Multiverse RPG Corner: Cataclysm of Kang- National Emergency_Rank4 advent — no readable table of players and game master in the descriptions
+   MorganWolf Marvel Multiverse RPG Corner: Intro into Marvel Multiverse RPG Official adventur — no readable table of players and game master in the descriptions
+   MorganWolf Marvel Multiverse RPG Corner: Cataclysm of Kang- New York State of Mind_Rank3 ad — no readable table of players and game master in the descriptions
+   MorganWolf Marvel Multiverse RPG Corner: Deadpool Roleplays The Marvel Universe [Actual Pla — no readable table of players and game master in the descriptions
+   MorganWolf Marvel Multiverse RPG Corner: The Murderworld that Time Forgot MMRPG_Roll20/Demi — no readable table of players and game master in the descriptions
+   MorganWolf Marvel Multiverse RPG Corner: Original [ACTUAL PLAY] adventures by Rafael Taramo — no readable table of players and game master in the descriptions
    Rise Heroes Rise!: The Fall of Blackbottom | Draw Steel Campaign — no readable table of players and game master in the descriptions
    Rise Heroes Rise!: Alien RPG Live Plays — no readable table of players and game master in the descriptions
    Rise Heroes Rise!: We Draw Steel Where Evil Lives! | The Iron Saints  — no readable table of players and game master in the descriptions
    Rise Heroes Rise!: CROWS Live Plays — no readable table of players and game master in the descriptions
    Rise Heroes Rise!: One Shots! — no readable table of players and game master in the descriptions
+   Find The Path Ventures: Research Check — no readable table of players and game master in the descriptions
+   Find The Path Ventures: Tales from Darkmoon Vale (2e actual play) — no readable table of players and game master in the descriptions
    Two D Ten: Podcast Episodes — no readable table of players and game master in the descriptions
-   Lone Horizons: One Shots & Game Overviews — no readable table of players and game master in the descriptions
    THE INFINITE CONSTRUCT: Actual Plays — no readable table of players and game master in the descriptions
-   Ryan of the North: Strider Mode Solo Play - Long Play — no readable table of players and game master in the descriptions
-   Ryan of the North: Free Landmark Adventures — no readable table of players and game master in the descriptions
-   Ryan of the North: Blade Runner - Solo Actual Play RPG — no readable table of players and game master in the descriptions
-   Ryan of the North: A PLAYER'S GUIDE to The One Ring 2E RPG — no readable table of players and game master in the descriptions
-   Ryan of the North: The One Ring RPG - Strider Mode/Solo Play — no readable table of players and game master in the descriptions
+   Awkward GM Corbin: Mage: The Awakening Actual Play - Academy of Mages — no readable table of players and game master in the descriptions
+   Awkward GM Corbin: Campaign Diaries: Forsaken in Dedham Werewolf: The — no readable table of players and game master in the descriptions
+   Awkward GM Corbin: Curseborne: Actual Play - Accursed in Boston — no readable table of players and game master in the descriptions
+   Awkward GM Corbin: Emergent Gameplay and Narrative Game Design — no readable table of players and game master in the descriptions
    Roll to One: 🔴STARWARS Ragtag: Parallax | OUTGUNNED Live Actua — no readable table of players and game master in the descriptions
    Roll to One: Vecna: Eve of Ruin as a Marvel Campaign | Marvel M — no readable table of players and game master in the descriptions
    Roll to One: 🔴STARWARS Ragtag | Dungeon World Live Actual Play — no readable table of players and game master in the descriptions
@@ -1903,16 +1968,18 @@ Undeniably Good Time  (2,050 subs) — 3 series
    Roll to One: ORBIT 21 | D&D Actual Play — no readable table of players and game master in the descriptions
    Roll to One: Laruusian Legends | D&D Actual Play — no readable table of players and game master in the descriptions
    Roll to One: Crow's Curtain Call | D&D Actual Play — no readable table of players and game master in the descriptions
-   Twenty Sides to Every Story: Twenty Sides Plays The Walking Dead Universe Rolep — no readable table of players and game master in the descriptions
-   Twenty Sides to Every Story: Castle Xyntillan Actual Play — no readable table of players and game master in the descriptions
-   Twenty Sides to Every Story: Isle of Dread Actual Plays — no readable table of players and game master in the descriptions
-   Twenty Sides to Every Story: Twenty Sides Plays Forbidden Lands — no readable table of players and game master in the descriptions
+   Ryan of the North: Strider Mode Solo Play - Long Play — no readable table of players and game master in the descriptions
+   Ryan of the North: Free Landmark Adventures — no readable table of players and game master in the descriptions
+   Ryan of the North: Blade Runner - Solo Actual Play RPG — no readable table of players and game master in the descriptions
+   Ryan of the North: A PLAYER'S GUIDE to The One Ring 2E RPG — no readable table of players and game master in the descriptions
+   Ryan of the North: The One Ring RPG - Strider Mode/Solo Play — no readable table of players and game master in the descriptions
    Role Playing Public Radio: RPPR Plays — no readable table of players and game master in the descriptions
    Role Playing Public Radio: Delta Green: God's Teeth - The Original Playtest C — no readable table of players and game master in the descriptions
    Role Playing Public Radio: The Endius Mandate: A Warhammer 40k Imperium Maled — no readable table of players and game master in the descriptions
    Role Playing Public Radio: Descending Derelictus: A Heart the City Beneath ca — no readable table of players and game master in the descriptions
    Role Playing Public Radio: Role Playing Public Radio — no readable table of players and game master in the descriptions
    Role Playing Public Radio: RPPR Actual Play — no readable table of players and game master in the descriptions
+   Lorefall Studio: Lorefall Plays Kult - Deep Waters — no readable table of players and game master in the descriptions
    Looking For Mom: The Heroes of Lockley Glen: A Nimble Actual Play — no readable table of players and game master in the descriptions
    Looking For Mom: The Breaking Symphony: A Daggerheart Actual Play — no readable table of players and game master in the descriptions
    Looking For Mom: Bad Deal Blues: An Orbital Blues Actual Play — no readable table of players and game master in the descriptions
@@ -1928,24 +1995,34 @@ Undeniably Good Time  (2,050 subs) — 3 series
    Looking For Mom: As It Is Below: A Brindlewood Bay Actual Play Expe — no readable table of players and game master in the descriptions
    Looking For Mom: The Ambition’s Wake | Sundered Isles Co-Op Campaig — no readable table of players and game master in the descriptions
    Looking For Mom: Maia’s Game Room | Narrative Play Anthology — no readable table of players and game master in the descriptions
+   Twenty Sides to Every Story: Twenty Sides Plays The Walking Dead Universe Rolep — no readable table of players and game master in the descriptions
+   Twenty Sides to Every Story: Castle Xyntillan Actual Play — no readable table of players and game master in the descriptions
+   Twenty Sides to Every Story: Isle of Dread Actual Plays — no readable table of players and game master in the descriptions
+   Twenty Sides to Every Story: Twenty Sides Plays Forbidden Lands — no readable table of players and game master in the descriptions
+   Rolls of Engagement: DIVISION 12 - A CAIN ACTUAL PLAY — no readable table of players and game master in the descriptions
+   Rolls of Engagement: Blue Note - A Vampire: The Masquerade Actual Play — no readable table of players and game master in the descriptions
    The Pocket Dimension: The Adventures of Bud & Herb Bonus Content! — no readable table of players and game master in the descriptions
    The Pocket Dimension: Daggerheart Actual Plays — no readable table of players and game master in the descriptions
    The Pocket Dimension: ADHd20: Seasons 2 – 4! — no readable table of players and game master in the descriptions
-   Rolls of Engagement: Blue Note - A Vampire: The Masquerade Actual Play — no readable table of players and game master in the descriptions
-   Rolls of Engagement: DIVISION 12 - A CAIN ACTUAL PLAY — no readable table of players and game master in the descriptions
    Dungeons & Dice: New London by Night - Vampire the requiem 2nd edit — no readable table of players and game master in the descriptions
+   Undeniably Good Time: UGT Plays Video Games — no readable table of players and game master in the descriptions
    Undeniably Good Time: One Shots — no readable table of players and game master in the descriptions
    Undeniably Good Time: Extinction Curse- FULL Online live play campaign — no readable table of players and game master in the descriptions
    Undeniably Good Time: Age of Ashes- FULL Actual Play campaign — no readable table of players and game master in the descriptions
+   Alone in the Dork: Alice is Missing Documentary - Style Playthrough — no readable table of players and game master in the descriptions
+   Alone in the Dork: DnD Playthroughs — no readable table of players and game master in the descriptions
+   Alone in the Dork: Live Plays! — no readable table of players and game master in the descriptions
+   Alone in the Dork: Playthroughs — no readable table of players and game master in the descriptions
 
-7 series skipped — no system or importable edition stated:
+8 series skipped — no system or importable edition stated:
    Seth Skorkowsky: Seth Playing
    The Bad Spot: Public Access - Analog Horror RPG Actual Play
    The Bad Spot: The Lands Remaining | Souls-like RPG Actual Play
    The Bad Spot: The Between - RPG Actual Play
    Red Moon Roleplaying: Red Moon Roleplaying
-   Twenty Sides to Every Story: Dark Tower (Original Adventures Reincarnated #7)
+   Cloaks and Capes TTRPG: Cloaks & Capes Guesting in Actual Plays
    Looking For Mom: One Shots!
+   Twenty Sides to Every Story: Dark Tower (Original Adventures Reincarnated #7)
 ```
 
 </details>
@@ -1959,48 +2036,44 @@ Undeniably Good Time  (2,050 subs) — 3 series
 > tsx scripts/import-archive.ts
 
 
-1000 archived episodes -> 43 series (>= 4 episodes).
+1000 archived episodes -> 44 series (>= 4 episodes).
 
-  + Die Schatten Der Sechsten Welt             Shadowrun            4 eps
+  + Stuff Weekly!                              Dungeons & Dragons   5 eps
 
 1 channel(s), 1 show(s) added from the Internet Archive.
 
-23 series held for review:
+19 series held for review:
    Bone Throwers Theater: Bone Throwers Theater — a show with the id "bone-throwers-theater" already exists
-   Chris Renshaw: Chris Renshaw — a show with the id "chris-renshaw" already exists
-   dregadude: The Djekian Crusaders — 27 upload(s) newer than what is catalogued
-   d5 Gamers: d5 Gamers — 24 upload(s) newer than what is catalogued
-   Edward DuBois: Edward DuBois — 22 upload(s) newer than what is catalogued
-   West of the Wood: West of the Wood — tagged "West of the Wood", a catalogued show
-   Plus One to Gaming: Plus One to Gaming — 2 upload(s) newer than what is catalogued
+   Chris Renshaw: Chris Renshaw — 36 upload(s) newer than what is catalogued
+   La Petite Pause JDR: La Petite Pause JDR — tagged "La Petite Pause JDR", a catalogued show
    Michael L. Jaegers & Team: Michael L. Jaegers & Team — a show with the id "michael-l-jaegers-team" already exists
-   TGIF Arcade: TGIF Arcade — tagged "TGIF Arcade", a catalogued show
-   Canon Fodder Podcasts: Canon Fodder Podcasts — a show with the id "canon-fodder-podcasts" already exists
-   The Esoteric Order of Roleplayers: The Esoteric Order of Roleplayers — 10 upload(s) newer than what is catalogued
+   d5 Gamers: d5 Gamers — a show with the id "d5-gamers" already exists
+   Plus One to Gaming: Plus One to Gaming — 19 upload(s) newer than what is catalogued
+   West of the Wood: West of the Wood — tagged "West of the Wood", a catalogued show
+   Mel White: Mel White — a show with the id "mel-white" already exists
+   Audiomancer Media: Audiomancer Media — tagged "Audiomancer Media", a catalogued show
    Monster Hunt: Monster Hunt — a show with the id "monster-hunt" already exists
-   Dadventurous: Dadventurous — a show with the id "dadventurous" already exists
-   Bill White: Bill White — 2 upload(s) newer than what is catalogued
-   Role Playing Public Radio: Role Playing Public Radio — episodes do not all name Red Markets; may be several series
-   OHGG: OHGG — a show with the id "ohgg" already exists
-   Frivolous Gaming: Frivolous Gaming — a show with the id "frivolous-gaming" already exists
+   Edward DuBois: Edward DuBois — a show with the id "edward-dubois" already exists
+   Richard Thomas George: Old Men — channel "richard-thomas-george" already has a show
    Sunday-Skypers: Sunday-Skypers — tagged "Sunday-Skypers", a catalogued show
-   A Gamer and Son: Curse Of Strahd Live Play — a show with the id "curse-of-strahd-live-play" already exists
-   John Shimmin: Librarians and Leviathans play — channel "john-shimmin" already has a show
-   Richard Thomas George: Old Men Play — channel "richard-thomas-george" already has a show
-   The Story Network: The Story Network — 3 upload(s) newer than what is catalogued
-   Audiomancer Media: Audiomancer Media — 3 upload(s) newer than what is catalogued
+   Canon Fodder Podcasts: Canon Fodder Podcasts — a show with the id "canon-fodder-podcasts" already exists
+   The Story Network: The Story Network — tagged "The Story Network", a catalogued show
+   Dadventurous: Dadventurous — a show with the id "dadventurous" already exists
+   Blunt Force Drama: Blunt Force Drama — episodes do not all name Call of Cthulhu; may be several series
+   Liam Gallagher: Liam Gallagher — tagged "Shattered Sea", a catalogued show
+   John Shimmin: John Shimmin — a show with the id "john-shimmin" already exists
 
-17 series skipped — tags name no system or edition, so none was assumed:
-   Logan Horsford: Logan Horsford (113 eps)
-   Benjamin Yendall: Benjamin Yendall (40 eps)
-   Kristine Chester and Ben Yendall: Kristine Chester and Ben Yendall (35 eps)
-   Nerd Poker with Brian Posehn and Friends: Nerd Poker (Earwolf) (30 eps)
-   A Bunch of Gamers: A Bunch of Gamers (17 eps)
-   Mel White: Mel White (16 eps)
-   Claude Féry: Claude Féry (14 eps)
-   La Petite Pause JDR: La Petite Pause JDR (14 eps)
-   Andarta Yendall: Heroes S (14 eps)
-   Whit Mattson: Whit Mattson (13 eps)
+21 series skipped — tags name no system or edition, so none was assumed:
+   Logan Horsford: Logan Horsford (90 eps)
+   Benjamin Yendall: Benjamin Yendall (80 eps)
+   Nerd Poker with Brian Posehn and Friends: Nerd Poker (Earwolf) (51 eps)
+   Kristine Chester and Ben Yendall: Kristine Chester and Ben Yendall (24 eps)
+   Claude Féry: Claude Féry (23 eps)
+   Andarta Yendall: Heroes S (20 eps)
+   The Rolemonkeys: The Rolemonkeys (16 eps)
+   Scott: Scott (14 eps)
+   A Bunch of Gamers: A Bunch of Gamers (11 eps)
+   Lhuzie Alves: Crimson Gold Agonies (11 eps)
 ```
 
 </details>
@@ -2022,10 +2095,10 @@ Undeniably Good Time  (2,050 subs) — 3 series
   held: mel-white — shares a channel with another show (--only mel-white to import)
   held: plus-one-to-gaming — shares a channel with another show (--only plus-one-to-gaming to import)
 
-6 credit-less show(s) link to an Internet Archive item.
+7 credit-less show(s) link to an Internet Archive item.
 
 
-0 show(s) had a cast in their item description, 6 did not.
+0 show(s) had a cast in their item description, 7 did not.
 0 credit(s) added, 0 corroborated, 0 new people.
 ```
 
@@ -2073,46 +2146,6 @@ Undeniably Good Time  (2,050 subs) — 3 series
 
 
   Re-run without --dry-run to write them.
-
-
-> actual-play-db@0.1.0 collect
-> tsx scripts/collect.ts --youtube --playlist PLLequ-GJiOFU --show chaotic-neutral-plays-call-of-cthulhu --season 1 --apply
-
-
-17 video(s) in playlist PLLequ-GJiOFU.
-1/17 descriptions carried a cast line.
-    held "Logo designed by: Lee Wildgoose" — cannot tell the performer from the character
-    held "Dom Allen - https://www.instagram.com/domJallen/" — cannot tell the performer from the character
-    held "Laurie Blake - https://www.instagram.com/blakestationone/?hl=en" — cannot tell the performer from the character
-    held "Tilly Steele - https://www.instagram.com/tillstee/?hl=en" — cannot tell the performer from the character
-    held "Anna María - https://www.instagram.com/onlyannamaria/?hl=en" — cannot tell the performer from the character
-    held "Johnny Chiodini - https://www.instagram.com/sheetbike/?hl=en" — cannot tell the performer from the character
-
-  would import 4 credit(s):
-
-    player        Tom Syms  as Randall Hearse
-    player        Laurie Blake  as Eldritch Presley
-    player        Blair Shepperd  as Dr. Cepha Lapod
-    player        Sullivan Brown  as Valerie Drizzle
-
-4 file(s) written.
-
-
-> actual-play-db@0.1.0 collect
-> tsx scripts/collect.ts --youtube --playlist PLLGm-axvlfhE --show adventures-in-warhammer --season 1 --apply
-
-
-11 video(s) in playlist PLLGm-axvlfhE.
-9/11 descriptions carried a cast line.
-
-  would import 4 credit(s):
-
-    player        Hamilton  as Narrator
-    player        Chloe Elliott
-    player        Daniel Matthews
-    player        Will Byford
-
-4 file(s) written.
 ```
 
 </details>
@@ -2127,7 +2160,7 @@ Undeniably Good Time  (2,050 subs) — 3 series
 
 
 Person-first sweep: 173 of 173 people with a reference handle.
-840 of 1013 people carry neither a Wikipedia link nor a QID — unreachable by this pass, and the reason it is not the whole answer.
+848 of 1021 people carry neither a Wikipedia link nor a QID — unreachable by this pass, and the reason it is not the whole answer.
 
 
 erica-lindbeck  https://en.wikipedia.org/wiki/Erica_Lindbeck
@@ -2179,21 +2212,36 @@ erica-lindbeck  https://en.wikipedia.org/wiki/Erica_Lindbeck
   ? Silver — NO SHOW RECORD
       role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
       "fictional character from the video game Deadlock"
-  ? Lindverne Sunbringer — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "character in Zenless Zone Zero"
-  ? Eldreda Sunbringer — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "character in Zenless Zone Zero"
-  ? Dracaene Sunbringer — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-      "character in Zenless Zone Zero"
   ? Meredith Stout — NO SHOW RECORD
       role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
       "character in the video game Cyberpunk 2077"
   ? Misty Olszewski — NO SHOW RECORD
       role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
       "character in the video game Cyberpunk 2077"
+  ? Fate/stay night: Unlimited Blade Works — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "English dubbing of the Fate/stay night: Unlimited Blade Works anime television series"
+  ? Anohana — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "English dubbing of the Anohana anime television series"
+  ? Granblue Fantasy The Animation — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "English dubbing of the Granblue Fantasy The Animation anime television series"
+  ? Fate/Apocrypha — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "English dubbing of the Fate/Apocrypha anime television series"
+  ? Kanae Kotonami — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "character in the manga and anime Skip Beat!"
+  ? Demon Slayer: Kimetsu no Yaiba — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "English dubbing of the Demon Slayer: Kimetsu no Yaiba anime television series"
+  ? Your Lie in April — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "English dubbing of the Your Lie in April anime television series"
+  ? Boruto: Naruto Next Generations — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "English dubbing of the Boruto: Naruto Next Generations anime television series"
 
 erik-mona  https://en.wikipedia.org/wiki/Erik_Mona
   ? Ennies — NO SHOW RECORD
@@ -2208,7 +2256,7 @@ erik-mona  https://en.wikipedia.org/wiki/Erik_Mona
 
 erika-ishii  https://en.wikipedia.org/wiki/Erika_Ishii
   ? Best Performance — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      role unknown  [unclear: no actual-play signal in categories or lead]
   ? {{nom}} — NO SHOW RECORD
       role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
   ? Sprint Vector (2018) — NO SHOW RECORD
@@ -2232,25 +2280,7 @@ erika-ishii  https://en.wikipedia.org/wiki/Erika_Ishii
   ? The Calyx (2020) — NO SHOW RECORD
       role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
   ? Dimension 20: The Seven (2021) — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-  ? The Auction with Becca Scott — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-  ? Dimension 20: Coffin Run — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-  + NY by Night — have show "ny-by-night", no credit
-      role unknown  [actual-play: category "Actual play web series"]
-  ? Dirty Laundry — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-  ? Dimension 20: Burrow's End — NO SHOW RECORD
-      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
-
-erin-yvette  https://en.wikipedia.org/wiki/Erin_Yvette
-  ? Level Up Norge{{unreliable source?|date=August 2025}} (2017) — NO SHOW RECORD
-      Alex as Alex  [unclear: no Wikipedia article for this work — nothing to classify it by]
-  ? 2018 — NO SHOW RECORD
-[… 4247 line(s) omitted here; the run's artifact has the whole log …]
-      Jason Conroy as Jason Conroy  [unclear: no Wikipedia article for this work — nothing to classify it by]
-  ? Moriarty: The Silent Order, Book 2 (2023) — NO SHOW RECORD
+[… 4527 line(s) omitted here; the run's artifact has the whole log …]
       Audible Original{{cite web|url=https://www.audible.com/pd/Moriarty-The-Silent-Order-Audiobook/B0CGKH3F5R as Audible Original{{cite web|url=https://www.audible.com/pd/Moriarty-The-Silent-Order-Audiobook/B0CGKH3F5R  [unclear: no Wikipedia article for this work — nothing to classify it by]
   ? Lost, season 4 — NO SHOW RECORD
       role unknown  [unclear: no actual-play signal in categories or lead]
@@ -2313,6 +2343,9 @@ eden-riegel  https://en.wikipedia.org/wiki/Eden_Riegel
   ? Nah — NO SHOW RECORD
       role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
       "fictional character from Fire Emblem Awakening"
+  ? Vindicta — NO SHOW RECORD
+      role unknown  [unclear: no Wikipedia article for this work — nothing to classify it by]
+      "fictional character from the video game Deadlock"
 
 elyse-willems  https://en.wikipedia.org/wiki/Elyse_Willems
   ? Mandatory Update (2014–2015) — NO SHOW RECORD
@@ -2385,7 +2418,7 @@ emily-axford  https://en.wikipedia.org/wiki/Emily_Axford
   ? Babson — NO SHOW RECORD
       Episode: "Lookout, Here We Come!" as Episode: "Lookout, Here We Come!"  [unclear: no Wikipedia article for this work — nothing to classify it by]
 
-0 show(s) with no record, 2 missing credit(s) on shows we have, 1543 unclear, 6441 excluded as not actual play.
+0 show(s) with no record, 2 missing credit(s) on shows we have, 1637 unclear, 6544 excluded as not actual play.
 
 0 credit(s) added, 0 existing credit(s) gained Wikipedia as a second source.
 0 skipped — no show record here; 50 skipped — the source states no role; 35 skipped — season unstated or role conflicts with what we hold.
