@@ -1,0 +1,28 @@
+id: seattle-by-night
+title: Seattle by Night
+channels:
+  - world-of-darkness
+  - pennyarcadetv
+format: video
+status: unknown
+description: "Vampire: The Masquerade actual play storytold by Jason Carl and
+  produced with Penny Arcade, about a Camarilla coterie sent to Tacoma after a
+  failed mission in Montreal. Season 1 is on Penny Arcade's channel; season 2 is
+  on both channels."
+links:
+  website: https://www.youtube.com/playlist?list=PLjZRIC6PMEFkvR50aEiDbH9aHtzhP9Ktn
+seasons:
+  - ordinal: 1
+    game: vampire-the-masquerade-v5
+    started: "2019-11-22"
+    ended: "2020-01-10"
+    episode_count: 8
+    links:
+      website: https://www.youtube.com/watch?v=f2smsDmVfco&list=PLjZRIC6PMEFkvR50aEiDbH9aHtzhP9Ktn
+  - ordinal: 2
+    game: vampire-the-masquerade-v5
+    started: "2023-10-31"
+    ended: "2023-12-19"
+    episode_count: 8
+    links:
+      website: https://www.youtube.com/playlist?list=PL4qzoETfmhLZq_vi-8hY6msOl0Xw3Di3A

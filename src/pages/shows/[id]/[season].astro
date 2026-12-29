@@ -4,6 +4,7 @@ import { getDb } from '../../../lib/db';
 import { seasonGameIds } from '../../../lib/schema';
 import EntityActions from '../../../components/EntityActions.astro';
 import WatchLinks from '../../../components/WatchLinks.astro';
+import { describedLinks, seasonLinks as linksForSeason } from '../../../lib/links';
 
 export async function getStaticPaths() {
   const db = await getDb();
@@ -36,6 +37,11 @@ const { show, season, games, channels, cast } = Astro.props;
  * link goes straight to this season.
  */
 const seasonLinks = season.links && Object.values(season.links).some(Boolean) ? season.links : undefined;
+const watch = linksForSeason(show.links, season.links);
+// With nothing to play at either level, the show's wiki or home page is still
+// better than nothing.
+const pageLinks = watch.links.length > 0 ? watch.links : describedLinks(show.links);
+const coversWholeShow = watch.wholeShow || watch.links.length === 0;
 const base = import.meta.env.BASE_URL;
 
 const ROLE_ORDER = ['GM/DM', 'guest GM', 'player', 'guest player', 'host', 'producer', 'editor', 'composer', 'writer'];
@@ -99,10 +105,10 @@ const jsonLd = {
   </p>
 
       <WatchLinks
-        links={seasonLinks ?? show.links}
+        links={pageLinks}
         emptyNote="No link recorded for this season — a correction with one would be welcome."
       />
-      {!seasonLinks && (
+      {coversWholeShow && pageLinks.length > 0 && show.seasons.length > 1 && (
         <p class="billing">
           That link covers the whole of {show.title}, not this season on its own.
         </p>

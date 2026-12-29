@@ -1,0 +1,17 @@
+id: vein-pursuit
+title: Vein Pursuit
+channels:
+  - world-of-darkness
+format: video
+status: completed
+description: "Vampire: The Masquerade chronicle set before the events of
+  Bloodlines 2, about a band of Kindred escorting a courier of the Anarch Free
+  State north through the West Coast backcountry. Storytold by Karim Muammar."
+links:
+  website: https://www.youtube.com/playlist?list=PL4qzoETfmhLY_ZkhI0CBYBNmVuRd66x1d
+seasons:
+  - ordinal: 1
+    game: vampire-the-masquerade-v5
+    started: "2020-01-31"
+    ended: "2020-03-19"
+    episode_count: 8

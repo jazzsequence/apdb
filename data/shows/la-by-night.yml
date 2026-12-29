@@ -13,6 +13,9 @@ seasons:
   - ordinal: 1
     game: vampire-the-masquerade-v5
     episode_count: 41
+    description: Broadcast seasons 1 to 3, in one playlist on Geek & Sundry's channel.
+    links:
+      website: https://www.youtube.com/playlist?list=PL7atuZxmT957CplbNHCN5JAGp9SoZhyUH
   - ordinal: 4
     title: Season 4
     game: vampire-the-masquerade-v5

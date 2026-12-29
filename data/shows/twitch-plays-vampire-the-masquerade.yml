@@ -1,0 +1,16 @@
+id: twitch-plays-vampire-the-masquerade
+title: "Twitch Plays Vampire: The Masquerade"
+channels:
+  - world-of-darkness
+format: video
+status: completed
+description: "Vampire: The Masquerade played live with Twitch chat making the
+  choices, from character creation to the finale. Titled Blood on the Wind on its
+  episode art."
+links:
+  website: https://www.youtube.com/playlist?list=PL4qzoETfmhLa4j1wSAs45CcBAFMv_h0rA
+seasons:
+  - ordinal: 1
+    game: vampire-the-masquerade-v5
+    started: "2024-10"
+    episode_count: 4

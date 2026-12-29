@@ -1,0 +1,15 @@
+id: la-by-night-meets-winters-teeth
+title: LA by Night meets Winter's Teeth
+channels:
+  - world-of-darkness
+format: video
+status: completed
+description: "Vampire: The Masquerade one-shot in two parts, tied to both the
+  L.A. by Night chronicle and Vault Comics' Winter's Teeth series."
+links:
+  website: https://www.youtube.com/playlist?list=PL4qzoETfmhLa4ue5DkFptu8CTCs-PEep4
+seasons:
+  - ordinal: 1
+    game: vampire-the-masquerade-v5
+    started: "2021-01-13"
+    episode_count: 2

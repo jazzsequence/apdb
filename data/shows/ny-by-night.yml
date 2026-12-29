@@ -9,11 +9,16 @@ description: Vampire, The Masquerade V5 chronicle set in New York and storytold 
   aired between July and November 2022. The season each cast member appeared in is
   not yet recorded — the sources read name the series cast, not the split.
 links:
+  website: https://www.youtube.com/playlist?list=PL4qzoETfmhLZDmpmGP_rs4bgstBFZmlzN
   wikipedia: https://en.wikipedia.org/wiki/NY_by_Night
 seasons:
   - ordinal: 1
     game: vampire-the-masquerade-v5
     started: "2022-07-01"
+    links:
+      website: https://www.youtube.com/watch?v=u2mmB1_urxc&list=PL4qzoETfmhLZDmpmGP_rs4bgstBFZmlzN
   - ordinal: 2
     game: vampire-the-masquerade-v5
     ended: "2022-11-18"
+    links:
+      website: https://www.youtube.com/watch?v=ZLb5C8ncGeE&list=PL4qzoETfmhLZDmpmGP_rs4bgstBFZmlzN
