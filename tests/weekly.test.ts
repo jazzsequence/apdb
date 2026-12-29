@@ -46,6 +46,33 @@ test('a failed Archive search imports nothing and fails the step', () =>
     assert.match(run.stderr, /no shows were imported/);
   }));
 
+test('the YouTube sweep leaves a mixed channel to a person', () =>
+  temp((dir) => {
+    const stub = join(dir, 'youtube.mjs');
+    writeFileSync(
+      stub,
+      `const channels = { UCaTMQOWurimwIo8lwufEQRA: 'Free League Publishing', UCother: 'Some Table' };
+      globalThis.fetch = async (input) => {
+        const url = new URL(String(input));
+        const ids = Object.entries(channels);
+        const items = url.pathname.endsWith('/search')
+          ? ids.map(([channelId, channelTitle]) => ({ snippet: { channelId, channelTitle } }))
+          : url.pathname.endsWith('/channels')
+            ? ids.map(([id, title]) => ({ id, snippet: { title }, statistics: { subscriberCount: '50000' } }))
+            : [{ id: 'PL1', snippet: { title: 'Vaesen Roleplaying' }, contentDetails: { itemCount: 42 } }];
+        return Response.json({ items });
+      };
+      `,
+    );
+    const run = spawnSync(tsx, ['--import', stub, 'scripts/sweep-youtube.ts', '--dry-run'], {
+      encoding: 'utf8',
+      env: { ...process.env, YOUTUBE_API_KEY: 'test' },
+    });
+    assert.equal(run.status, 0, run.stdout + run.stderr);
+    assert.match(run.stdout, /Some Table .* 1 series/);
+    assert.doesNotMatch(run.stdout, /Free League/);
+  }));
+
 test('the report does not call discarded candidates filed', () =>
   temp((dir) => {
     const candidate = { title: 'Some Show', verdict: 'actual-play', reasons: ['r'], status: 'missing-credit', show: 's', applied: true };
