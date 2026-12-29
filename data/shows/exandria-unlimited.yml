@@ -18,6 +18,8 @@ seasons:
     started: 2021-06
     ended: 2021-08
     episode_count: 8
+    links:
+      website: https://www.youtube.com/playlist?list=PL1tiwbzkOjQzSnYHVT8X4pyMIbSX3i4gz
   - ordinal: 2
     title: "Exandria Unlimited: Kymal"
     game: dnd-5e
@@ -59,7 +61,7 @@ seasons:
     title: Exandria Unlimited Prime
     game: dnd-5e
     links:
-      website: https://www.youtube.com/playlist?list=PL1tiwbzkOjQz9kKDaPRPrX2E7RPTaxEZd
+      website: https://www.youtube.com/playlist?list=PL1tiwbzkOjQzSnYHVT8X4pyMIbSX3i4gz
   - ordinal: 5
     title: "Exandria Unlimited: Divergence"
     game: dnd-5e
@@ -81,6 +83,8 @@ seasons:
     game: dnd-5e
     started: 2024-07
     episode_count: 3
+    links:
+      website: https://www.youtube.com/watch?v=wQWZV_LzT4k&list=PL1tiwbzkOjQydg3QOkBLG9OYqWJ0dwlxF
     image:
       url: https://critrole.com/wp-content/uploads/2024/08/C3_thumbnail_E99-1024x576.jpg
       licence: fair use

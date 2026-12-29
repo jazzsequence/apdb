@@ -7,22 +7,33 @@ status: ongoing
 description: Darrington Press horror-investigation series set in the Fairelands.
 links:
   website: https://critrole.com
+  youtube: https://www.youtube.com/playlist?list=PL1tiwbzkOjQwrPBNkPgQEQtNVDvJwrqTm
 seasons:
   - ordinal: 1
     title: Circle of the Vassal and the Veil
     game: illuminated-worlds
+    links:
+      website: https://www.youtube.com/watch?v=V5uaLTXnGP0&list=PL1tiwbzkOjQwrPBNkPgQEQtNVDvJwrqTm
   - ordinal: 2
     title: Circle of Needle and Thread
     game: illuminated-worlds
+    links:
+      website: https://www.youtube.com/watch?v=lx2XboDog04&list=PL1tiwbzkOjQwrPBNkPgQEQtNVDvJwrqTm
   - ordinal: 3
     title: Circle of Tide and Bone
     game: illuminated-worlds
+    links:
+      website: https://www.youtube.com/watch?v=lHwiIb-PHBM&list=PL1tiwbzkOjQwrPBNkPgQEQtNVDvJwrqTm
   - ordinal: 4
     title: Circle of the Crimson Mirror
     game: illuminated-worlds
+    links:
+      website: https://www.youtube.com/watch?v=YxxQgGmDR-g&list=PL1tiwbzkOjQwrPBNkPgQEQtNVDvJwrqTm
   - ordinal: 5
     title: Circle of the Silver Screen
     game: illuminated-worlds
+    links:
+      website: https://www.youtube.com/watch?v=9lMJ4uQSS0I&list=PL1tiwbzkOjQwrPBNkPgQEQtNVDvJwrqTm
 image:
   url: https://static.wikia.nocookie.net/criticalrole/images/a/ad/Candela_Obscura.jpg/revision/latest/scale-to-width-down/400?cb=20230510133145
   licence: fair use
