@@ -26,13 +26,3 @@ credits:
           Shot".
     note: The Faint Divinities credit their cast by first name only.
     alias: default
-  - show: daggerheart-open-beta
-    season: 1
-    role: GM/DM
-    sources:
-      - tier: official
-        url: https://www.youtube.com/@TheFaintDivinities
-        note: "Cast stated in the show's own description for \"DAGGERHEART NEWS: 2 Weeks
-          Until LAUNCH | GM Talks\"."
-    note: Creator of The Faint Divinities.
-    alias: default

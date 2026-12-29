@@ -241,15 +241,6 @@ credits:
         note: Side Quest Side Sesh cast, via the glasscannonnetwork.fandom.com infobox.
           CC-BY-SA.
         tier: community
-  - show: glass-cannon-podcast
-    season: 2
-    role: GM/DM
-    alias: default
-    sources:
-      - url: https://glasscannonnetwork.fandom.com/wiki/Cannon_Fodder
-        note: Cannon Fodder cast, via the glasscannonnetwork.fandom.com infobox.
-          CC-BY-SA.
-        tier: community
   - show: cyberpunk-red
     season: 1
     role: GM/DM
@@ -257,15 +248,6 @@ credits:
     sources:
       - url: https://glasscannonnetwork.fandom.com/wiki/Cyberpunk_Red
         note: Cyberpunk Red cast, via the glasscannonnetwork.fandom.com infobox.
-          CC-BY-SA.
-        tier: community
-  - show: powerhouse-tate
-    season: 1
-    role: GM/DM
-    alias: default
-    sources:
-      - url: https://glasscannonnetwork.fandom.com/wiki/Powerhouse_%26_Tate
-        note: Powerhouse & Tate cast, via the glasscannonnetwork.fandom.com infobox.
           CC-BY-SA.
         tier: community
   - show: new-game-who-dis

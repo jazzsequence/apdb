@@ -51,12 +51,6 @@ credits:
     alias: default
     sources:
       - *a1
-  - show: the-chaos-hours
-    season: 1
-    role: GM/DM
-    alias: default
-    sources:
-      - *a1
   - show: top-hats-tombstones
     season: 1
     role: GM/DM
