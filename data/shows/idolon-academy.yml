@@ -6,6 +6,7 @@ format: podcast
 status: unknown
 links:
   website: https://happyjacks.org/idolonacademy/
+  youtube: https://www.youtube.com/playlist?list=PLw5f8WuA_WLjhUAON_UktnnYcIk7kWDL3
 seasons:
   - ordinal: 1
     game: masks

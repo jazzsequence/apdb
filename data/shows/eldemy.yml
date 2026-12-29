@@ -7,6 +7,7 @@ status: unknown
 description: "System per source: Dungeons and Dragons 5th Edition."
 links:
   website: https://happyjacks.org/eldemy/
+  podcast: https://happyjacks.org/eldemy01-happy-jacks-rpg-actual-play-eldemy-01/
 seasons:
   - ordinal: 1
     game: dnd-5e

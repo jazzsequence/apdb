@@ -7,6 +7,7 @@ status: unknown
 description: "System per source: Fantasy Flight Games' Legend of the Five Rings Beta."
 links:
   website: https://happyjacks.org/dissension/
+  youtube: https://www.youtube.com/playlist?list=PLw5f8WuA_WLjVM0ReZDsB_Girn8BWMLRl
 seasons:
   - ordinal: 1
     game: legend-of-the-five-rings-beta

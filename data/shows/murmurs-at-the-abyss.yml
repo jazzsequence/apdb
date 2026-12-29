@@ -6,6 +6,7 @@ format: podcast
 status: unknown
 links:
   website: https://happyjacks.org/murmursattheabyss/
+  youtube: https://www.youtube.com/playlist?list=PLw5f8WuA_WLgTaS_Cln8ASfDuAJ4gZm9z
 seasons:
   - ordinal: 1
     game: call-of-cthulhu
