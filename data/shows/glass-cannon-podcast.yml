@@ -7,9 +7,15 @@ status: unknown
 links:
   website: https://glasscannonnetwork.fandom.com/wiki/Glass_Cannon_Podcast
   podcast: https://podcasts.apple.com/us/podcast/the-glass-cannon-podcast/id1007021910
+description: "System per source: Pathfinder 1st Edition for campaign 1, 2nd
+  Edition for campaign 2 and Shadowdark for campaign 3, per the show's page on
+  the network's wiki."
 seasons:
   - ordinal: 1
-    game: pathfinder-2e
+    game:
+      - pathfinder-1e
+      - pathfinder-2e
+      - shadowdark
   - ordinal: 2
     title: Cannon Fodder
     game: pathfinder-2e
@@ -22,7 +28,9 @@ seasons:
       website: https://www.youtube.com/playlist?list=PLz3Be--ot61Nn2fnVPpWT5EY7R_FvWb2F
   - ordinal: 4
     title: Glass Cannon Live! - Strange Aeons
-    game: pathfinder-2e
+    game:
+      - pathfinder-1e
+      - pathfinder-2e
     links:
       website: https://www.youtube.com/playlist?list=PLz3Be--ot61NuA-PaoFDt-GlKOSbxQIfq
   - ordinal: 5
@@ -32,10 +40,10 @@ seasons:
       website: https://www.youtube.com/playlist?list=PLz3Be--ot61P5Nrxoua7baH83gm05T31m
   - ordinal: 6
     title: Glass Cannon Podcast - Giantslayer
-    game: pathfinder-2e
+    game: pathfinder-1e
   - ordinal: 7
     title: Glass Cannon Podcast - Shadowdark
-    game: pathfinder-2e
+    game: shadowdark
     links:
       website: https://www.youtube.com/playlist?list=PLz3Be--ot61M3_-ZvobsS01NTqj6LIpPu
   - ordinal: 8
@@ -45,6 +53,8 @@ seasons:
       website: https://www.youtube.com/playlist?list=PLz3Be--ot61Mdh-8CH_gzepaFsUh-siXX
   - ordinal: 9
     title: Side Quest Side Sesh
-    game: pathfinder-2e
+    game:
+      - pathfinder-1e
+      - pathfinder-2e
     links:
       website: https://www.youtube.com/playlist?list=PLz3Be--ot61NS2oV1PkL_WI3NDkKL4DXf

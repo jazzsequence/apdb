@@ -7,6 +7,8 @@ status: unknown
 links:
   website: https://glasscannonnetwork.fandom.com/wiki/Blood_%26_Blades
   youtube: https://www.youtube.com/playlist?list=PLCXy5RnfhYuojT6JldTKEZHSQTXe3WwFx
+description: "System per source: Blades in the Dark, per the show's page on the
+  network's wiki."
 seasons:
   - ordinal: 1
-    game: pathfinder-2e
+    game: blades-in-the-dark

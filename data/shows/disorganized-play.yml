@@ -7,9 +7,11 @@ status: unknown
 links:
   website: https://glasscannonnetwork.fandom.com/wiki/Disorganized_Play
   youtube: https://www.youtube.com/playlist?list=PLz3Be--ot61Mi_1vlMa7AgfhTxZzBDMVz
+description: "System per source: Pathfinder 1st Edition, per the show's page on
+  the network's wiki."
 seasons:
   - ordinal: 1
-    game: pathfinder-2e
+    game: pathfinder-1e
 image:
   url: https://static.wikia.nocookie.net/the-glass-cannon-network/images/6/65/DPLogo.png/revision/latest?cb=20230909030230
   licence: fair use

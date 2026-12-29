@@ -7,33 +7,35 @@ status: unknown
 links:
   website: https://glasscannonnetwork.fandom.com/wiki/Get_In_The_Trunk
   podcast: https://shows.acast.com/getinthetrunk
+description: "System per source: Delta Green, per the show's page on the
+  network's wiki."
 seasons:
   - ordinal: 1
-    game: pathfinder-2e
+    game: delta-green
   - ordinal: 2
     title: "Get In The Trunk: Season 2"
-    game: pathfinder-2e
+    game: delta-green
   - ordinal: 3
     title: "Get In The Trunk: Season 3"
-    game: pathfinder-2e
+    game: delta-green
   - ordinal: 4
     title: "Get In The Trunk: Season 4"
-    game: pathfinder-2e
+    game: delta-green
     links:
       website: https://www.youtube.com/playlist?list=PLz3Be--ot61MziBtEnjmF7nFjXR166e_6
   - ordinal: 5
     title: "Get In The Trunk: Season 5"
-    game: pathfinder-2e
+    game: delta-green
     links:
       website: https://www.youtube.com/playlist?list=PLz3Be--ot61MziBtEnjmF7nFjXR166e_6
   - ordinal: 6
     title: "Get In The Trunk: Season 6"
-    game: pathfinder-2e
+    game: delta-green
     links:
       website: https://www.youtube.com/playlist?list=PLz3Be--ot61MziBtEnjmF7nFjXR166e_6
   - ordinal: 7
     title: "Get In The Trunk: Season 7"
-    game: pathfinder-2e
+    game: delta-green
 image:
   url: https://static.wikia.nocookie.net/the-glass-cannon-network/images/8/8d/GetInTheTrunk.png/revision/latest/scale-to-width-down/400?cb=20210302002253
   licence: fair use

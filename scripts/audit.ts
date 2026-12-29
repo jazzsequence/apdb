@@ -51,6 +51,13 @@ const ALLOWLIST: Allowed[] = [
       "wiki lists them as separate people and no source ties them together; both " +
       'records carry a cross-referencing note saying so.',
   },
+  {
+    what: 'description names a different system',
+    key: 'into-the-darkness|delta-green',
+    reason:
+      'The description says the group has also tried Delta Green, but names Call of ' +
+      'Cthulhu as its primary system, which is what the season records.',
+  },
 ];
 const allowlistUsed = new Set<string>();
 function isAllowed(what: string, key: string): boolean {
@@ -461,6 +468,7 @@ for (const show of db.shows) {
     // `chronicles-of-darkness-hunter` is Chronicles of Darkness.
     if ([...recorded].some((id) => id.startsWith(game.id) || game.id.startsWith(id))) continue;
     if (!new RegExp(`\\b${game.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(show.description)) continue;
+    if (isAllowed('description names a different system', `${show.id}|${game.id}`)) continue;
     findings.push({
       severity: 'high',
       what: 'description names a different system',

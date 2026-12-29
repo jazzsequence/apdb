@@ -7,9 +7,26 @@ status: unknown
 links:
   website: https://glasscannonnetwork.fandom.com/wiki/Friends_of_the_Pod
   youtube: https://www.youtube.com/playlist?list=PLz3Be--ot61NTV08JVVy_I9tVIubYQKKY
+description: "System per source: one-off games in different systems, per the
+  show's page on the network's wiki and its episode titles."
 seasons:
   - ordinal: 1
-    game: pathfinder-2e
+    game:
+      - call-of-cthulhu
+      - pathfinder-2e
+      - runequest
+      - vast-grimm
+      - assassins-creed-rpg
+      - gloomhaven-rpg
+      - marvel-multiverse
+      - the-laundry
+      - blade-runner-rpg
+      - ember
+      - broken-weave
+      - dnd-5e
+      - age-of-vikings
+      - 7th-sea-3e
+      - time-without-tide
 image:
   url: https://static.wikia.nocookie.net/the-glass-cannon-network/images/4/48/FriendsOfThePod.png/revision/latest/scale-to-width-down/400?cb=20230531132229
   licence: fair use

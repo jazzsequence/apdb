@@ -7,9 +7,11 @@ status: unknown
 links:
   website: https://glasscannonnetwork.fandom.com/wiki/Delta_Green
   podcast: https://shows.acast.com/getinthetrunk
+description: "System per source: Delta Green: The Role-Playing Game, per the
+  show's page on the network's wiki."
 seasons:
   - ordinal: 1
-    game: pathfinder-2e
+    game: delta-green
 image:
   url: https://static.wikia.nocookie.net/the-glass-cannon-network/images/a/ab/Delta_Green.jpg/revision/latest/scale-to-width-down/400?cb=20201027005026
   licence: fair use
