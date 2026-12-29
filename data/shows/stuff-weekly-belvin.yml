@@ -1,0 +1,80 @@
+id: stuff-weekly-belvin
+title: "Stuff Weekly!: Belvin"
+channels:
+  - ynin
+format: podcast
+status: completed
+description: The Dungeons & Dragons campaign that the comedy podcast Stuff Weekly!
+  ran between its regular episodes, in six arcs over 29 episodes. The hosts play
+  the unlikely defenders, later the Knights, of Belvin. The uploads say only
+  "Dungeons & Dragons"; no source names the edition, so 5th is assumed.
+# Filed by an AI agent from the Internet Archive item pages, one per episode.
+#
+# The podcast is not the show here: Stuff Weekly! ran 601 episodes, nearly all
+# of them general comedy. The campaign has no title of its own in the sources.
+# "Belvin" is what the podcast calls it in the recap titles ("Belvin Recap Arc 3")
+# and in its last episode, "All About Belvin".
+#
+# Not counted: the clip-show recaps (592-594) and the closing discussion (601),
+# where nobody plays, and the podcast's games in other systems.
+#
+# The first four arcs are dated by the year of upload. The feed's release dates
+# for the last two are from Podcast Republic; the uploads came weeks earlier.
+#
+# No credits: the item pages name characters (Markus, Enyara, Cuffs, Natasha)
+# but not who played them, and the hosts only by first name.
+links:
+  # Exactly the 29 episodes, oldest first.
+  website: https://archive.org/search?query=creator%3A%22ynin%22+AND+%28%22death+spire%22+OR+%22vanishing+village%22+OR+%22unity+conference%22+OR+colosseum+OR+%22night+dwelling%22+OR+%22world+blood+war%22%29&sort=publicdate
+  podcast: https://podcasts.apple.com/us/podcast/stuff-weekly/id368877668
+seasons:
+  - ordinal: 1
+    title: Ric Handl's Death Spire
+    game: dnd-5e
+    started: '2020'
+    episode_count: 3
+    description: Stuff Weekly! episodes 475 to 477.
+    links:
+      website: https://archive.org/details/episode-475-ric-handls-death-spire-pt.-1
+  - ordinal: 2
+    title: The Vanishing Village
+    game: dnd-5e
+    started: '2021'
+    episode_count: 4
+    description: Stuff Weekly! episodes 504 to 507.
+    links:
+      website: https://archive.org/details/episode-504-the-vanishing-village-part-1
+  - ordinal: 3
+    title: The Unity Conference
+    game: dnd-5e
+    started: '2021'
+    episode_count: 4
+    description: Stuff Weekly! episodes 527 to 530.
+    links:
+      website: https://archive.org/details/episode-527-the-unity-conference-part-1
+  - ordinal: 4
+    title: The Blood-Thirst Colosseum
+    game: dnd-5e
+    started: '2022'
+    episode_count: 5
+    description: Stuff Weekly! episodes 548 to 552.
+    links:
+      website: https://archive.org/details/episode-548-the-bloodthirst-colosseum-part-1
+  - ordinal: 5
+    title: The Night Dwelling
+    game: dnd-5e
+    started: '2022-11-29'
+    ended: '2023-01-10'
+    episode_count: 7
+    description: Stuff Weekly! episodes 570 to 576.
+    links:
+      website: https://archive.org/details/episode-570-the-night-dwelling-part-1
+  - ordinal: 6
+    title: World Blood War
+    game: dnd-5e
+    started: '2025-10-28'
+    ended: '2025-12-02'
+    episode_count: 6
+    description: Stuff Weekly! episodes 595 to 600.
+    links:
+      website: https://archive.org/details/episode-595-world-blood-war-part-1
