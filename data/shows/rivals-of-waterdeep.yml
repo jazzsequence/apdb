@@ -10,6 +10,8 @@ description: "System per source: D&D 5th Edition. Official D&D Twitch/YouTube
   Coast produced in-house."
 links:
   website: https://en.wikipedia.org/wiki/Rivals_of_Waterdeep
+  youtube: https://www.youtube.com/playlist?list=PLfS8QgUdeGYr7gUFsqYKdzo5hGLwBxRY5
+  podcast: https://podcasts.apple.com/us/podcast/rivals-of-waterdeep/id1434502128
 seasons:
   - ordinal: 1
     game: dnd-5e

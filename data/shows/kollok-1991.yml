@@ -7,9 +7,13 @@ status: completed
 description: Interactive science-fiction horror live play set in the town of Kollok,
   Washington, created and run by Zac Lim Eubank. Two seasons on Hyper RPG's Twitch
   channel; the show was later revived on FearHQ as a separate production.
+links:
+  youtube: https://www.youtube.com/playlist?list=PLHKocVDXoWBv-W7qjSmkQnvk6et6wqeJ2
 seasons:
   - ordinal: 1
     game: kids-on-bikes
+    links:
+      website: https://www.youtube.com/playlist?list=PLHKocVDXoWBupaTtd77D_cxcrAFmSQcF2
   - ordinal: 2
     title: "KOllOK 1991: Bleach"
     game: kids-on-bikes

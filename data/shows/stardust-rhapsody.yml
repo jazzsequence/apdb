@@ -19,6 +19,8 @@ seasons:
   - ordinal: 2
     title: Stardust Rhapsody Prelude
     game: dnd-5e
+    links:
+      website: https://www.youtube.com/watch?v=iEG_nf2sMN0
   - ordinal: 3
     title: 'Stardust Rhapsody: Anthem'
     game: dnd-5e

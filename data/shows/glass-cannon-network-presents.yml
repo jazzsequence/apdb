@@ -20,6 +20,8 @@ seasons:
   - ordinal: 3
     title: Time For Chaos
     game: call-of-cthulhu
+    links:
+      website: https://www.youtube.com/playlist?list=PLz3Be--ot61OGIw0GaNAzDD7GA_81Tm39
 image:
   url: https://static.wikia.nocookie.net/the-glass-cannon-network/images/e/ed/GCNP.jpg/revision/latest/scale-to-width-down/400?cb=20220304151311
   licence: fair use

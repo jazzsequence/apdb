@@ -12,38 +12,58 @@ seasons:
     title: Aerois (Campaign)
     game: dnd-5e
     episode_count: 195
+    links:
+      website: https://www.youtube.com/playlist?list=PLHv5CBoZYv4X5NpzLQKKC6loNz2ZZYyyz
   - ordinal: 2
     title: Lightfall (Campaign)
     game: dnd-5e
     episode_count: 100
+    links:
+      website: https://www.youtube.com/playlist?list=PLHv5CBoZYv4VqKtO6RegWRXG0iAeIZSw3
   - ordinal: 3
     title: Uncharted Territory
     game: dnd-5e
+    links:
+      website: https://www.youtube.com/playlist?list=PLHv5CBoZYv4XQJsgNKthRxRoCOhID-8L7
   - ordinal: 4
     title: Dead Reckoning
     game: dnd-5e
+    links:
+      website: https://www.youtube.com/playlist?list=PLHv5CBoZYv4X1Y28QjMWxvpbwekl9Df44
   - ordinal: 5
     title: A Rogue's Gambit
     game: dnd-5e
+    links:
+      website: https://www.youtube.com/playlist?list=PLHv5CBoZYv4W_TCaq_Rb6LywMRIPZsPjN
   - ordinal: 6
     title: Lightfall's Descent
     game: dnd-5e
+    links:
+      website: https://www.youtube.com/playlist?list=PLHv5CBoZYv4UQVe3bX9_SmDF3QQAQmaZZ
   - ordinal: 7
     title: Curse of Strahd
     game: dnd-5e
+    links:
+      website: https://www.youtube.com/playlist?list=PLHv5CBoZYv4Xu9oFWXFizxBv8zsmlaOa3
   - ordinal: 10
     title: Tales of Xadia
     game: cortex
+    links:
+      website: https://www.youtube.com/playlist?list=PLHv5CBoZYv4V34hKRpsxhRIcK8Kr8j_51
   - ordinal: 11
     title: "Altheya: The Dragon Empire"
     game: dnd-5e
     episode_count: 117
+    links:
+      website: https://www.youtube.com/playlist?list=PLHv5CBoZYv4X7fASdpmA2sjgTWjeiCrw-
   - ordinal: 12
     title: Warhammer Fantasy Roleplay
     game: warhammer-frp
     started: 2023-02-15
     description: A "High Rollers Presents" mini-campaign trying a new system — the
       Enemy Within campaign, starting with Enemy in Shadows.
+    links:
+      website: https://www.youtube.com/playlist?list=PLHv5CBoZYv4V75RnvV335J6pXGJl2fhrm
 image:
   url: https://static.wikia.nocookie.net/high-rollers-dnd/images/d/d3/Aerois_Logo.png/revision/latest/scale-to-width-down/400?cb=20201207040906
   licence: fair use
