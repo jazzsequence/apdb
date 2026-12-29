@@ -6,6 +6,7 @@ format: hybrid
 status: unknown
 links:
   website: https://glasscannonnetwork.fandom.com/wiki/Glass_Cannon_Podcast
+  podcast: https://podcasts.apple.com/us/podcast/the-glass-cannon-podcast/id1007021910
 seasons:
   - ordinal: 1
     game: pathfinder-2e
@@ -22,15 +23,21 @@ seasons:
   - ordinal: 4
     title: Glass Cannon Live! - Strange Aeons
     game: pathfinder-2e
+    links:
+      website: https://www.youtube.com/playlist?list=PLz3Be--ot61NuA-PaoFDt-GlKOSbxQIfq
   - ordinal: 5
     title: Glass Cannon Podcast - Gatewalkers
     game: pathfinder-2e
+    links:
+      website: https://www.youtube.com/playlist?list=PLz3Be--ot61P5Nrxoua7baH83gm05T31m
   - ordinal: 6
     title: Glass Cannon Podcast - Giantslayer
     game: pathfinder-2e
   - ordinal: 7
     title: Glass Cannon Podcast - Shadowdark
     game: pathfinder-2e
+    links:
+      website: https://www.youtube.com/playlist?list=PLz3Be--ot61M3_-ZvobsS01NTqj6LIpPu
   - ordinal: 8
     title: Glass Cannon Radio
     game: pathfinder-2e

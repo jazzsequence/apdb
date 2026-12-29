@@ -9,13 +9,20 @@ description: "System per source: D&D 5th Edition. Comedy actual-play podcast.
 links:
   website: https://naddpod.com
   forum: https://notanotherdndpodcast.fandom.com
+  podcast: https://podcasts.apple.com/us/podcast/not-another-d-d-podcast/id1344003690
 seasons:
   - ordinal: 1
     title: "Campaign 1: Bahumia"
     game: dnd-5e
+    links:
+      website: https://podcasts.apple.com/us/podcast/naddpod-campaign-1/id1691372562
   - ordinal: 2
     title: "Campaign 2: Eldermourne"
     game: dnd-5e
+    links:
+      website: https://podcasts.apple.com/us/podcast/naddpod-campaign-2-eldermourne/id1691455567
   - ordinal: 3
     title: "Campaign 3: Bahumia"
     game: dnd-5e
+    links:
+      website: https://podcasts.apple.com/us/podcast/naddpod-campaign-3/id1691456352

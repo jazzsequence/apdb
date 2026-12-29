@@ -6,6 +6,7 @@ format: hybrid
 status: unknown
 links:
   website: https://glasscannonnetwork.fandom.com/wiki/Get_In_The_Trunk
+  podcast: https://shows.acast.com/getinthetrunk
 seasons:
   - ordinal: 1
     game: pathfinder-2e
@@ -18,12 +19,18 @@ seasons:
   - ordinal: 4
     title: "Get In The Trunk: Season 4"
     game: pathfinder-2e
+    links:
+      website: https://www.youtube.com/playlist?list=PLz3Be--ot61MziBtEnjmF7nFjXR166e_6
   - ordinal: 5
     title: "Get In The Trunk: Season 5"
     game: pathfinder-2e
+    links:
+      website: https://www.youtube.com/playlist?list=PLz3Be--ot61MziBtEnjmF7nFjXR166e_6
   - ordinal: 6
     title: "Get In The Trunk: Season 6"
     game: pathfinder-2e
+    links:
+      website: https://www.youtube.com/playlist?list=PLz3Be--ot61MziBtEnjmF7nFjXR166e_6
   - ordinal: 7
     title: "Get In The Trunk: Season 7"
     game: pathfinder-2e

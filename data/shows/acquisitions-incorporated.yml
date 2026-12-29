@@ -7,37 +7,58 @@ status: ongoing
 description: Penny Arcade's long-running official D&D actual play, DMed by Chris Perkins.
 links:
   website: https://www.acq-inc.com
+  podcast: https://podcasts.apple.com/us/podcast/acquisitions-incorporated/id1137789035
 seasons:
   - ordinal: 1
     title: "Acquisitions Incorporated: Season One"
     game: dnd-4e
+    links:
+      website: https://podcasts.apple.com/us/podcast/dungeon-delve-an-official-dungeons-dragons-podcast/id1115818419
   - ordinal: 2
     title: "Acquisitions Incorporated: Season Two"
     game: dnd-4e
+    links:
+      website: https://podcasts.apple.com/us/podcast/dungeon-delve-an-official-dungeons-dragons-podcast/id1115818419
   - ordinal: 3
     title: "Acquisitions Incorporated: Season Three"
     game: dnd-4e
+    links:
+      website: https://podcasts.apple.com/us/podcast/dungeon-delve-an-official-dungeons-dragons-podcast/id1115818419
   - ordinal: 4
     title: "Interlude: Dark Sun"
     game: dnd-4e
+    links:
+      website: https://podcasts.apple.com/us/podcast/dungeon-delve-an-official-dungeons-dragons-podcast/id1115818419
   - ordinal: 6
     title: "Acquisitions Incorporated: Season Four"
     game: dnd-4e
+    links:
+      website: https://www.youtube.com/watch?v=uqXqK3ZlqWI
   - ordinal: 7
     title: "Acquisitions Incorporated: Season Five"
     game: dnd-5e
+    links:
+      website: https://www.youtube.com/watch?v=dmTINEnGwnc
   - ordinal: 8
     title: "Acquisitions Incorporated: Season Six"
     game: dnd-5e
+    links:
+      website: https://www.youtube.com/watch?v=jGXctw8IuGA
   - ordinal: 9
     title: "Acquisitions Incorporated: Season Seven"
     game: dnd-5e
+    links:
+      website: https://www.youtube.com/watch?v=S8Ra1ecLhtI
   - ordinal: 10
     title: "Acquisitions Incorporated: Season Eight"
     game: dnd-5e
+    links:
+      website: https://www.youtube.com/watch?v=zFTmmZaD9GI
   - ordinal: 11
     title: "Acquisitions Incorporated: Season Nine"
     game: dnd-5e
+    links:
+      website: https://www.youtube.com/watch?v=S39NeK3Ho10
   - ordinal: 12
     title: "Acquisitions Incorporated: Season Ten"
     game: dnd-5e
