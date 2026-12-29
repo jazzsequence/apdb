@@ -1,0 +1,16 @@
+id: julia-knobloch
+canonical_name: Julia Knobloch
+sort_name: Knobloch, Julia
+aliases:
+  - id: default
+    name: Julia Knobloch
+    alias_type: legal
+credits:
+  - show: vaesen-summer-in-december
+    season: 1
+    role: player
+    alias: default
+    sources:
+      - tier: official
+        url: https://www.youtube.com/watch?v=k0URb7-ARhA
+        note: Cast list in the video's own description on Orkenspalter TV.

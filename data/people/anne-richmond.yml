@@ -34,6 +34,43 @@ credits:
         note: Tales From The Loop cast, via the glasscannonnetwork.fandom.com infobox.
           CC-BY-SA.
         tier: community
+  - show: the-lost-mountain-saga
+    season: 1
+    role: player
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/the-lost-mountain-saga/
+        note: 'Credits on the show''s own page for the season "The Lost Mountain Saga".'
+  - show: the-lost-mountain-saga
+    season: 2
+    role: player
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/the-other-sagas/
+        note: 'Credits on the show''s own page for the season "The Other Sagas".'
+  - show: the-lost-mountain-saga
+    season: 2
+    episode: "Blood Tide"
+    role: writer
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/the-other-sagas/
+        note: 'Credits on the show''s own page for the season "The Other Sagas".'
+  - show: the-lost-mountain-saga
+    season: 3
+    episode: "Ep 31: A Good Time"
+    role: guest player
+    alias: default
+    sources:
+      - tier: official
+        url: https://anchor.fm/s/6f4e0c2c/podcast/rss
+        note: 'Named in the episode title in the show''s own podcast feed: "A Good Time, featuring Anne Richmond".'
+      - tier: official
+        url: https://lostmountainsaga.com/man-of-river/
+        note: 'Credits on the show''s own page for the season "Man of River".'
 image:
   url: https://static.wikia.nocookie.net/the-glass-cannon-network/images/7/71/Anne_Richmond.jpg/revision/latest?cb=20201005002640
   licence: fair use

@@ -1,0 +1,17 @@
+id: charlie-creek
+canonical_name: Charlie Creek
+sort_name: Creek, Charlie
+aliases:
+  - id: default
+    name: Charlie Creek
+    alias_type: legal
+credits:
+  - show: alien-rpg-chariot-of-the-gods
+    season: 1
+    episode: "Episode 6: This was a terrible idea"
+    role: composer
+    alias: default
+    sources:
+      - tier: official
+        url: https://anchor.fm/s/6f4e0c2c/podcast/rss
+        note: 'Credited with the special soundtrack in the episode description in the show''s own podcast feed.'

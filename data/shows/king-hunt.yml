@@ -1,0 +1,26 @@
+id: king-hunt
+title: King Hunt
+channels:
+  - band-of-badgers
+format: video
+status: unknown
+description: A ten-episode Vaesen campaign from Band of Badgers.
+links:
+  youtube: https://www.youtube.com/playlist?list=PLDxjA_ajtRHrb2lP67_-LpCXXqwBaLzWJ
+seasons:
+  - ordinal: 1
+    game: vaesen
+    started: 2021-03-15
+    episode_count: 10
+    links:
+      youtube: https://www.youtube.com/playlist?list=PLDxjA_ajtRHrb2lP67_-LpCXXqwBaLzWJ
+image:
+  url: https://i.ytimg.com/vi/Wq6d40oFb1k/hqdefault.jpg
+  licence: fair use
+  attribution: "King Hunt series art, © its producers. Via YouTube."
+  source: https://www.youtube.com/playlist?list=PLDxjA_ajtRHrb2lP67_-LpCXXqwBaLzWJ
+  depicts: "Series art for King Hunt"
+  rationale: Low-resolution thumbnail used solely to identify the show in an index
+    of its credits. Non-commercial, does not substitute for the original, and
+    links back to the source. Removed on request by the rights holder — see
+    POLICY.md.

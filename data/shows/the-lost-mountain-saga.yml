@@ -1,0 +1,60 @@
+id: the-lost-mountain-saga
+title: The Lost Mountain Saga
+sort_title: Lost Mountain Saga, The
+channels:
+  - the-lost-mountain-saga
+format: hybrid
+status: ongoing
+description: A Nordic horror saga played in Vaesen and led by Ellinor DiLorenzo.
+  The fourth season, run by Sydney Amanuel, moves to Tales of the Old West.
+links:
+  website: https://lostmountainsaga.com/
+  youtube: https://www.youtube.com/@TheLostMountainSaga
+  podcast: https://podcasts.apple.com/us/podcast/the-lost-mountain-saga-man-of-river/id1533664070
+seasons:
+  - ordinal: 1
+    title: The Lost Mountain Saga
+    game: vaesen
+    started: 2020-09-28
+    episode_count: 21
+    links:
+      website: https://lostmountainsaga.com/the-lost-mountain-saga/
+      youtube: https://www.youtube.com/playlist?list=PLCEFrsNWv1PyvuRCusqlVoCmn4DnSv57d
+  - ordinal: 2
+    title: The Other Sagas
+    game: vaesen
+    started: 2022-05-04
+    episode_count: 18
+    links:
+      website: https://lostmountainsaga.com/the-other-sagas/
+      youtube: https://www.youtube.com/playlist?list=PLCEFrsNWv1PzZBGp1va-6Lw2fLPZ-vIBQ
+  - ordinal: 3
+    title: Man of River
+    game: vaesen
+    started: 2025-03-03
+    ended: 2026-03-30
+    episode_count: 46
+    description: Paused midway for Life Finds A Way, a five-episode Vaesen
+      interlude (September 15 to October 13, 2025) with players from Pretending
+      to Be People. The episode count does not include it.
+    links:
+      website: https://lostmountainsaga.com/man-of-river/
+      youtube: https://www.youtube.com/playlist?list=PLCEFrsNWv1PwFo2hHx2AYP_uibN5k8Qyc
+  - ordinal: 4
+    title: Blood Red Gulch
+    game: tales-of-the-old-west
+    started: 2026-10-05
+    episode_count: 13
+    links:
+      website: https://lostmountainsaga.com/blood-red-gulch/
+      podcast: https://podcasts.apple.com/us/podcast/the-lost-mountain-saga-man-of-river/id1533664070
+image:
+  url: https://i.ytimg.com/vi/Fv8EWbCwvXA/hqdefault.jpg
+  licence: fair use
+  attribution: "The Lost Mountain Saga series art, © its producers. Via YouTube."
+  source: https://www.youtube.com/playlist?list=PLCEFrsNWv1PzZBGp1va-6Lw2fLPZ-vIBQ
+  depicts: "Series art for The Lost Mountain Saga"
+  rationale: Low-resolution thumbnail used solely to identify the show in an index
+    of its credits. Non-commercial, does not substitute for the original, and
+    links back to the source. Removed on request by the rights holder — see
+    POLICY.md.

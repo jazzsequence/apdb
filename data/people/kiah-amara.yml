@@ -15,6 +15,14 @@ credits:
         url: https://the-glass-cannon-network.fandom.com/wiki/Echo_Quest
         note: Echo Quest cast, via the the-glass-cannon-network.fandom.com infobox.
           CC-BY-SA.
+  - show: the-lost-mountain-saga
+    season: 1
+    role: player
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/the-lost-mountain-saga/
+        note: 'Credits on the show''s own page for the season "The Lost Mountain Saga".'
 image:
   url: https://static.wikia.nocookie.net/the-glass-cannon-network/images/e/ea/Kiah_Amara.jpg/revision/latest/scale-to-width-down/400?cb=20201004235733
   licence: fair use

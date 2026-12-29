@@ -1,0 +1,16 @@
+id: eevie-demirtel
+canonical_name: Eevie Demirtel
+sort_name: Demirtel, Eevie
+aliases:
+  - id: default
+    name: Eevie Demirtel
+    alias_type: legal
+credits:
+  - show: vaesen-summer-in-december
+    season: 1
+    role: player
+    alias: default
+    sources:
+      - tier: official
+        url: https://www.youtube.com/watch?v=k0URb7-ARhA
+        note: Cast list in the video's own description on Orkenspalter TV.

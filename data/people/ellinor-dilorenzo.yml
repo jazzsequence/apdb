@@ -115,6 +115,64 @@ credits:
         url: https://the-glass-cannon-network.fandom.com/wiki/Disorganized_Play
         note: Disorganized Play cast, via the the-glass-cannon-network.fandom.com
           infobox. CC-BY-SA.
+  - show: the-lost-mountain-saga
+    season: 1
+    role: GM/DM
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/the-lost-mountain-saga/
+        note: 'Credits on the show''s own page for the season "The Lost Mountain Saga".'
+  - show: the-lost-mountain-saga
+    season: 2
+    role: GM/DM
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/the-other-sagas/
+        note: 'Credits on the show''s own page for the season "The Other Sagas".'
+  - show: the-lost-mountain-saga
+    season: 3
+    role: GM/DM
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/man-of-river/
+        note: 'Credits on the show''s own page for the season "Man of River".'
+  - show: the-lost-mountain-saga
+    season: 3
+    episode: "Life Finds A Way, Episodes 1-5"
+    role: player
+    alias: default
+    sources:
+      - tier: official
+        url: https://anchor.fm/s/6f4e0c2c/podcast/rss
+        note: 'Cast list in the episode descriptions of the show''s own podcast feed, "Life Finds A Way".'
+  - show: the-lost-mountain-saga
+    season: 4
+    role: player
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/blood-red-gulch/
+        note: 'Credits on the show''s own page for the season "Blood Red Gulch".'
+  - show: the-lost-mountain-saga
+    season: 4
+    role: editor
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/blood-red-gulch/
+        note: 'Credits on the show''s own page for the season "Blood Red Gulch".'
+  - show: alien-rpg-chariot-of-the-gods
+    season: 1
+    role: player
+    character: Captain Miller
+    alias: default
+    sources:
+      - tier: official
+        url: https://anchor.fm/s/6f4e0c2c/podcast/rss
+        note: 'Cast list in the episode descriptions of the show''s own podcast feed, "ALIEN RPG: Chariot of the Gods".'
 image:
   url: https://static.wikia.nocookie.net/the-glass-cannon-network/images/2/22/Ellinor_DiLorenzo.jpg/revision/latest/scale-to-width-down/400?cb=20201004235339
   licence: fair use

@@ -1,0 +1,22 @@
+id: magnus-stinnerbom
+canonical_name: Magnus Stinnerbom
+sort_name: Stinnerbom, Magnus
+aliases:
+  - id: default
+    name: Magnus Stinnerbom
+    alias_type: legal
+credits:
+  - show: the-lost-mountain-saga
+    season: 3
+    role: composer
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/man-of-river/
+        note: 'Credits on the show''s own page for the season "Man of River".'
+wikidata_qid: Q6190587
+image:
+  url: https://upload.wikimedia.org/wikipedia/commons/2/2c/Magnus_Stinnerbom.jpg
+  licence: CC-BY-SA-4.0
+  attribution: FjMarjo
+  source: https://commons.wikimedia.org/wiki/File:Magnus_Stinnerbom.jpg
