@@ -79,15 +79,6 @@ credits:
         note: Friends of the Pod cast, via the glasscannonnetwork.fandom.com infobox.
           CC-BY-SA.
         tier: community
-  - show: glass-cannon-podcast
-    season: 8
-    role: GM/DM
-    alias: default
-    sources:
-      - url: https://glasscannonnetwork.fandom.com/wiki/Glass_Cannon_Radio
-        note: Glass Cannon Radio cast, via the glasscannonnetwork.fandom.com infobox.
-          CC-BY-SA.
-        tier: community
   - show: new-game-who-dis
     season: 1
     role: GM/DM

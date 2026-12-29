@@ -20,7 +20,7 @@ import { dirname, join } from 'node:path';
 import { stringify } from 'yaml';
 import { DATA_ROOT } from '../src/lib/load.js';
 import { playlistVideos, type YouTubeVideo } from '../src/lib/sources/youtube.js';
-import { AGGREGATE_TITLE, playlistSystem, selectSeries, systemComment, systemDescription } from '../src/lib/youtube-series.js';
+import { AGGREGATE_TITLE, MIXED_CHANNELS, playlistSystem, selectSeries, systemComment, systemDescription } from '../src/lib/youtube-series.js';
 import { excerpt } from '../src/lib/credits.js';
 import { fetchSeriesArt } from '../src/lib/images.js';
 import { knownCatalogue } from '../src/lib/known.js';
@@ -270,6 +270,11 @@ async function main() {
 
   for (const ch of kept) {
     try {
+      const mixed = MIXED_CHANNELS.get(ch.id);
+      if (mixed) {
+        held.push(`${ch.title} — ${mixed}`);
+        continue;
+      }
       let playlists: any[] = [];
       try {
         const d = await api('playlists', {

@@ -249,15 +249,6 @@ credits:
         note: Friends of the Pod cast, via the glasscannonnetwork.fandom.com infobox.
           CC-BY-SA.
         tier: community
-  - show: glass-cannon-podcast
-    season: 2
-    role: GM/DM
-    alias: default
-    sources:
-      - url: https://glasscannonnetwork.fandom.com/wiki/Cannon_Fodder
-        note: Cannon Fodder cast, via the glasscannonnetwork.fandom.com infobox.
-          CC-BY-SA.
-        tier: community
   - show: delta-green
     season: 1
     role: GM/DM
@@ -265,15 +256,6 @@ credits:
     sources:
       - url: https://glasscannonnetwork.fandom.com/wiki/Delta_Green
         note: Delta Green cast, via the glasscannonnetwork.fandom.com infobox. CC-BY-SA.
-        tier: community
-  - show: powerhouse-tate
-    season: 1
-    role: GM/DM
-    alias: default
-    sources:
-      - url: https://glasscannonnetwork.fandom.com/wiki/Powerhouse_%26_Tate
-        note: Powerhouse & Tate cast, via the glasscannonnetwork.fandom.com infobox.
-          CC-BY-SA.
         tier: community
   - show: get-in-the-trunk
     season: 2
@@ -327,15 +309,6 @@ credits:
       - url: https://glasscannonnetwork.fandom.com/wiki/Get_In_The_Trunk%3A_Season_6
         note: "Get In The Trunk: Season 6 cast, via the glasscannonnetwork.fandom.com
           infobox. CC-BY-SA."
-        tier: community
-  - show: glass-cannon-podcast
-    season: 8
-    role: GM/DM
-    alias: default
-    sources:
-      - url: https://glasscannonnetwork.fandom.com/wiki/Glass_Cannon_Radio
-        note: Glass Cannon Radio cast, via the glasscannonnetwork.fandom.com infobox.
-          CC-BY-SA.
         tier: community
   - show: get-in-the-trunk
     season: 7

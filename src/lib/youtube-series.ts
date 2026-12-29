@@ -9,6 +9,18 @@ export const AGGREGATE_TITLE =
   /\b(all (the )?(episodes|videos|campaigns|streams)|every episode|(full|complete) archive)\b|^(all )?uploads$/i;
 
 /**
+ * Channels, by YouTube id, whose playlists mix play with other programming.
+ *
+ * A playlist gathering everything about one game passes the checks below as
+ * soon as a single video in it lists a table, so a person has to choose.
+ */
+export const MIXED_CHANNELS: ReadonlyMap<string, string> = new Map([
+  // Its Vaesen playlist was catalogued as a show; most of it was reviews,
+  // interviews and how-to videos.
+  ['UCaTMQOWurimwIo8lwufEQRA', "a publisher's channel, mixing play with reviews and how-to videos"],
+]);
+
+/**
  * How many people the best single description puts at the table.
  *
  * Only game masters and players count: an editor and a composer are credited on
