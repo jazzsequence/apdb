@@ -14,7 +14,11 @@ links:
 seasons:
   - ordinal: 2
     title: The Game Garage
-    game: pathfinder-2e
+    game:
+      - timewatch
+      - hunter-the-reckoning
+      - worlds-without-number
+      - gurps
     links:
       website: https://www.youtube.com/playlist?list=PLz3Be--ot61MgzgYdIGkM8ZaEAITEVcwx
   - ordinal: 3

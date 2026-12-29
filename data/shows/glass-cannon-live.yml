@@ -4,22 +4,26 @@ channels:
   - the-glass-cannon-network
 format: video
 status: unknown
-description: "System per source: Pathfinder 2nd Edition (per the series title)."
+description: "System per source: Pathfinder 1st Edition for Strange Aeons books
+  1 and 2, 2nd Edition from book 3 (Dreams of the Yellow King) on, per the
+  show's page on the network's wiki."
 links:
   website: https://www.youtube.com/playlist?list=PLz3Be--ot61NuA-PaoFDt-GlKOSbxQIfq
 seasons:
   - ordinal: 1
-    game: pathfinder-2e
+    game:
+      - pathfinder-1e
+      - pathfinder-2e
     episode_count: 100
   - ordinal: 2
     title: Dreams of the Yellow King
-    game: pathfinder-1e
+    game: pathfinder-2e
   - ordinal: 3
     title: In Search of Sanity
-    game: pathfinder-2e
+    game: pathfinder-1e
   - ordinal: 4
     title: The Thrushmoor Terror
-    game: pathfinder-2e
+    game: pathfinder-1e
   - ordinal: 5
     title: The Whisper Out of Time
     game: pathfinder-2e

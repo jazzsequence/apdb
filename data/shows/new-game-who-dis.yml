@@ -7,66 +7,89 @@ status: unknown
 links:
   website: https://glasscannonnetwork.fandom.com/wiki/New_Game%2C_Who_Dis%3F
   youtube: https://www.youtube.com/playlist?list=PLz3Be--ot61PFrRm767OdkgnHPBKg4gy4
+description: "System per source: each season's own page on the network's wiki.
+  Season 1 is the show as a whole and lists every system it used."
 seasons:
   - ordinal: 1
-    game: pathfinder-2e
+    game:
+      - dnd-5e
+      - delta-green
+      - paranoia
+      - star-wars-ffg
+      - warhammer-40k-deathwatch
+      - cyberpunk-red
+      - tales-from-the-loop
+      - call-of-cthulhu
+      - alien-rpg
+      - star-trek-adventures
+      - vampire-the-masquerade-v5
+      - fiasco
+      - mork-borg
+      - wrath-and-glory
+      - marvel-super-heroes
+      - dungeon-crawl-classics
+      - runequest
+      - twilight-2000
+      - traveller
+      - something-is-wrong-here
+      - the-one-ring
   - ordinal: 2
     title: Aliens RPG
-    game: pathfinder-2e
+    game: alien-rpg
   - ordinal: 3
     title: Call of Cthulhu
-    game: pathfinder-2e
+    game: call-of-cthulhu
   - ordinal: 4
     title: Dungeon Crawl Classics
-    game: pathfinder-2e
+    game: dungeon-crawl-classics
   - ordinal: 5
     title: Dungeons & Dragons
-    game: pathfinder-2e
+    game: dnd-5e
   - ordinal: 6
     title: Fiasco
-    game: pathfinder-2e
+    game: fiasco
   - ordinal: 7
     title: Marvel Super Heroes
-    game: pathfinder-2e
+    game: marvel-super-heroes
   - ordinal: 8
     title: MÖRK BORG
-    game: pathfinder-2e
+    game: mork-borg
   - ordinal: 9
     title: Paranoia
     game: paranoia
   - ordinal: 10
     title: Runequest
-    game: pathfinder-2e
+    game: runequest
   - ordinal: 11
     title: Something is Wrong Here
-    game: pathfinder-2e
+    game: something-is-wrong-here
   - ordinal: 12
     title: Star Trek Adventures RPG
-    game: pathfinder-2e
+    game: star-trek-adventures
   - ordinal: 13
     title: "Star Wars: Age of Republic"
-    game: pathfinder-2e
+    game: star-wars-ffg
   - ordinal: 14
     title: Tales From The Loop
-    game: pathfinder-2e
+    game: tales-from-the-loop
   - ordinal: 15
     title: The One Ring
-    game: pathfinder-2e
+    game: the-one-ring
   - ordinal: 16
     title: Traveller
-    game: pathfinder-2e
+    game: traveller
   - ordinal: 17
     title: "Twilight: 2000"
-    game: pathfinder-2e
+    game: twilight-2000
   - ordinal: 18
     title: "Vampire: The Masquerade"
-    game: pathfinder-2e
+    game: vampire-the-masquerade-v5
   - ordinal: 19
     title: "Warhammer 40k: Deathwatch"
     game: warhammer-40k-deathwatch
   - ordinal: 20
     title: "Warhammer 40K: Wrath & Glory"
-    game: pathfinder-2e
+    game: wrath-and-glory
 image:
   url: https://static.wikia.nocookie.net/the-glass-cannon-network/images/1/16/New_Game%2C_Who_Dis.jpg/revision/latest/scale-to-width-down/400?cb=20210310001722
   licence: fair use
