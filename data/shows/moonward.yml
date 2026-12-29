@@ -4,12 +4,15 @@ channels:
   - critical-role
 format: hybrid
 status: unknown
-description: Standalone game from Critical Role Productions, outside the numbered campaigns.
+description: >-
+  Improvised roleplaying miniseries set in the cosmos of Midst, from Third
+  Person and Critical Role Productions. Played without any defined gaming
+  system, per critrole.com.
 links:
   website: https://www.youtube.com/playlist?list=PL1tiwbzkOjQyc1EIjrUxdFaIlXq7QqVnV
 seasons:
   - ordinal: 1
-    game: dnd-5e
+    game: systemless
 image:
   url: https://critrole.com/wp-content/uploads/2024/08/moonward_teaser_thumbnail_firstlook-1-1024x576.jpg
   licence: fair use

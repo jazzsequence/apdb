@@ -4,12 +4,16 @@ channels:
   - critical-role
 format: hybrid
 status: unknown
-description: Standalone game from Critical Role Productions, outside the numbered campaigns.
+description: >-
+  Audio series set in the cosmos of Midst, created by Third Person and released
+  by Critical Role Productions. It began as improvised collaborative storytelling,
+  per critrole.com. Its creators plan the plot and improvise much of the
+  performance; no game system is named in the sources checked.
 links:
   podcast: https://podcasts.apple.com/podcast/id1681168186
 seasons:
   - ordinal: 1
-    game: dnd-5e
+    game: systemless
 image:
   url: https://critrole.com/wp-content/uploads/2024/10/UNEND_trailer_thumbnail_rev2-1024x576.jpg
   licence: fair use
