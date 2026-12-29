@@ -5,6 +5,8 @@ channels:
 format: hybrid
 status: unknown
 description: Standalone game from Critical Role Productions, outside the numbered campaigns.
+links:
+  podcast: https://podcasts.apple.com/podcast/id1681168186
 seasons:
   - ordinal: 1
     game: dnd-5e
