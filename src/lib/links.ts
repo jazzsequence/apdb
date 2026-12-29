@@ -71,22 +71,46 @@ const ORDER: Record<LinkKind, number> = { watch: 0, listen: 1, home: 2, read: 3 
 export function describedLinks(links: Record<string, string | undefined> | undefined): DescribedLink[] {
   const out: DescribedLink[] = [];
   const seen = new Set<string>();
-  for (const url of Object.values(links ?? {})) {
+  for (const [field, url] of Object.entries(links ?? {})) {
     if (!url) continue;
     const described = describeLink(url);
     if (!described || seen.has(described.url)) continue;
+    // A podcast on its own domain matches no known host, but the field it was
+    // filed under already says it is somewhere to listen.
+    if (field === 'podcast' && described.kind === 'home') {
+      described.label = 'Listen to the podcast';
+      described.kind = 'listen';
+    }
     seen.add(described.url);
     out.push(described);
   }
   return out.sort((a, b) => ORDER[a.kind] - ORDER[b.kind]);
 }
 
+type Links = Record<string, string | undefined> | undefined;
+
+const isPlayable = (link: DescribedLink) => link.kind === 'watch' || link.kind === 'listen';
+
 /**
  * Whether any of these links leads to the show itself. A wiki page tells you
  * about a show; it does not let you watch one.
  */
-export function isWatchable(links: Record<string, string | undefined> | undefined): boolean {
-  return describedLinks(links).some((l) => l.kind === 'watch' || l.kind === 'listen');
+export function isWatchable(links: Links): boolean {
+  return describedLinks(links).some(isPlayable);
+}
+
+/**
+ * Where to watch or listen to one season.
+ *
+ * Its own links when one of them plays something. Otherwise the show's, because
+ * a season with no playlist of its own is still in there somewhere, and
+ * `wholeShow` says so, letting the page avoid promising a link straight to it.
+ */
+export function seasonLinks(show: Links, season: Links): { links: DescribedLink[]; wholeShow: boolean } {
+  const own = describedLinks(season);
+  if (own.some(isPlayable)) return { links: own, wholeShow: false };
+  const shared = describedLinks(show).filter((link) => isPlayable(link) && !own.some((o) => o.url === link.url));
+  return { links: [...shared, ...own], wholeShow: shared.length > 0 };
 }
 
 /** The single best link — what a "watch this" button should point at. */

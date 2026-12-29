@@ -4,7 +4,7 @@ import { getDb } from '../../lib/db';
 import { seasonGameIds } from '../../lib/schema';
 import EntityActions from '../../components/EntityActions.astro';
 import WatchLinks from '../../components/WatchLinks.astro';
-import { isWatchable } from '../../lib/links';
+import { isWatchable, seasonLinks } from '../../lib/links';
 
 export async function getStaticPaths() {
   const db = await getDb();
@@ -122,6 +122,7 @@ const jsonLd = {
           .map((id) => games.find((g) => g.id === id))
           .filter((g) => g !== undefined);
         const dates = [season.started, season.ended].filter(Boolean).join(' – ');
+        const watch = seasonLinks(show.links, season.links);
         return (
           <li class="card">
             <h3>
@@ -138,7 +139,10 @@ const jsonLd = {
               {season.episode_count ? ` · ${season.episode_count} episodes` : ''}
             </p>
             {season.description && <p>{season.description}</p>}
-            <WatchLinks links={season.links} context={season.title ?? `Season ${season.ordinal}`} />
+            <WatchLinks links={watch.links} context={season.title ?? `Season ${season.ordinal}`} />
+            {watch.wholeShow && show.seasons.length > 1 && (
+              <p>Covers the whole show, not this season on its own.</p>
+            )}
           </li>
         );
       })

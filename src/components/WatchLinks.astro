@@ -9,7 +9,7 @@
 import { describedLinks, type DescribedLink } from '../lib/links';
 
 interface Props {
-  links: Record<string, string | undefined> | undefined;
+  links: Record<string, string | undefined> | DescribedLink[] | undefined;
   /** Shown when there is nothing to link to. */
   emptyNote?: string;
   /** What the links are for, when a page lists several sets of them. */
@@ -17,7 +17,7 @@ interface Props {
 }
 
 const { links, emptyNote, context } = Astro.props;
-const described: DescribedLink[] = describedLinks(links);
+const described: DescribedLink[] = Array.isArray(links) ? links : describedLinks(links);
 ---
 
 {
