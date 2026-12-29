@@ -12,9 +12,11 @@ interface Props {
   links: Record<string, string | undefined> | undefined;
   /** Shown when there is nothing to link to. */
   emptyNote?: string;
+  /** What the links are for, when a page lists several sets of them. */
+  context?: string;
 }
 
-const { links, emptyNote } = Astro.props;
+const { links, emptyNote, context } = Astro.props;
 const described: DescribedLink[] = describedLinks(links);
 ---
 
@@ -23,7 +25,12 @@ const described: DescribedLink[] = describedLinks(links);
     <ul class="watch-links">
       {described.map((link) => (
         <li>
-          <a href={link.url} rel="nofollow noopener" class={`watch watch--${link.kind}`}>
+          <a
+            href={link.url}
+            rel="nofollow noopener"
+            class={`watch watch--${link.kind}`}
+            aria-label={context && `${link.label} ${link.host}: ${context}`}
+          >
             <span class="watch-label">{link.label}</span>
             <span class="watch-host">{link.host}</span>
           </a>

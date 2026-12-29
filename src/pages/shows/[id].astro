@@ -4,7 +4,7 @@ import { getDb } from '../../lib/db';
 import { seasonGameIds } from '../../lib/schema';
 import EntityActions from '../../components/EntityActions.astro';
 import WatchLinks from '../../components/WatchLinks.astro';
-import { describedLinks } from '../../lib/links';
+import { isWatchable } from '../../lib/links';
 
 export async function getStaticPaths() {
   const db = await getDb();
@@ -21,8 +21,11 @@ export async function getStaticPaths() {
 
 const { show, channels, cast, games } = Astro.props;
 
-// A wiki page tells you about a show; it does not let you watch one.
-const canWatch = describedLinks(show.links).some((l) => l.kind === 'watch' || l.kind === 'listen');
+// Many shows publish one playlist per season and none for the whole run, so a
+// show with no link of its own can still be watchable.
+const showWatchable = isWatchable(show.links);
+const seasonsWatchable = show.seasons.some((s) => isWatchable(s.links));
+const canWatch = showWatchable || seasonsWatchable;
 const base = import.meta.env.BASE_URL;
 
 // Cast is derived by inverting credits — never stored on the show.
@@ -101,14 +104,17 @@ const jsonLd = {
 
       <WatchLinks
         links={show.links}
-        emptyNote="No link recorded for this show yet — a correction with one would be welcome."
+        emptyNote={seasonsWatchable ? undefined : 'No link recorded for this show yet — a correction with one would be welcome.'}
       />
+      {!showWatchable && seasonsWatchable && (
+        <p class="billing"><a href="#seasons">Watch links are listed by season</a></p>
+      )}
     </div>
   </div>
 
   {show.description && <p class="lede">{show.description}</p>}
 
-  <h2>Seasons</h2>
+  <h2 id="seasons">Seasons</h2>
   <ul class="card-list">
     {
       show.seasons.map((season) => {
@@ -132,6 +138,7 @@ const jsonLd = {
               {season.episode_count ? ` · ${season.episode_count} episodes` : ''}
             </p>
             {season.description && <p>{season.description}</p>}
+            <WatchLinks links={season.links} context={season.title ?? `Season ${season.ordinal}`} />
           </li>
         );
       })

@@ -1,0 +1,16 @@
+id: hunter-garage
+title: Hunter Garage
+channels:
+  - world-of-darkness
+format: video
+status: completed
+description: "Hunter: The Reckoning actual play about four Hunters on Staten
+  Island, storytold by Martyna \"Outstar\" Zych. Four episodes, plus a session
+  zero in the same playlist."
+links:
+  website: https://www.youtube.com/playlist?list=PL4qzoETfmhLYenQhDoniHg-Mv5Py5UOFy
+seasons:
+  - ordinal: 1
+    game: hunter-the-reckoning
+    started: "2022-10"
+    episode_count: 4

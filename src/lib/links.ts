@@ -81,6 +81,14 @@ export function describedLinks(links: Record<string, string | undefined> | undef
   return out.sort((a, b) => ORDER[a.kind] - ORDER[b.kind]);
 }
 
+/**
+ * Whether any of these links leads to the show itself. A wiki page tells you
+ * about a show; it does not let you watch one.
+ */
+export function isWatchable(links: Record<string, string | undefined> | undefined): boolean {
+  return describedLinks(links).some((l) => l.kind === 'watch' || l.kind === 'listen');
+}
+
 /** The single best link — what a "watch this" button should point at. */
 export function primaryLink(links: Record<string, string | undefined> | undefined): DescribedLink | undefined {
   return describedLinks(links)[0];
