@@ -7,6 +7,7 @@ status: unknown
 description: "System per source: Dungeons & Dragons 5th Edition."
 links:
   website: https://happyjacks.org/dragonheist/
+  youtube: https://www.youtube.com/playlist?list=PLw5f8WuA_WLgAIBoHlbBE4_D9nEDh4TAh
 seasons:
   - ordinal: 1
     game: dnd-5e

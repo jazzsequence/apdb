@@ -6,6 +6,7 @@ format: podcast
 status: unknown
 links:
   website: https://happyjacks.org/monsoon/
+  youtube: https://www.youtube.com/playlist?list=PLw5f8WuA_WLitJE901lLbJaArUEFUJYit
 seasons:
   - ordinal: 1
     game: demigods

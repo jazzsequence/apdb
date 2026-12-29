@@ -6,6 +6,7 @@ format: podcast
 status: unknown
 links:
   website: https://happyjacks.org/secondstar/
+  youtube: https://www.youtube.com/playlist?list=PLw5f8WuA_WLinSIzmlXxQkOS2vfKjtwh4
 seasons:
   - ordinal: 1
     game: star-trek-adventures
