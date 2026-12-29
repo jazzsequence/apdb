@@ -17,13 +17,21 @@ seasons:
     game: savage-worlds-deluxe
     started: '2019-01-18'
     ended: '2019'
+    links:
+      website: https://www.youtube.com/playlist?list=PLkHjiWAUZQbrX29Ifg2jxXFf0ZDZMHDyR
   - ordinal: 2
     game: savage-worlds-deluxe
     started: '2019'
+    links:
+      website: https://www.youtube.com/playlist?list=PLkHjiWAUZQbpc9Qz0hs83NcOqUR2k8SGF
   - ordinal: 3
     game: savage-worlds-deluxe
     started: '2019'
+    links:
+      website: https://www.youtube.com/playlist?list=PLkHjiWAUZQbr5GdW1rypNE5QM8MzhgebJ
   - ordinal: 4
     game: savage-worlds-deluxe
     started: '2020'
     ended: '2020-05-08'
+    links:
+      website: https://www.youtube.com/playlist?list=PLkHjiWAUZQbqRgfZldXUZqPsQKzFWBzex

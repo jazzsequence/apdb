@@ -6,6 +6,7 @@ format: stream
 status: unknown
 links:
   website: https://savingthrowshow.fandom.com/wiki/Champions_of_the_Past
+  youtube: https://www.youtube.com/playlist?list=PLkHjiWAUZQbqwtYiLr0jqVk_Z30GZQfoM
 seasons:
   - ordinal: 1
     game: op20-system

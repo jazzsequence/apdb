@@ -6,6 +6,7 @@ format: stream
 status: unknown
 links:
   website: https://savingthrowshow.fandom.com/wiki/The_Stormblossom_Chronicles
+  youtube: https://www.youtube.com/playlist?list=PLkHjiWAUZQbpyk1gRVkESkK-m-2AFucUB
 seasons:
   - ordinal: 1
     game: dnd-5e

@@ -9,6 +9,8 @@ links:
 seasons:
   - ordinal: 1
     game: pathfinder-1e
+    links:
+      website: https://www.youtube.com/playlist?list=PLkHjiWAUZQbqt3zAz5KjzEEU7mOXjPwAb
 description: "System per source: Homebrewed Harry Potter RPG using Pathfinder."
 image:
   url: https://static.wikia.nocookie.net/savingthrowshow/images/b/bd/Miss_Adventures_Logo.jpg/revision/latest/scale-to-width-down/400?cb=20210608152917

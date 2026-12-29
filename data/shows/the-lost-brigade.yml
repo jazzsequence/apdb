@@ -6,6 +6,7 @@ format: stream
 status: unknown
 links:
   website: https://savingthrowshow.fandom.com/wiki/The_Lost_Brigade
+  youtube: https://www.youtube.com/playlist?list=PLkHjiWAUZQbo8GrwVbYhBwsPpj9npda_h
 seasons:
   - ordinal: 1
     game: dnd-5e

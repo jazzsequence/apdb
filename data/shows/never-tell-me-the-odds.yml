@@ -9,6 +9,8 @@ links:
 seasons:
   - ordinal: 1
     game: ffg-star-wars
+    links:
+      website: https://www.youtube.com/playlist?list=PLkHjiWAUZQbqd96NN_mh6Z-va66vCfroI
 description: "System per source: FFG Star Wars."
 image:
   url: https://static.wikia.nocookie.net/savingthrowshow/images/d/d4/NTMTO_Logo.jpg/revision/latest/scale-to-width-down/400?cb=20210630005951

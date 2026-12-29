@@ -6,11 +6,16 @@ format: stream
 status: unknown
 links:
   website: https://savingthrowshow.fandom.com/wiki/Tempting_Fate
+  youtube: https://www.youtube.com/playlist?list=PLkHjiWAUZQbrOdR0vNsZWG0DcHXKUwABS
 seasons:
   - ordinal: 1
     game: fate-core
+    links:
+      website: https://www.youtube.com/playlist?list=PLkHjiWAUZQbopMB9efHlVCBlyHuxvV8AJ
   - ordinal: 2
     game: lasers-and-feelings
+    links:
+      website: https://www.youtube.com/playlist?list=PLkHjiWAUZQbolvrPrr4KZnOA7fPyZaBeA
 description: "System per source: Fate (S1) Lasers & Feelings (S2 - current)."
 image:
   url: https://static.wikia.nocookie.net/savingthrowshow/images/d/d6/TemptingFate_logo_300x200.png/revision/latest?cb=20200305064146

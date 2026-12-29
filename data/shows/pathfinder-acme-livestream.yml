@@ -6,6 +6,7 @@ format: stream
 status: unknown
 links:
   website: https://savingthrowshow.fandom.com/wiki/Pathfinder_-_ACME_Livestream
+  youtube: https://www.youtube.com/playlist?list=PLkHjiWAUZQbrPGHVGZOOf2C4nkBymQbrE
 seasons:
   - ordinal: 1
     game: pathfinder-1e

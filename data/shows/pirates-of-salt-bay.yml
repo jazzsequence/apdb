@@ -15,16 +15,24 @@ seasons:
     game: dnd-5e
     started: 2019-09-24
     ended: "2020"
+    links:
+      website: https://www.youtube.com/playlist?list=PLkHjiWAUZQbr6oDKiAzAccYMKdaOGKPgE
   - ordinal: 2
     game: dnd-5e
     started: "2020"
+    links:
+      website: https://www.youtube.com/playlist?list=PLkHjiWAUZQbrpD-6YF-tJEFiHz643Axqn
   - ordinal: 3
     game: dnd-5e
     started: "2020"
+    links:
+      website: https://www.youtube.com/playlist?list=PLkHjiWAUZQbqRJe33BHAbC_bY5wN5K74U
   - ordinal: 4
     game: dnd-5e
     started: "2020"
     ended: 2020-09-29
+    links:
+      website: https://www.youtube.com/playlist?list=PLkHjiWAUZQbrJJCHfqN_dLud-JsJljX_a
 image:
   url: https://static.wikia.nocookie.net/savingthrowshow/images/5/52/Pirates_of_Salt_Bay_Logo.png/revision/latest?cb=20200229005100
   licence: fair use
