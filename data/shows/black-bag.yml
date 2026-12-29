@@ -6,6 +6,7 @@ format: stream
 status: unknown
 links:
   website: https://savingthrowshow.fandom.com/wiki/Black_Bag
+  youtube: https://www.youtube.com/playlist?list=PLkHjiWAUZQbpzYZKiuspcpmQdsUnUR3bX
 seasons:
   - ordinal: 1
     game: call-of-cthulhu

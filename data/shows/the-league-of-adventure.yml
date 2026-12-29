@@ -6,6 +6,7 @@ format: stream
 status: unknown
 links:
   website: https://savingthrowshow.fandom.com/wiki/The_League_of_Adventure
+  youtube: https://www.youtube.com/playlist?list=PLkHjiWAUZQbqPKfTXZnVY032lbl4jMeuk
 seasons:
   - ordinal: 1
     game: genesys

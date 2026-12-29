@@ -9,6 +9,8 @@ links:
 seasons:
   - ordinal: 1
     game: phoenix-dawn-command-rpg
+    links:
+      website: https://www.youtube.com/playlist?list=PLkHjiWAUZQbpMF8tD6tup3liHKzaCeTse
 description: "System per source: Phoenix Dawn Command RPG."
 image:
   url: https://static.wikia.nocookie.net/savingthrowshow/images/5/5f/Phoenix_Dawn_Command_Logo.jpg/revision/latest/scale-to-width-down/400?cb=20210710175120

@@ -6,6 +6,7 @@ format: stream
 status: unknown
 links:
   website: https://savingthrowshow.fandom.com/wiki/Dice_Ex_Machina
+  youtube: https://www.youtube.com/playlist?list=PLkHjiWAUZQbq8-iwU1v83QYyinrLdPz0N
 seasons:
   - ordinal: 1
     game: dnd-5e

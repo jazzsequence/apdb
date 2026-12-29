@@ -6,6 +6,7 @@ format: stream
 status: unknown
 links:
   website: https://savingthrowshow.fandom.com/wiki/2015_Star_Wars_Holiday_Special
+  youtube: https://www.youtube.com/playlist?list=PLkHjiWAUZQbqP66A2vuPKqFMcFqfUXjn-
 seasons:
   - ordinal: 1
     game: ffg-star-wars
