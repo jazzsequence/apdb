@@ -1,0 +1,16 @@
+id: gavin-stenhouse
+canonical_name: Gavin Stenhouse
+sort_name: Stenhouse, Gavin
+aliases:
+  - id: default
+    name: Gavin Stenhouse
+    alias_type: legal
+credits:
+  - show: alien-rpg-chariot-of-the-gods
+    season: 1
+    role: GM/DM
+    alias: default
+    sources:
+      - tier: official
+        url: https://anchor.fm/s/6f4e0c2c/podcast/rss
+        note: 'Cast list in the episode descriptions of the show''s own podcast feed, "ALIEN RPG: Chariot of the Gods".'

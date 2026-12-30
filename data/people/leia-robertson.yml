@@ -1,0 +1,17 @@
+id: leia-robertson
+canonical_name: Leia Robertson
+sort_name: Robertson, Leia
+aliases:
+  - id: default
+    name: Leia Robertson
+    alias_type: legal
+credits:
+  - show: king-hunt
+    season: 1
+    episode: "Episode 2"
+    role: guest player
+    alias: default
+    sources:
+      - tier: official
+        url: https://www.youtube.com/watch?v=PrdwooBD7_U
+        note: Named as special guest player in the episode's own description.

@@ -1,0 +1,17 @@
+id: matthew-tyler-jones
+canonical_name: Matthew Tyler-Jones
+sort_name: Tyler-Jones, Matthew
+aliases:
+  - id: default
+    name: Matthew Tyler-Jones
+    alias_type: legal
+credits:
+  - show: vaesen-summer-in-december
+    season: 1
+    episode: "Summer in December"
+    role: guest GM
+    alias: default
+    sources:
+      - tier: official
+        url: https://www.youtube.com/watch?v=k0URb7-ARhA
+        note: Cast list in the video's own description on Orkenspalter TV.

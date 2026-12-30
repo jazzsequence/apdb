@@ -1,0 +1,55 @@
+id: vaesen-rpg-actual-play
+title: Vaesen RPG Actual Play
+channels:
+  - free-league-publishing
+format: video
+status: unknown
+description: Four Vaesen one-shots streamed on Free League Publishing's own
+  channel in 2020, one adventure each.
+seasons:
+  - ordinal: 1
+    title: The Dance of Dreams
+    game: vaesen
+    started: 2020-08-01
+    ended: 2020-08-01
+    episode_count: 1
+    description: Streamed for GenCon Online 2020.
+    links:
+      youtube: https://www.youtube.com/watch?v=dKpHq-2GY0w
+  - ordinal: 2
+    title: The Dark Night
+    game: vaesen
+    started: 2020-08-22
+    ended: 2020-08-22
+    episode_count: 1
+    description: Streamed for UK Games Expo Online 2020.
+    links:
+      youtube: https://www.youtube.com/watch?v=QSDyIgOhIaM
+  - ordinal: 3
+    title: Summer in December
+    game: vaesen
+    started: 2020-09-25
+    ended: 2020-09-25
+    episode_count: 1
+    description: Streamed for the Free League Online Showcase 2020, played by the Effekt podcast.
+    links:
+      youtube: https://www.youtube.com/watch?v=BKogkKkILbo
+  - ordinal: 4
+    title: A Wicked Secret
+    game: vaesen
+    started: 2020-12-03
+    ended: 2020-12-03
+    episode_count: 1
+    description: Presented by the Effekt podcast.
+    links:
+      youtube: https://www.youtube.com/watch?v=Iujnj7RTiLU
+image:
+  url: https://i.ytimg.com/vi/dKpHq-2GY0w/hqdefault.jpg
+  licence: fair use
+  attribution: "Vaesen RPG Actual Play series art, © its producers. Via YouTube."
+  source: https://www.youtube.com/watch?v=dKpHq-2GY0w
+  depicts: "Series art for Vaesen RPG Actual Play"
+  rationale: Low-resolution thumbnail used solely to identify the show in an index
+    of its credits. Non-commercial, does not substitute for the original, and
+    links back to the source. Removed on request by the rights holder — see
+    POLICY.md.

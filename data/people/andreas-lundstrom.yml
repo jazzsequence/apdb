@@ -1,0 +1,32 @@
+id: andreas-lundstrom
+canonical_name: Andreas Lundström
+sort_name: Lundström, Andreas
+aliases:
+  - id: default
+    name: Andreas Lundström
+    alias_type: legal
+credits:
+  - show: the-lost-mountain-saga
+    season: 1
+    role: composer
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/the-lost-mountain-saga/
+        note: 'Credits on the show''s own page for the season "The Lost Mountain Saga".'
+  - show: the-lost-mountain-saga
+    season: 2
+    role: composer
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/the-other-sagas/
+        note: 'Credits on the show''s own page for the season "The Other Sagas".'
+  - show: the-lost-mountain-saga
+    season: 3
+    role: composer
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/man-of-river/
+        note: 'Credits on the show''s own page for the season "Man of River".'

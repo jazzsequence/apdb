@@ -646,6 +646,23 @@ credits:
         url: https://the-glass-cannon-network.fandom.com/wiki/Blood_of_the_Wild
         note: Blood of the Wild cast, via the the-glass-cannon-network.fandom.com
           infobox. CC-BY-SA.
+  - show: the-lost-mountain-saga
+    season: 1
+    role: player
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/the-lost-mountain-saga/
+        note: 'Credits on the show''s own page for the season "The Lost Mountain Saga".'
+  - show: the-lost-mountain-saga
+    season: 3
+    role: guest player
+    alias: default
+    note: Listed as a guest; the source does not identify specific episodes.
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/man-of-river/
+        note: 'Credits on the show''s own page for the season "Man of River".'
 image:
   url: https://static.wikia.nocookie.net/the-glass-cannon-network/images/2/2b/Skid_Maher.jpg/revision/latest/scale-to-width-down/400?cb=20201004233716
   licence: fair use

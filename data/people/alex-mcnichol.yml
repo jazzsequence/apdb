@@ -1,0 +1,17 @@
+id: alex-mcnichol
+canonical_name: Alex McNichol
+sort_name: McNichol, Alex
+aliases:
+  - id: default
+    name: Alex McNichol
+    alias_type: legal
+credits:
+  - show: alien-rpg-chariot-of-the-gods
+    season: 1
+    role: player
+    character: Chaim
+    alias: default
+    sources:
+      - tier: official
+        url: https://anchor.fm/s/6f4e0c2c/podcast/rss
+        note: 'Cast list in the episode descriptions of the show''s own podcast feed, "ALIEN RPG: Chariot of the Gods".'

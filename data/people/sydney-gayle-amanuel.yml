@@ -370,6 +370,63 @@ credits:
         url: https://glasscannonnetwork.fandom.com/wiki/Friends_of_the_Pod
         note: Friends of the Pod cast, via the glasscannonnetwork.fandom.com infobox.
           CC-BY-SA.
+  - show: the-lost-mountain-saga
+    season: 1
+    role: player
+    alias: sydney-amanuel
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/the-lost-mountain-saga/
+        note: 'Credits on the show''s own page for the season "The Lost Mountain Saga".'
+  - show: the-lost-mountain-saga
+    season: 2
+    role: player
+    alias: sydney-amanuel
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/the-other-sagas/
+        note: 'Credits on the show''s own page for the season "The Other Sagas".'
+  - show: the-lost-mountain-saga
+    season: 3
+    role: player
+    alias: sydney-amanuel
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/man-of-river/
+        note: 'Credits on the show''s own page for the season "Man of River".'
+  - show: the-lost-mountain-saga
+    season: 4
+    role: GM/DM
+    alias: sydney-amanuel
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/blood-red-gulch/
+        note: 'Credits on the show''s own page for the season "Blood Red Gulch".'
+  - show: the-lost-mountain-saga
+    season: 4
+    role: composer
+    alias: sydney-amanuel
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/blood-red-gulch/
+        note: 'Credits on the show''s own page for the season "Blood Red Gulch".'
+  - show: the-lost-mountain-saga
+    season: 4
+    role: editor
+    alias: sydney-amanuel
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/blood-red-gulch/
+        note: 'Credits on the show''s own page for the season "Blood Red Gulch".'
+  - show: alien-rpg-chariot-of-the-gods
+    season: 1
+    role: player
+    character: Wilson
+    alias: sydney-amanuel
+    sources:
+      - tier: official
+        url: https://anchor.fm/s/6f4e0c2c/podcast/rss
+        note: 'Cast list in the episode descriptions of the show''s own podcast feed, "ALIEN RPG: Chariot of the Gods".'
 image:
   url: https://static.wikia.nocookie.net/the-glass-cannon-network/images/e/e1/Sydney_Amanuel.jpg/revision/latest/scale-to-width-down/320?cb=20201004235556
   licence: fair use

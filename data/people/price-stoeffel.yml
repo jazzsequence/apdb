@@ -1,0 +1,29 @@
+id: price-stoeffel
+canonical_name: Price Stoeffel
+sort_name: Stoeffel, Price
+aliases:
+  - id: default
+    name: Price Stoeffel
+    alias_type: handle
+  - id: richard-stoeffel
+    name: Richard Stoeffel
+    alias_type: legal
+    note: The show's podcast feed credits Richard "Price" Stoeffel.
+credits:
+  - show: the-lost-mountain-saga
+    season: 4
+    role: player
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/blood-red-gulch/
+        note: 'Credits on the show''s own page for the season "Blood Red Gulch".'
+  - show: alien-rpg-chariot-of-the-gods
+    season: 1
+    role: player
+    character: Davis
+    alias: richard-stoeffel
+    sources:
+      - tier: official
+        url: https://anchor.fm/s/6f4e0c2c/podcast/rss
+        note: 'Cast list in the episode descriptions of the show''s own podcast feed, "ALIEN RPG: Chariot of the Gods".'

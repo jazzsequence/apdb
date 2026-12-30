@@ -1,0 +1,17 @@
+id: luke-genteman
+canonical_name: Luke Genteman
+sort_name: Genteman, Luke
+aliases:
+  - id: default
+    name: Luke Genteman
+    alias_type: legal
+credits:
+  - show: the-lost-mountain-saga
+    season: 3
+    episode: "Life Finds A Way, Episodes 1-5"
+    role: guest player
+    alias: default
+    sources:
+      - tier: official
+        url: https://anchor.fm/s/6f4e0c2c/podcast/rss
+        note: 'Cast list in the episode descriptions of the show''s own podcast feed, "Life Finds A Way".'

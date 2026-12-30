@@ -239,6 +239,15 @@ credits:
         note: Get In The Trunk cast, via the the-glass-cannon-network.fandom.com
           infobox. CC-BY-SA.
       - *a1
+  - show: the-lost-mountain-saga
+    season: 4
+    episode: "Episodes 6 and 7"
+    role: guest player
+    alias: default
+    sources:
+      - tier: official
+        url: https://lostmountainsaga.com/blood-red-gulch/
+        note: 'Credits on the show''s own page for the season "Blood Red Gulch".'
 image:
   url: https://static.wikia.nocookie.net/the-glass-cannon-network/images/e/eb/KateStamas.webp/revision/latest/scale-to-width-down/383?cb=20230529232601
   licence: fair use
