@@ -1,10 +1,16 @@
-id: sarah-wile
-canonical_name: Sarah Wile
-sort_name: Wile, Sarah
+id: sara-wile
+canonical_name: Sara Wile
+sort_name: Wile, Sara
 aliases:
   - id: default
-    name: Sarah Wile
+    name: Sara Wile
     alias_type: legal
+    note: Spelled "Sara" in critrole.com's own Unend and Moonward credits.
+  - id: sarah-wile
+    name: Sarah Wile
+    alias_type: stage
+    note: The Critical Role fan wiki's spelling, kept so imports from it match this
+      person.
 credits:
   - show: moonward
     season: 1

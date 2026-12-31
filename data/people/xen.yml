@@ -8,16 +8,19 @@ aliases:
 credits:
   - show: unend
     season: 1
-    role: GM/DM
-    note: Serves as "the Game Master/narrator for the series," per contemporary
-      coverage of Unend's announcement; Third Person's other two members (Matt
-      Roen, Sara Wile) handle writing and art rather than performing as GM.
+    role: player
+    note: Critical Role credits Xen, Matt Roen and Sara Wile equally as the stars, and
+      critrole.com/unend calls all three the narrators. No source checked names
+      a game master for Unend.
     alias: default
     sources:
       - tier: reference
-        url: https://x.com/midstpodcast/status/1902404799901139150
-        note: MIDST & UNEND's own social post naming Xen, Sara Wile, and Matt Roen as
-          "UNEND creators".
+        url: https://critrole.com/qtvideo/unend-official-series-trailer/
+        note: Critical Role's own trailer page for Unend, which reads "Starring Matt
+          Roen, Sara Wile, and Xen".
+      - tier: community
+        url: https://criticalrole.fandom.com/wiki/Unend
+        note: Unend cast, via the criticalrole.fandom.com infobox. CC-BY-SA.
   - show: moonward
     season: 1
     role: GM/DM
